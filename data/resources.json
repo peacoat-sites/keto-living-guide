@@ -1,0 +1,125 @@
+{
+ "title": "Official tools and next steps",
+ "intro": "Free official sites where you can check your own situation:",
+ "items": [
+  {
+   "name": "USDA FoodData Central",
+   "url": "https://fdc.nal.usda.gov/",
+   "note": "Look up carbs, fiber, fat and protein for almost any food.",
+   "match": [
+    "carb",
+    "net carb",
+    "food",
+    "friendly",
+    "cup",
+    "fat",
+    "protein",
+    "milk",
+    "yogurt",
+    "fruit",
+    "vegetable",
+    "nutrition",
+    "oil"
+   ],
+   "default": true
+  },
+  {
+   "name": "How to read the Nutrition Facts label (FDA)",
+   "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+   "note": "Where carbs, fiber and added sugars appear on a label.",
+   "match": [
+    "label",
+    "net carb",
+    "sugar",
+    "fiber",
+    "serving",
+    "product"
+   ]
+  },
+  {
+   "name": "Find a registered dietitian (Academy of Nutrition and Dietetics)",
+   "url": "https://www.eatright.org/find-a-nutrition-expert",
+   "note": "Search for a dietitian who can tailor a low-carb plan to your health.",
+   "match": [
+    "medical",
+    "medication",
+    "doctor",
+    "kidney",
+    "pregnan",
+    "weight loss",
+    "meal plan",
+    "beginner"
+   ],
+   "default": true
+  },
+  {
+   "name": "Ketogenic diet studies (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ketogenic+diet",
+   "note": "Search published research on ketogenic diets.",
+   "match": [
+    "research",
+    "study",
+    "studies",
+    "trial",
+    "shows",
+    "science",
+    "evidence",
+    "new"
+   ]
+  },
+  {
+   "name": "Ketogenic diet trials (ClinicalTrials.gov)",
+   "url": "https://clinicaltrials.gov/search?intr=ketogenic%20diet",
+   "note": "Ongoing and completed clinical trials of ketogenic diets.",
+   "match": [
+    "trial",
+    "research",
+    "study",
+    "antidepressant",
+    "depression",
+    "epilepsy",
+    "cancer",
+    "mental"
+   ]
+  },
+  {
+   "name": "Dietary supplement fact sheets (NIH ODS)",
+   "url": "https://ods.od.nih.gov/factsheets/list-all/",
+   "note": "Evidence summaries for electrolytes, vitamins and supplements.",
+   "match": [
+    "supplement",
+    "electrolyte",
+    "magnesium",
+    "potassium",
+    "sodium",
+    "vitamin",
+    "keto flu",
+    "mct"
+   ]
+  },
+  {
+   "name": "Diabetes (MedlinePlus)",
+   "url": "https://medlineplus.gov/diabetes.html",
+   "note": "NIH patient information on blood sugar, diabetes and diet.",
+   "match": [
+    "diabetes",
+    "blood sugar",
+    "insulin",
+    "glucose",
+    "a1c"
+   ]
+  },
+  {
+   "name": "Dietary Guidelines for Americans",
+   "url": "https://www.dietaryguidelines.gov/",
+   "note": "The federal nutrition guidelines, useful context for any diet.",
+   "match": [
+    "heart",
+    "cholesterol",
+    "saturated",
+    "guideline"
+   ],
+   "default": true
+  }
+ ]
+}
