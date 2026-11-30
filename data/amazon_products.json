@@ -1,1 +1,570 @@
-{"products": [{"asin": "B076C4MPDX", "title": "Nutricost Premium MCT Oil Powder", "desc": "Zero net carb MCT oil powder that mixes into coffee or smoothies to support ketosis and ketogenic diets.", "tags": ["mct oil", "ketosis", "keto diet", "fat adaptation"]}, {"asin": "B088C3GF9T", "title": "150-Count Ketone Test Strips with Keto eBook", "desc": "Extra-long urine ketone strips with free app to monitor ketosis levels on a ketogenic diet.", "tags": ["ketone testing", "ketosis", "keto tracking", "ketone strips"]}, {"asin": "B07QWMM4M6", "title": "KetoBM Blood Ketone Meter Kit", "desc": "Complete blood ketone monitoring kit with meter, strips, lancing device, and lancets for precise readings.", "tags": ["ketone meter", "blood ketone", "ketosis measurement", "keto tracking"]}, {"asin": "B07Z75YQWK", "title": "Women's Health Keto Made Simple", "desc": "A practical keto cookbook and guide covering meals, snacks, and keto fundamentals.", "tags": ["keto cookbook", "low carb recipes", "ketogenic diet", "meal planning"]}, {"asin": "B07ZP2YJPG", "title": "Keto Electrolyte Capsules with MCT and Magnesium", "desc": "Electrolyte capsules with MCT, magnesium, potassium, and zinc to prevent the keto flu and stay hydrated.", "tags": ["keto electrolytes", "keto flu", "hydration", "magnesium potassium"]}, {"asin": "B099JXNWYL", "title": "Melatonin and Magnesium Sleep Capsules", "desc": "Sleep supplement combining melatonin, magnesium glycinate, and ashwagandha for restful nights on keto.", "tags": ["keto sleep", "electrolytes", "magnesium", "keto supplement"]}]}
+{
+  "products": [
+    {
+      "asin": "B076C4MPDX",
+      "title": "Nutricost Premium MCT Oil Powder",
+      "desc": "Zero net carb MCT oil powder that mixes into coffee or smoothies to support ketosis and ketogenic diets.",
+      "tags": [
+        "mct oil",
+        "ketosis",
+        "keto diet",
+        "fat adaptation"
+      ]
+    },
+    {
+      "asin": "B088C3GF9T",
+      "title": "150-Count Ketone Test Strips with Keto eBook",
+      "desc": "Extra-long urine ketone strips with free app to monitor ketosis levels on a ketogenic diet.",
+      "tags": [
+        "ketone testing",
+        "ketosis",
+        "keto tracking",
+        "ketone strips"
+      ]
+    },
+    {
+      "asin": "B07QWMM4M6",
+      "title": "KetoBM Blood Ketone Meter Kit",
+      "desc": "Complete blood ketone monitoring kit with meter, strips, lancing device, and lancets for precise readings.",
+      "tags": [
+        "ketone meter",
+        "blood ketone",
+        "ketosis measurement",
+        "keto tracking"
+      ]
+    },
+    {
+      "asin": "B07Z75YQWK",
+      "title": "Women's Health Keto Made Simple",
+      "desc": "A practical keto cookbook and guide covering meals, snacks, and keto fundamentals.",
+      "tags": [
+        "keto cookbook",
+        "low carb recipes",
+        "ketogenic diet",
+        "meal planning"
+      ]
+    },
+    {
+      "asin": "B07ZP2YJPG",
+      "title": "Keto Electrolyte Capsules with MCT and Magnesium",
+      "desc": "Electrolyte capsules with MCT, magnesium, potassium, and zinc to prevent the keto flu and stay hydrated.",
+      "tags": [
+        "keto electrolytes",
+        "keto flu",
+        "hydration",
+        "magnesium potassium"
+      ]
+    },
+    {
+      "asin": "B099JXNWYL",
+      "title": "Melatonin and Magnesium Sleep Capsules",
+      "desc": "Sleep supplement combining melatonin, magnesium glycinate, and ashwagandha for restful nights on keto.",
+      "tags": [
+        "keto sleep",
+        "electrolytes",
+        "magnesium",
+        "keto supplement"
+      ]
+    },
+    {
+      "query": "keto diet cookbook recipes",
+      "title": "The Keto Diet Cookbook",
+      "desc": "Collection of ketogenic meal recipes for low-carb cooking.",
+      "tags": [
+        "keto",
+        "recipes",
+        "meal"
+      ]
+    },
+    {
+      "query": "keto friendly snacks variety pack",
+      "title": "Keto Friendly Snack Box",
+      "desc": "Assorted low-carb snacks for ketogenic diet adherence.",
+      "tags": [
+        "keto",
+        "snacks",
+        "friendly"
+      ]
+    },
+    {
+      "query": "electrolyte powder for ketosis",
+      "title": "Keto Electrolyte Powder Mix",
+      "desc": "Electrolyte supplement formulated for ketogenic dieters.",
+      "tags": [
+        "ketosis",
+        "electrolyte",
+        "supplements"
+      ]
+    },
+    {
+      "query": "keto meal prep containers",
+      "title": "Meal Prep Container Set",
+      "desc": "Reusable containers designed for ketogenic meal planning.",
+      "tags": [
+        "keto",
+        "meal",
+        "prep"
+      ]
+    },
+    {
+      "query": "low carb bread mix",
+      "title": "Keto Bread Baking Mix",
+      "desc": "Pre-mixed flour alternative for low-carb bread baking.",
+      "tags": [
+        "keto",
+        "bread",
+        "recipes"
+      ]
+    },
+    {
+      "query": "keto macro calculator scale",
+      "title": "Digital Food Scale",
+      "desc": "Kitchen scale for weighing ingredients and tracking macros.",
+      "tags": [
+        "keto",
+        "macros",
+        "diet"
+      ]
+    },
+    {
+      "query": "grass fed butter ghee",
+      "title": "Grass Fed Ghee Butter",
+      "desc": "Pure clarified butter from grass-fed cattle.",
+      "tags": [
+        "keto",
+        "butter",
+        "fats"
+      ]
+    },
+    {
+      "query": "MCT oil capsules softgels",
+      "title": "MCT Oil Capsule Softgels",
+      "desc": "Medium-chain triglyceride capsules for ketogenic nutrition.",
+      "tags": [
+        "keto",
+        "supplements",
+        "fats"
+      ]
+    },
+    {
+      "query": "keto friendly sweetener erythritol",
+      "title": "Erythritol Sweetener Granules",
+      "desc": "Zero-carb natural sweetener for ketogenic recipes.",
+      "tags": [
+        "keto",
+        "sweeteners",
+        "recipes"
+      ]
+    },
+    {
+      "query": "keto friendly pasta noodles",
+      "title": "Low Carb Pasta Noodles",
+      "desc": "Shirataki or zucchini-based pasta alternative.",
+      "tags": [
+        "keto",
+        "meal",
+        "friendly"
+      ]
+    },
+    {
+      "query": "keto flu electrolyte drink",
+      "title": "Electrolyte Drink Powder Mix",
+      "desc": "Flavored electrolyte supplement for ketosis symptoms.",
+      "tags": [
+        "ketosis",
+        "drinks",
+        "electrolyte"
+      ]
+    },
+    {
+      "query": "keto beef jerky snacks",
+      "title": "Sugar Free Beef Jerky",
+      "desc": "Low-carb protein snack made from quality beef.",
+      "tags": [
+        "keto",
+        "snacks",
+        "beef"
+      ]
+    },
+    {
+      "query": "keto friendly cereal nuts",
+      "title": "Low Carb Granola Clusters",
+      "desc": "Nut-based breakfast alternative with minimal carbs.",
+      "tags": [
+        "keto",
+        "breakfast",
+        "snacks"
+      ]
+    },
+    {
+      "query": "intermittent fasting timer app",
+      "title": "Fasting Tracker Water Bottle",
+      "desc": "Reusable bottle with time markers for fasting periods.",
+      "tags": [
+        "keto",
+        "fast",
+        "meal"
+      ]
+    },
+    {
+      "query": "keto friendly chocolate fat bombs",
+      "title": "Keto Chocolate Fat Bombs",
+      "desc": "Pre-made low-carb chocolate snacks for recipes.",
+      "tags": [
+        "keto",
+        "snacks",
+        "recipes"
+      ]
+    },
+    {
+      "query": "ketone meter test kit",
+      "title": "Breath Ketone Meter Device",
+      "desc": "Device for measuring ketone levels from breath.",
+      "tags": [
+        "ketone",
+        "ketosis",
+        "best"
+      ]
+    },
+    {
+      "query": "keto friendly protein powder",
+      "title": "Low Carb Protein Powder",
+      "desc": "Powdered supplement with minimal carbohydrates.",
+      "tags": [
+        "keto",
+        "protein",
+        "supplements"
+      ]
+    },
+    {
+      "query": "keto diet meal plan guide",
+      "title": "30 Day Keto Meal Plan",
+      "desc": "Written meal planning guide for ketogenic diet.",
+      "tags": [
+        "keto",
+        "plan",
+        "meal"
+      ]
+    },
+    {
+      "query": "intermittent fasting water bottle",
+      "title": "Water Bottle with Measurements",
+      "desc": "Marked bottle for tracking hydration during fasting.",
+      "tags": [
+        "fast",
+        "diet",
+        "meal"
+      ]
+    },
+    {
+      "query": "keto friendly cooking oil",
+      "title": "Avocado Oil Cooking Spray",
+      "desc": "High-heat cooking oil appropriate for ketogenic cooking.",
+      "tags": [
+        "keto",
+        "fats",
+        "recipes"
+      ]
+    },
+    {
+      "query": "keto friendly sugar substitute",
+      "title": "Stevia Sweetener Packets",
+      "desc": "Natural zero-carb sweetening alternative.",
+      "tags": [
+        "keto",
+        "sweeteners",
+        "diet"
+      ]
+    },
+    {
+      "query": "keto friendly breakfast ideas",
+      "title": "Keto Breakfast Cookbook",
+      "desc": "Collection of low-carb breakfast recipes.",
+      "tags": [
+        "keto",
+        "breakfast",
+        "ideas"
+      ]
+    },
+    {
+      "query": "keto macro calculator notebook",
+      "title": "Macro Tracking Notebook",
+      "desc": "Workbook for calculating daily macronutrient targets.",
+      "tags": [
+        "keto",
+        "macros",
+        "plan"
+      ]
+    },
+    {
+      "query": "keto friendly allowed foods",
+      "title": "Keto Foods Allowed List",
+      "desc": "Complete reference guide for allowed foods.",
+      "tags": [
+        "keto",
+        "foods",
+        "allowed"
+      ]
+    },
+    {
+      "query": "keto friendly chips alternatives",
+      "title": "Low Carb Vegetable Chips",
+      "desc": "Crispy snack alternative with minimal carbs.",
+      "tags": [
+        "keto",
+        "snacks",
+        "friendly"
+      ]
+    },
+    {
+      "query": "keto friendly pizza crust",
+      "title": "Low Carb Pizza Crust Mix",
+      "desc": "Pre-made mixture for creating low-carb pizza.",
+      "tags": [
+        "keto",
+        "bread",
+        "recipes"
+      ]
+    },
+    {
+      "query": "blood glucose meter kit",
+      "title": "Blood Glucose Testing Kit",
+      "desc": "Meter and strips for monitoring blood sugar.",
+      "tags": [
+        "diet",
+        "blood",
+        "best"
+      ]
+    },
+    {
+      "query": "keto friendly lunch ideas",
+      "title": "Keto Lunch Recipe Ideas",
+      "desc": "Collection of quick ketogenic lunch recipes.",
+      "tags": [
+        "keto",
+        "meal",
+        "ideas"
+      ]
+    },
+    {
+      "query": "keto friendly snack ideas",
+      "title": "Keto Snack Ideas Cookbook",
+      "desc": "Recipe collection for low-carb snacks.",
+      "tags": [
+        "keto",
+        "snacks",
+        "ideas"
+      ]
+    },
+    {
+      "query": "best keto recipes cookbook",
+      "title": "Complete Keto Recipe Book",
+      "desc": "Comprehensive collection of ketogenic recipes.",
+      "tags": [
+        "best",
+        "recipes",
+        "meal"
+      ]
+    },
+    {
+      "query": "keto meal ideas for beginners",
+      "title": "Beginner Keto Meal Ideas",
+      "desc": "Simple ketogenic meal ideas for starters.",
+      "tags": [
+        "keto",
+        "beginners",
+        "meal"
+      ]
+    },
+    {
+      "query": "keto after cheat day",
+      "title": "Recovering After Keto Cheat",
+      "desc": "Guide for getting back into ketosis.",
+      "tags": [
+        "keto",
+        "after",
+        "cheat"
+      ]
+    },
+    {
+      "query": "keto without dairy recipes",
+      "title": "Dairy Free Keto Cookbook",
+      "desc": "Ketogenic recipes that avoid dairy products.",
+      "tags": [
+        "keto",
+        "without",
+        "recipes"
+      ]
+    },
+    {
+      "query": "best electrolyte drink mix",
+      "title": "Keto Electrolyte Drink Mix",
+      "desc": "Flavored powder for electrolyte supplementation.",
+      "tags": [
+        "best",
+        "electrolyte",
+        "drinks"
+      ]
+    },
+    {
+      "query": "carb counting food scale",
+      "title": "Carb Counting Kitchen Scale",
+      "desc": "Precise scale for measuring food portions.",
+      "tags": [
+        "diet",
+        "carbs",
+        "macros"
+      ]
+    },
+    {
+      "query": "keto friendly dinner recipes",
+      "title": "Keto Dinner Recipe Collection",
+      "desc": "Evening meal ideas for ketogenic diet.",
+      "tags": [
+        "keto",
+        "meal",
+        "recipe"
+      ]
+    },
+    {
+      "query": "keto foods to avoid list",
+      "title": "Keto Foods Avoid List",
+      "desc": "Reference guide for foods to eliminate.",
+      "tags": [
+        "keto",
+        "allowed",
+        "list"
+      ]
+    },
+    {
+      "query": "keto for beginners guide book",
+      "title": "Keto For Beginners Handbook",
+      "desc": "Introduction guide to ketogenic living.",
+      "tags": [
+        "keto",
+        "beginners",
+        "best"
+      ]
+    },
+    {
+      "query": "what causes keto flu",
+      "title": "What Causes Keto Flu",
+      "desc": "Explanation of ketosis transition symptoms.",
+      "tags": [
+        "what",
+        "causes",
+        "symptoms"
+      ]
+    },
+    {
+      "query": "best keto meal prep ideas",
+      "title": "Keto Meal Prep Strategies",
+      "desc": "Methods for preparing ketogenic meals weekly.",
+      "tags": [
+        "best",
+        "meal",
+        "prep"
+      ]
+    },
+    {
+      "query": "keto diet causes symptoms",
+      "title": "Keto Diet Initial Symptoms",
+      "desc": "Information about early ketogenic diet effects.",
+      "tags": [
+        "keto",
+        "causes",
+        "symptoms"
+      ]
+    },
+    {
+      "query": "keto friendly beef recipes",
+      "title": "Keto Beef Recipe Collection",
+      "desc": "Beef-based meals for ketogenic diet.",
+      "tags": [
+        "keto",
+        "beef",
+        "recipes"
+      ]
+    },
+    {
+      "query": "long term keto health effects",
+      "title": "Long Term Keto Health Info",
+      "desc": "Research on extended ketogenic diet use.",
+      "tags": [
+        "long",
+        "keto",
+        "effects"
+      ]
+    },
+    {
+      "query": "best electrolyte sources keto",
+      "title": "Electrolyte Sources For Keto",
+      "desc": "Natural foods high in electrolytes.",
+      "tags": [
+        "best",
+        "electrolyte",
+        "foods"
+      ]
+    },
+    {
+      "query": "keto diet research studies",
+      "title": "Scientific Keto Diet Studies",
+      "desc": "Overview of peer-reviewed ketogenic research.",
+      "tags": [
+        "keto",
+        "research",
+        "science"
+      ]
+    },
+    {
+      "query": "keto friendly vegetable recipes",
+      "title": "Keto Vegetable Recipe Ideas",
+      "desc": "Low-carb vegetable preparation recipes.",
+      "tags": [
+        "keto",
+        "vegetables",
+        "recipes"
+      ]
+    },
+    {
+      "query": "keto friendly fruit recipes",
+      "title": "Keto Friendly Fruit Recipes",
+      "desc": "Low-carb recipes using allowed fruits.",
+      "tags": [
+        "keto",
+        "fruit",
+        "recipes"
+      ]
+    },
+    {
+      "query": "keto calories tracking guide",
+      "title": "Keto Calorie Tracking Notebook",
+      "desc": "Journal for recording daily caloric intake.",
+      "tags": [
+        "keto",
+        "calories",
+        "diet"
+      ]
+    },
+    {
+      "query": "best keto grocery list",
+      "title": "Complete Keto Grocery List",
+      "desc": "Shopping list for ketogenic staple foods.",
+      "tags": [
+        "best",
+        "grocery",
+        "list"
+      ]
+    },
+    {
+      "query": "what is ketone body",
+      "title": "What Are Ketone Bodies",
+      "desc": "Explanation of ketone metabolism.",
+      "tags": [
+        "what",
+        "ketone",
+        "explained"
+      ]
+    }
+  ]
+}
