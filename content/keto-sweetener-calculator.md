@@ -1,5 +1,5 @@
 ---
-title: "Keto Sweetener Conversion Calculator: Find the Perfect Substitute"
+title: "Keto Sweetener Conversion Calculator for Baking"
 hide_title: true
 date: 2026-06-10
 slug: "keto-sweetener-conversion"

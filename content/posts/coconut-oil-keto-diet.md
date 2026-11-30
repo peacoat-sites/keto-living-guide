@@ -2,7 +2,7 @@
 title: "Coconut Oil for Keto: What Its Fats Actually Do"
 date: 2026-11-22T19:58:53.618828+00:00
 draft: false
-description: "Learn how coconut oil supports ketosis with MCT benefits, dosage recommendations, and what science actually shows about keto fat sources."
+description: "Coconut oil is a source of MCTs that the liver converts to ketones readily. See how it fits a keto diet, how to add it, and the cholesterol question."
 image: "/img/heroes/13821842.jpg"
 categories: ["basics"]
 tags: ["coconut", "keto", "diet"]
