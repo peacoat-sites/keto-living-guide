@@ -1,6 +1,9 @@
 {{- $dest := .Destination -}}
-{{- if and site.Params.hide_amazon (or (strings.Contains $dest "amazon.com") (strings.Contains $dest "amzn.to")) -}}
+{{- $isAmazon := or (strings.Contains $dest "amazon.com") (strings.Contains $dest "amzn.to") -}}
+{{- if and $isAmazon site.Params.hide_amazon -}}
 {{ .Text | safeHTML }}
+{{- else if $isAmazon -}}
+<a href="{{ partial "amazon-url.html" $dest | safeURL }}" target="_blank" rel="nofollow sponsored noopener"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
 {{- else -}}
 <a href="{{ $dest | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
 {{- end -}}
