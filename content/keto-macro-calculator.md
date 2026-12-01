@@ -6,7 +6,7 @@ date: 2026-05-21
 layout: "page"
 author: "Ryan Park"
 author_slug: "ryan-park"
-author_title: "Fitness Editor"
+author_title: "Keto and Training"
 ---
 ## Keto Macro Calculator
 

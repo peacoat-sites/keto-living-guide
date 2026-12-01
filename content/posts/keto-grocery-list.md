@@ -34,7 +34,7 @@ This article is a practical fix for that. No philosophy about why keto works. No
 
 ## The Logic Behind a Keto Grocery List (Before You Buy Anything)
 
-Before we get into specific foods, here's the key thing: keto isn't just "low carb." It's low enough in carbs, typically under 20-50 grams of net carbs per day, to push your body into ketosis, where fat becomes the primary fuel source. That threshold matters because it determines which foods you can buy in bulk and which ones need careful portioning.
+Before we get into specific foods, here's the key thing: keto isn't just "low carb." It's low enough in carbs, typically under 20-50 grams of net carbs per day, to push your body into ketosis, where fat becomes the primary fuel source. That threshold matters because it determines which foods you can buy in bulk and which ones need careful portioning. To see what a list like this costs right now, our [keto grocery prices](/keto-grocery-prices/) tracker updates average U.S. prices for the staples every month.
 
 When people start building a keto grocery list, they often make this mistake: they try to find keto-labeled replacements for every food they used to eat. Wrong move. The real goal is to build a working collection of naturally low-carb whole foods that are satisfying, affordable, and fast to prepare. The packaged keto products, the bars, the chips, the cookies, have a place. Just not as your foundation.
 

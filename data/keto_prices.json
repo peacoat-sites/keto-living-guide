@@ -1,0 +1,173 @@
+{
+ "title": "Keto Grocery Price Index, October 2026",
+ "as_of": "BLS average prices for October 2026, retrieved 2026-11-30",
+ "source": "U.S. Bureau of Labor Statistics, Average Price Data (U.S. city average)",
+ "source_url": "https://www.bls.gov/cpi/factsheets/average-prices.htm",
+ "findings": [
+  "A sample weekly keto grocery list (two dozen eggs, two pounds each of ground beef and chicken breast, plus bacon, sirloin, butter, cheddar, lettuce and tomatoes) cost $61.03 at average U.S. prices in October 2026.",
+  "That is -4.4% from September 2025, compared with +2.2% for all grocery prices (CPI food at home).",
+  "Since January 2020 the same list is up +40.7%, versus +32.8% for groceries overall.",
+  "Biggest increases since September 2025: iceberg lettuce (+13.3%), tomatoes (+9.1%), ground beef (+6.8%). Biggest drops: eggs (-33.5%), butter (-16.9%)."
+ ],
+ "bars": {
+  "title": "Price change since January 2020",
+  "items": [
+   {
+    "label": "Ground beef",
+    "value": 73.8,
+    "display": "+73.8%"
+   },
+   {
+    "label": "Sirloin steak",
+    "value": 64.1,
+    "display": "+64.1%"
+   },
+   {
+    "label": "Eggs",
+    "value": 58.8,
+    "display": "+58.8%"
+   },
+   {
+    "label": "Iceberg lettuce",
+    "value": 46.3,
+    "display": "+46.3%"
+   },
+   {
+    "label": "Chicken breast",
+    "value": 34.0,
+    "display": "+34.0%"
+   },
+   {
+    "label": "Bacon",
+    "value": 21.5,
+    "display": "+21.5%"
+   },
+   {
+    "label": "Cheddar cheese",
+    "value": 17.7,
+    "display": "+17.7%"
+   },
+   {
+    "label": "Butter",
+    "value": 2.9,
+    "display": "+2.9%"
+   },
+   {
+    "label": "Tomatoes",
+    "value": -6.2,
+    "display": "-6.2%"
+   }
+  ]
+ },
+ "note": "Prices are BLS average retail prices, U.S. city average, not seasonally adjusted. The year-earlier column uses September 2025 because BLS did not publish prices for October 2025. Weekly list quantities: eggs 2 dozen, ground beef 2 lb, chicken breast 2 lb, and 1 lb each of the rest. CPI food at home is the BLS Consumer Price Index for groceries. Your store and region will differ from the national average.",
+ "search": false,
+ "columns": [
+  {
+   "key": "item",
+   "label": "Item",
+   "primary": true
+  },
+  {
+   "key": "now",
+   "label": "October 2026"
+  },
+  {
+   "key": "ago",
+   "label": "September 2025"
+  },
+  {
+   "key": "chg",
+   "label": "Change"
+  },
+  {
+   "key": "base",
+   "label": "Jan 2020"
+  },
+  {
+   "key": "since",
+   "label": "Since Jan 2020"
+  }
+ ],
+ "rows": [
+  {
+   "item": "Eggs, grade A large (per dozen)",
+   "now": "$2.32",
+   "ago": "$3.49",
+   "chg": "-33.5%",
+   "base": "$1.46",
+   "since": "+58.8%"
+  },
+  {
+   "item": "Ground beef, 100% beef (per lb)",
+   "now": "$6.75",
+   "ago": "$6.32",
+   "chg": "+6.8%",
+   "base": "$3.89",
+   "since": "+73.8%"
+  },
+  {
+   "item": "Bacon, sliced (per lb)",
+   "now": "$6.69",
+   "ago": "$7.29",
+   "chg": "-8.3%",
+   "base": "$5.50",
+   "since": "+21.5%"
+  },
+  {
+   "item": "Chicken breast, boneless (per lb)",
+   "now": "$4.10",
+   "ago": "$4.17",
+   "chg": "-1.7%",
+   "base": "$3.06",
+   "since": "+34.0%"
+  },
+  {
+   "item": "Sirloin steak, USDA Choice, boneless (per lb)",
+   "now": "$13.85",
+   "ago": "$14.13",
+   "chg": "-2.0%",
+   "base": "$8.44",
+   "since": "+64.1%"
+  },
+  {
+   "item": "Butter, stick (per lb)",
+   "now": "$3.98",
+   "ago": "$4.79",
+   "chg": "-16.9%",
+   "base": "$3.86",
+   "since": "+2.9%"
+  },
+  {
+   "item": "Cheddar cheese (per lb)",
+   "now": "$6.13",
+   "ago": "$6.05",
+   "chg": "+1.3%",
+   "base": "$5.20",
+   "since": "+17.7%"
+  },
+  {
+   "item": "Iceberg lettuce (per lb)",
+   "now": "$1.96",
+   "ago": "$1.73",
+   "chg": "+13.3%",
+   "base": "$1.34",
+   "since": "+46.3%"
+  },
+  {
+   "item": "Tomatoes, field grown (per lb)",
+   "now": "$2.08",
+   "ago": "$1.91",
+   "chg": "+9.1%",
+   "base": "$2.22",
+   "since": "-6.2%"
+  },
+  {
+   "item": "Weekly keto list (total)",
+   "now": "$61.03",
+   "ago": "$63.87",
+   "chg": "-4.4%",
+   "base": "$43.39",
+   "since": "+40.7%"
+  }
+ ]
+}

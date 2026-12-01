@@ -47,5 +47,18 @@
       "list"
     ],
     "desc": "Build a ready-to-shop keto grocery list organized by aisle."
+  },
+  {
+    "label": "Keto Grocery Prices",
+    "url": "/keto-grocery-prices/",
+    "icon": "📊",
+    "match": [
+      "budget",
+      "grocery",
+      "cheap",
+      "shopping list",
+      "cost"
+    ],
+    "desc": "What a weekly keto shopping list costs this month at average U.S. prices."
   }
 ]
