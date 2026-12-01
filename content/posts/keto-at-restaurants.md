@@ -27,7 +27,7 @@ faqs:
     a: "Estimate conservatively: assume sauces add 5-10g each, assume a restaurant protein portion is 6-8oz, and use an app like Cronometer or Carb Manager to build a rough analog from known ingredients. It won't be exact, but it keeps you in the right order of magnitude."
 ---
 
-Most keto advice about eating out is written by someone who cooked every meal at home for six months straight and then declared restaurants "totally manageable." I'll be honest: the first time I tried to stay keto at a sit-down restaurant, I thought I had it handled, ordered a "bunless burger with extra lettuce," and then watched the server bring me a sad pile of iceberg with a patty balanced on top, plus a side of fries "because those come with it." I ate the burger. I picked at the fries. I told myself I'd been mostly keto.
+Most keto advice about eating out is written by someone who cooked every meal at home for six months straight and then declared restaurants "totally manageable." The reality is messier. Say you order a "bunless burger with extra lettuce." What can arrive is a pile of iceberg with a patty balanced on top, plus a side of fries "because those come with it." Plenty of people eat the burger, pick at the fries, and tell themselves they were mostly keto. The fix is to spell out every part of the order: no bun, no fries, and name the side you want instead, such as a side salad or steamed vegetables.
 
 That was years ago. Much of the difficulty with restaurant eating happens before anyone looks at the menu.
 
@@ -55,7 +55,7 @@ This is where most articles give you a generic "ask for no bun!" tip. You alread
 
 **Steakhouses** are genuinely the easiest. A ribeye or New York strip with a side of sauteed spinach or asparagus, no sauce or sauce on the side, gets you under 10g net carbs almost every time. The one thing people miss: compound butters on steaks often contain honey or brown sugar. Ask. Sounds fussy but takes four seconds.
 
-**Mexican** is trickier than people think but more workable than they fear. A fajita plate with the proteins, peppers, and onions but no tortillas, no rice, no beans, and you ask for a side of guacamole and sour cream. That's a solid meal. The problem: fajita marinades frequently contain sugar or citrus-juice blends that spike carbs. I'll be honest, I don't stress this much because the quantities are small, but if you're very sensitive, it's worth knowing. Avoid the chips-and-salsa breadbasket situation entirely by asking them to skip it when you sit down.
+**Mexican** is trickier than people think but more workable than they fear. A fajita plate with the proteins, peppers, and onions but no tortillas, no rice, no beans, and you ask for a side of guacamole and sour cream. That's a solid meal. The problem: fajita marinades frequently contain sugar or citrus-juice blends that spike carbs. The quantities are usually small, so most people can let this go, but if you're very sensitive, ask how the meat is marinated. Avoid the chips-and-salsa breadbasket situation entirely by asking them to skip it when you sit down.
 
 **Thai and Chinese** require the most care. Sauces in these cuisines, oyster sauce, hoisin, sweet chili, plum sauce, are often loaded with sugar. Stir-fries with clear garlic-ginger sauces are safer. Thai basil stir-fry (pad kra pao) made with fish sauce and minimal sugar is a reasonable pick. Explicit request: "no sugar in the sauce if possible" will sometimes get you a shrug, sometimes genuine accommodation. Worth asking.
 
@@ -78,7 +78,7 @@ This is where most articles give you a generic "ask for no bun!" tip. You alread
 
 Wine and spirits are carb-manageable. Dry red and white wines run 3-4g per 5oz pour. Spirits (whiskey, tequila, vodka) are essentially zero carbs. The problem is that alcohol slows fat oxidation for several hours after drinking, meaning your body deprioritizes ketone production while it clears the ethanol. A couple of drinks won't kick you out of ketosis for days, but they will slow things down.
 
-I don't tell clients to avoid alcohol completely at restaurants. For most people that's not realistic long-term. What I do say: skip the cocktails with simple syrups, juice mixers, or flavored sodas, those can run 20-30g of carbs in a single drink. A vodka soda with a lime wedge is fine. A mango margarita is not.
+Avoiding alcohol completely at restaurants isn't realistic long-term for most people, so aim for smarter choices instead. Skip the cocktails with simple syrups, juice mixers, or flavored sodas, those can run 20-30g of carbs in a single drink. A vodka soda with a lime wedge is fine. A mango margarita is not.
 
 ## When Things Go Sideways
 
@@ -96,7 +96,7 @@ Result: Clients who do this consistently report fewer "blown nights" and less al
 
 Scenario three: you order carefully, feel good about the meal, then wonder the next morning why your blood glucose or ketones look odd.
 
-What I tell people in this situation: restaurant kitchens share prep equipment, sauces carry over between dishes, and cross-contamination with starches is common. If you're highly sensitive or using keto for medical reasons, you'll need to be more specific with your requests, and even then, some variance is unavoidable. I don't have good numbers on exactly how often this happens, so I can't quantify it confidently, but it's real enough that I flag it for clients with very tight therapeutic targets.
+Here is what can explain it: restaurant kitchens share prep equipment, sauces carry over between dishes, and cross-contamination with starches is common. If you're highly sensitive or using keto for medical reasons, you'll need to be more specific with your requests, and even then, some variance is unavoidable. There are no good numbers on exactly how often this happens, so it can't be quantified confidently, but it's real enough that anyone with very tight therapeutic targets should treat restaurant meals as less predictable, ask how dishes are prepared, and test or log results after eating out to spot patterns.
 
 ## Sources
 

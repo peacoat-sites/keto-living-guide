@@ -19,16 +19,16 @@ faqs:
   - q: "Should I do a prolonged fast (48-72 hours) after a cheat day?"
     a: "Rarely necessary, and often counterproductive. A 14-16 hour overnight fast followed by normal keto eating is enough for most people. Multi-day fasts after a single cheat day are overkill, can disrupt training, and tend to create a punishing relationship with food that makes future cheat days more likely, not less."
   - q: "Will I re-experience keto flu after a cheat day?"
-    a: "If you've been keto-adapted for several months, probably not in a significant way. You might feel a bit foggy or tired for 12-24 hours. Electrolytes help (sodium in particular; something like LMNT electrolyte packets is what I keep on hand). If you had a truly extended carb-heavy period (multiple days), some mild keto flu symptoms are possible."
+    a: "If you've been keto-adapted for several months, probably not in a significant way. You might feel a bit foggy or tired for 12-24 hours. Electrolytes help, sodium in particular, so a sodium-rich electrolyte mix or a glass of broth works well. If you had a truly extended carb-heavy period (multiple days), some mild keto flu symptoms are possible."
   - q: "Do exogenous ketones help get back into ketosis faster?"
     a: "They raise your blood ketone reading, but they don't accelerate glycogen depletion or get you into dietary ketosis faster. Exercise is a better investment of your time and money. Save the exogenous ketones for managing energy during the re-entry window, not as evidence you've arrived."
   - q: "How do I know I'm actually back in ketosis?"
     a: "A blood ketone meter is the only reliable method. Target above 0.5 mmol/L, ideally tested in the morning before eating. Urine strips can work as a rough check but are unreliable once you're adapted, because your body gets more efficient at using ketones and excretes fewer of them. Don't test right after taking MCT oil or exogenous ketones; wait at least a few hours for a clean reading."
 ---
 
-Most people think a cheat day sets them back a week. I used to believe that too, and I'd spiral into guilt and then a second cheat day, then a third, because "well, I already blew it." It took me an embarrassingly long time to learn that the physiology is actually more forgiving than the keto community tends to let on, and also that there are specific things you can do in the 24-48 hours after a carb-heavy meal that genuinely speed the return to fat-burning. Not magic. Not broscience. Just stuff that works, with a few caveats.
+Most people think a cheat day sets them back a week. That belief often leads to guilt, then a second cheat day, then a third, because "well, I already blew it." The physiology is actually more forgiving than the keto community tends to let on, and there are specific things you can do in the 24-48 hours after a carb-heavy meal that genuinely speed the return to fat-burning. Not magic. Not broscience. Just stuff that works, with a few caveats.
 
-I'll be honest: the internet version of this topic is mostly noise. You'll find people telling you to do a 72-hour fast, or chug MCT oil, or take exogenous ketones, and the evidence behind a lot of that is thinner than they admit. What surprised me, when I actually sat with the research on glycogen repletion and ketone production, was how much the timeline varies between individuals and how few of the popular "re-entry tricks" have been tested in controlled settings. Some of them probably help at the margins. Some are probably placebo. I'll tell you which is which, as best I can.
+Let's be honest: the internet version of this topic is mostly noise. You'll find people telling you to do a 72-hour fast, or chug MCT oil, or take exogenous ketones, and the evidence behind a lot of that is thinner than they admit. The research on glycogen repletion and ketone production shows the timeline varies a lot between individuals, and few of the popular "re-entry tricks" have been tested in controlled settings. Some of them probably help at the margins. Some are probably placebo. This article sorts out which is which, as best the evidence allows.
 
 The short version: most people return to measurable ketosis (blood ketones above 0.5 mmol/L) within 24-72 hours of cutting carbs again, depending on how much they ate, how metabolically adapted they are, and how active they are in the aftermath.
 
@@ -40,21 +40,21 @@ After a carb load, your liver and muscles refill their glycogen stores, insulin 
 
 The average person stores somewhere around 400-500 grams of glycogen total (about 100g in the liver, the rest in muscle). During a typical cheat day, most people eat somewhere between 150-400g of [net carbs](/net-carbs-vs-total-carbs/), so you're not necessarily filling the tank to the brim, especially if you ate a late lunch and an early dinner versus grazing all day. The timeline is not universal.
 
-What surprised me going deeper here was how much the *type* of carbs matters less than people think. Fructose gets processed differently (it's metabolized primarily in the liver and has a modest effect on muscle glycogen), but in practical terms, a big pasta dinner versus a big pizza dinner is not going to meaningfully change your re-entry timeline. Total carb load matters. Type, less so.
+The *type* of carbs matters less than most people think. Fructose gets processed differently (it's metabolized primarily in the liver and has a modest effect on muscle glycogen), but in practical terms, a big pasta dinner versus a big pizza dinner is not going to meaningfully change your re-entry timeline. Total carb load matters. Type, less so.
 
 ## The Actual Strategy, Step by Step
 
-Here's what I'd tell a client walking into my office the morning after Thanksgiving dinner:
+Here's the plan to follow the morning after a big holiday dinner like Thanksgiving:
 
 **1. Don't panic, and don't extend the cheat.** The single biggest mistake is the "I already blew it" mindset that turns one cheat day into four. Go back to your normal keto eating immediately. Not tomorrow. Today.
 
-**2. Skip breakfast if you can tolerate it.** A 14-16 hour overnight fast (your last cheat meal was dinner, you skip breakfast, you eat a keto lunch) is probably the most practical and evidence-adjacent thing you can do. You're not extending the glycogen depletion phase artificially; you're just not interrupting it. I don't have strong randomized trial data for this specific scenario, but the mechanistic logic holds up, and in my clinical experience the clients who fast the morning after are consistently back in ketosis faster.
+**2. Skip breakfast if you can tolerate it.** A 14-16 hour overnight fast (your last cheat meal was dinner, you skip breakfast, you eat a keto lunch) is probably the most practical and evidence-adjacent thing you can do. You're not extending the glycogen depletion phase artificially; you're just not interrupting it. There is no strong randomized trial data for this specific scenario, but the mechanistic logic holds up: without incoming carbs, glycogen keeps draining and ketone production can resume sooner. If you feel shaky or get a headache, eat a keto meal and move on.
 
 **3. Get in some exercise.** This is the one I'd prioritize over almost everything else. A 45-60 minute moderate-intensity workout (a brisk walk plus some resistance training, or a zone 2 bike ride) burns through glycogen meaningfully. You don't need to punish yourself with a two-hour session; that's not useful and may be counterproductive if you're already stressed.
 
 **4. Eat clean keto for the next 24-48 hours.** No sneaky carbs. No "just a few crackers." Hit your fat targets, moderate protein, carbs under 20g net. Electrolytes matter here too, because you'll lose sodium and potassium quickly as you drop water weight from glycogen.
 
-**5. Test your ketones, but don't obsess.** If you have a blood ketone meter (the [Keto-Mojo GK+](https://www.amazon.com/dp/B07ZFC57XQ?tag=contentportfo-20) is the one I recommend to clients, around $50 for the device plus strips), check at 24 hours and again at 48. Urine strips are fine for rough confirmation but notoriously unreliable for exact levels. Don't test every two hours. You'll just stress yourself out.
+**5. Test your ketones, but don't obsess.** If you have a blood ketone meter (the [Keto-Mojo GK+](https://www.amazon.com/dp/B07ZFC57XQ?tag=contentportfo-20) is a popular option, around $50 for the device plus strips), check at 24 hours and again at 48. Urine strips are fine for rough confirmation but notoriously unreliable for exact levels. Don't test every two hours. You'll just stress yourself out.
 
 ## How Long Will It Actually Take?
 
@@ -69,9 +69,9 @@ This is where I want to give you real numbers instead of vague reassurance.
 | Came back after months off keto | 5-7 days | Essentially starting over |
 | Added exercise + fasted the morning after | Subtract ~6-12 hours from above | Not a guarantee, but consistent pattern |
 
-These numbers come from a combination of what I've tracked with clients using blood meters and the published literature on glycogen depletion rates. They're estimates, not guarantees. Individual variation is real.
+These numbers are rough estimates based on the published literature on glycogen depletion rates, not guarantees. Individual variation is real, so treat the ranges as a guide and let your own meter readings at 24 and 48 hours tell you where you actually stand.
 
-## On Exogenous Ketones: I'll Be Blunt
+## On Exogenous Ketones: A Blunt Assessment
 
 Products like HVMN Ketone-IQ (currently around $30-40 for a small bottle) or various beta-hydroxybutyrate (BHB) salt powders will raise your blood ketone reading. They will not make you burn fat faster. This distinction matters, and I think the marketing around these products is genuinely misleading.
 

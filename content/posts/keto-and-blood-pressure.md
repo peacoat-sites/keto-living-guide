@@ -20,7 +20,7 @@ faqs:
  - q: "Why did my blood pressure go up when I started keto?"
    a: "Almost certainly electrolytes. The kidneys excrete sodium rapidly in the first week or two, which can cause compensatory effects that spike pressure transiently. Adding sodium, potassium, and magnesium usually resolves this within a day or two."
  - q: "Can keto replace blood pressure medication?"
-   a: "Sometimes, under medical supervision. I've seen clients go from two medications to none after sustained keto plus weight loss. But this requires physician oversight and proper monitoring. Don't taper medication on your own."
+   a: "Sometimes, under medical supervision. People can reduce or stop blood pressure medication after sustained keto plus weight loss, and some go from two medications to none. But this requires physician oversight and proper monitoring. Don't taper medication on your own."
  - q: "How much salt should I eat on keto if I have high blood pressure?"
    a: "This is where standard advice gets it wrong. 'Low salt' is the default hypertension recommendation, but keto increases sodium excretion. Most people doing keto need more sodium than they think, even with high blood pressure. Aim for 2-3g of sodium daily and adjust based on symptoms and blood pressure readings, ideally with guidance from a clinician who understands low-carb physiology."
 lastmod: 2026-11-16T16:00:00Z
@@ -52,9 +52,9 @@ This is where standard keto advice often fails.
 
 When the kidneys shift into sodium-excretion mode, they don't just lose sodium. Potassium and magnesium follow. If you're not replacing those minerals, several things go wrong: heart palpitations, muscle cramps, fatigue. But also, paradoxically, blood pressure can spike or become erratic.
 
-The first week I put myself on a strict ketogenic diet (I was documenting the experience for a presentation), my blood pressure jumped to 147/92 on day four. I wasn't eating more salt; I was losing electrolytes faster than I was replacing them and my body was compensating. Adding 2-3g of sodium, 1-2g of potassium, and 300-400mg of magnesium daily fixed it within 48 hours.
+Electrolyte loss can push blood pressure up in the first week of a strict ketogenic diet. Say you start keto, eat no more salt than before, and by day four your home readings climb to 147/92 (an example, not a measurement). The likely cause is that you are losing electrolytes faster than you replace them, and your body is compensating. A common fix is adding 2-3g of sodium, 1-2g of potassium, and 300-400mg of magnesium daily, then rechecking within 48 hours. If readings stay high, call your doctor.
 
-If you're tracking this at home, a good kitchen scale and a reliable electrolyte supplement make a real difference. I've recommended [LMNT electrolytes](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20) to dozens of clients because the sodium:potassium:magnesium ratios are actually sensible (unlike most sports drinks that are mostly sugar and sodium). (Full disclosure: this site may earn a commission on purchases made through these links.)
+If you're tracking this at home, a good kitchen scale and a reliable electrolyte supplement make a real difference. [LMNT electrolytes](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20) is one option worth a look because the sodium:potassium:magnesium ratios are sensible (unlike most sports drinks that are mostly sugar and sodium). Check the label for your own numbers against the daily targets above. (Full disclosure: this site may earn a commission on purchases made through these links.)
 
 The scenario plays out like this more than people realize:
 
@@ -68,7 +68,7 @@ Pay attention here, because this is where things get medically significant.
 
 If you're taking an ACE inhibitor, ARB, or diuretic, and you start keto, your blood pressure may drop faster than expected. That's not a win if your medication dose was calibrated for your pre-keto physiology. The combination of dietary sodium loss plus a diuretic can push people into hypotension (dizziness, fainting, dangerous falls in older adults).
 
-A reader, Mark from Portland, emailed me earlier this year after starting keto while on lisinopril. Within two weeks he was getting dizzy when he stood up. His doctor pulled his blood pressure: it was running 98/62. He needed his dose adjusted down, not because something went wrong, but because keto was working.
+Picture a hypothetical reader who starts keto while on lisinopril. Within two weeks he gets dizzy when he stands up. His doctor checks his blood pressure and finds it running 98/62. He needs his dose adjusted down, not because something went wrong, but because keto was working. If you take blood pressure medication, dizziness on standing is a sign to measure your pressure and call your prescriber.
 
 This is the right problem to have. But you need to be monitoring, and your prescribing physician needs to know you've changed your diet. "I started keto" is a clinically relevant piece of information, not just a lifestyle update.
 

@@ -41,7 +41,7 @@ When you cut carbohydrates low enough (typically under 20-50g [net carbs](/net-c
 
 So you're literally breathing out a byproduct of fat metabolism. In a weird way, it's confirmation the process is working. That doesn't make a job interview any less stressful, but it helps to know you're not sick and your oral hygiene isn't failing you.
 
-What surprises a lot of people: brushing more doesn't fix it. I had a client last year who started brushing four times a day and gargling with Listerine after every meal, got increasingly frustrated when nothing changed, and finally emailed me in week two convinced something was wrong. Nothing was wrong. She was just exhaling ketones. Mouthwash addresses bacterial odor; this is metabolic.
+What surprises a lot of people: brushing more doesn't fix it. Say you start brushing four times a day and gargling with mouthwash after every meal, then get frustrated when nothing changes and start to think something is wrong. Nothing is wrong. You're just exhaling ketones. Mouthwash addresses bacterial odor; this is metabolic. A quick check: if the smell is fruity or like nail polish remover and shows up in the first weeks of keto, it's almost certainly acetone. If it smells sour or rotten and comes with a coated tongue or gum soreness, bacteria are the more likely cause.
 
 ## Why Some People Have It Worse
 
@@ -80,7 +80,7 @@ The internet offers a lot of remedies. Most of them work on different problems t
 
 ## The Diabetic Ketoacidosis Question
 
-I get this one regularly, so worth addressing directly: keto breath and DKA breath smell similar because they're caused by the same compound. But the comparison ends there.
+Readers often ask about this one, so it's worth addressing directly: keto breath and DKA breath smell similar because they're caused by the same compound. But the comparison ends there.
 
 In diabetic ketoacidosis, ketone levels in blood can reach 20 mmol/L or higher. In dietary ketosis, you're typically working in the 0.5-3 mmol/L range, occasionally higher in extended fasting. The smell intensity in DKA is dramatically more pronounced; people around the patient can usually detect it without being close. If you're a non-diabetic eating a ketogenic diet, you're not at risk for DKA, you don't have the insulin signaling problem that drives uncontrolled ketone production. If you're a type 1 diabetic or have type 2 with insulin issues, talk to your doctor before doing keto. That's not a disclaimer for its own sake; it's actually important here.
 
@@ -88,7 +88,7 @@ In diabetic ketoacidosis, ketone levels in blood can reach 20 mmol/L or higher. 
 
 Client on strict 20g carb keto, sedentary, eating ~180g protein daily → cut protein to 130g, added a third glass of water daily, spread eating over a wider window → reported noticeable improvement by day 12, described breath as "almost normal" by week six.
 
-Reader who emailed me in early 2026 eating 1,200 calories daily on keto for fast weight loss, strong acetone breath from week one → raised intake to 1,500 and added an electrolyte supplement (she was using [LMNT](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20), which I've recommended to clients for years) → breath peaked around week two then faded significantly by week five as adaptation caught up.
+Say a reader is eating 1,200 calories daily on keto for fast weight loss and has strong acetone breath from week one → raises intake to 1,500 and adds an electrolyte supplement (such as [LMNT](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20)) → breath peaks around week two, then fades significantly by week five as adaptation catches up. These numbers are a hypothetical example, not a promise of timing.
 
 Endurance athlete cycling keto for body composition, measuring blood ketones daily → ketones consistently above 2.5 mmol/L, strong breath → introduced targeted carbohydrates around training sessions (not a full cyclical keto approach, just 20-30g around workouts) → ketones dropped to 1.2-1.8 mmol/L range, breath reduced substantially.
 

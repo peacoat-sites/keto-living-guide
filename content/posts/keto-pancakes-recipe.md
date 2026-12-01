@@ -19,7 +19,7 @@ faqs:
   - q: "Will these ever be as fluffy as regular pancakes?"
     a: "No. They're an egg-based pancake, not a wheat flour pancake, so the mechanism is completely different. But that's not a failure. They're denser, richer, and they keep you full. Once you stop measuring them against regular pancakes, you'll probably prefer them."
   - q: "Can I make these vegan or dairy-free?"
-    a: "You need eggs for the structure to work. You could technically use a flax egg or chia egg replacement, but you'd be using something that doesn't function the same way, and the results would be unpredictable. I haven't tested it because the whole point of this recipe is that it works reliably."
+    a: "You need eggs for the structure to work. A flax egg or chia egg is the usual substitute, but it gels instead of setting and traps no air, so it does not bind or firm up the way whole eggs do. Expect a fragile, gummy pancake that is hard to flip. This recipe is built around eggs, so if you must avoid them, treat any substitute as a separate experiment and start with a small batch."
   - q: "How many carbs are actually in these?"
     a: "Four eggs, two tablespoons of almond flour, one tablespoon of coconut oil (which has zero carbs), and a tiny bit of vanilla and sweetener comes to about 3.5 to 4 grams of net carbs per pancake, depending on which sweetener. The almond flour contributes most of them, and eggs are nearly zero. This assumes you're not loading them with a cup of syrup, which would blow that up."
   - q: "Do I need special keto pancake mix?"
@@ -29,17 +29,17 @@ lastmod: 2026-11-16T16:00:00Z
 
 Keto pancakes can easily turn out dense and eggy if the technique isn't right, with a texture more like slightly sweet rubber.
 
-Here's what changed: I stopped thinking of keto pancakes as a workaround and started treating them as their own thing. They're not going to taste like Aunt Jemima, and honestly, once you get over that expectation, they're better in ways regular pancakes aren't: denser, richer, and they don't leave you hungry two hours later.
+Here's the shift that helps: stop thinking of keto pancakes as a workaround and treat them as their own thing. They're not going to taste like Aunt Jemima, and once you let go of that expectation, they're better in ways regular pancakes aren't: denser, richer, and less likely to leave you hungry two hours later.
 
 This is the thing most recipes get wrong. They try too hard to fake the fluffiness of regular pancakes, load them with xanthan gum or psyllium husk, and end up with something that tastes like health food. The best keto pancakes lean into what they actually are: an egg-based platform for toppings.
 
 ## The Core Recipe That Actually Works
 
-Let me give you the formula I've landed on after making these probably 200 times (which is, okay, maybe a lot, but I like having a solid breakfast).
+Here is the formula that works best. It is simple enough to repeat every morning without thinking about it, and that kind of reliability is what makes a breakfast stick.
 
 Four ingredients, done right:
 
-Four large eggs, two tablespoons of almond flour, one tablespoon of coconut oil or butter (melted), and half a teaspoon of vanilla. A pinch of cinnamon and a tiny bit of sweetener if you want it (I use two grams of monk fruit, but honestly, vanilla does most of the work).
+Four large eggs, two tablespoons of almond flour, one tablespoon of coconut oil or butter (melted), and half a teaspoon of vanilla. Add a pinch of cinnamon and a tiny bit of sweetener if you want it (two grams of monk fruit is plenty, but vanilla does most of the work).
 
 That's your base. It makes three to four pancakes depending on how thick you go.
 
@@ -73,9 +73,9 @@ This is where keto pancakes shine.
 
 Real butter melts perfectly. For syrup, Lakanto and Huuhkajat are popular choices. They're expensive (about $10 to $14 per bottle), but they don't have that chemical aftertaste a lot of the cheaper monk fruit syrups do. A tablespoon of the good stuff changes the whole experience.
 
-But here's what I tell people: use these as a delivery mechanism for things you actually like. Cream cheese mixed with crushed pecans and a bit of cinnamon. Smoked salmon and a dollop of sour cream (yes, really). Greek yogurt with berries and a drizzle of almond butter.
+Use these as a delivery mechanism for things you actually like. Cream cheese mixed with crushed pecans and a bit of cinnamon. Smoked salmon and a dollop of sour cream (yes, really). Greek yogurt with berries and a drizzle of almond butter.
 
-One person I worked with made these with savory toppings mostly: a fried egg on top, some sharp cheddar, a couple slices of bacon. Made four pancakes, turned them into a breakfast sandwich situation. That person had a way better relationship with these pancakes than someone trying to recreate IHOP at home.
+Savory toppings are worth trying too. Say you put a fried egg on top, add some sharp cheddar and a couple slices of bacon, then fold it over or stack two pancakes. That turns them into a breakfast sandwich situation. Treating them as a base for real food usually works better than trying to recreate IHOP at home.
 
 Berries are fine, but understand you're adding carbs. A half cup of blueberries is about 10 grams of net carbs. Some people count that, some don't. Just know what you're doing.
 
@@ -85,7 +85,7 @@ Here's something nobody tells you: if these turn out rubbery, it's almost always
 
 First, the eggs weren't fully blended. They're your binding agent and your texture driver. Underblended eggs mean lumpy, separated, sad pancakes. The blender is not optional.
 
-Second, the heat was too high. Medium-low isn't a suggestion. High heat seizes the outside before the inside sets, and you end up flipping too early, and the whole thing falls apart. I test the pan by flicking a tiny drop of water on it. It should sizzle gently, not evaporate instantly.
+Second, the heat was too high. Medium-low isn't a suggestion. High heat seizes the outside before the inside sets, and you end up flipping too early, and the whole thing falls apart. Test the pan by flicking a tiny drop of water on it. It should sizzle gently, not evaporate instantly.
 
 Third, you're not letting the first side cook long enough. Ninety seconds feels long. Your instinct will be to flip at 45 seconds. Resist that. The longer the first side stays down, the more structure forms. That structure lets you flip without destroying it.
 
@@ -97,7 +97,7 @@ If you're making these for more than one person, make the batter once and cook f
 
 Cooked pancakes last about three days refrigerated in a sealed container. You can reheat them in a low oven (300°F) for about six minutes, or just eat them cold with butter and cream cheese. They're weird cold, but not bad.
 
-Freezing works, but I don't love it. They get denser. If you have to freeze them, put parchment between each one so they don't weld together, then bag them. Thaw at room temperature for 20 minutes, then reheat in the toaster oven.
+Freezing works, but the pancakes get denser, so fresh or refrigerated is better. If you have to freeze them, put parchment between each one so they don't weld together, then bag them. Thaw at room temperature for 20 minutes, then reheat in the toaster oven.
 
 ## Sources
 

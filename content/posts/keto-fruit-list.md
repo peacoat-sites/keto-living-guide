@@ -95,7 +95,7 @@ Knowing the numbers is step one. Using them intelligently is step two.
 
 **Step 1: Pick your daily carb target and protect it.** If you're doing strict keto (under 20g net carbs), fruit is a conditional treat. If you're doing liberal low-carb (under 50g net carbs), you have more room.
 
-**Step 2: Weigh your fruit, at least until you have reliable intuition.** A "small" strawberry and a "large" strawberry can differ by 40%. A kitchen scale removes the guesswork. I've seen clients think they were having 5g of carbs from fruit and log it later to find 15g. [A reliable kitchen scale](https://www.amazon.com/s?k=kitchen+scale+food+digital&tag=) makes this effortless and pays for itself fast.
+**Step 2: Weigh your fruit, at least until you have reliable intuition.** A "small" strawberry and a "large" strawberry can differ by 40%. A kitchen scale removes the guesswork. Eyeballed portions tend to run low. Say you estimate a serving of berries at 5g of carbs, then weigh it and find 15g. That one gap would eat a big share of a 20g daily budget. Weigh a few of your usual portions and log them, and you will soon know what they look like. [A reliable kitchen scale](https://www.amazon.com/s?k=kitchen+scale+food+digital&tag=) makes this effortless and pays for itself fast.
 
 **Step 3: Pair fruit with fat or protein.** Berries with heavy cream, avocado with eggs, strawberries with full-fat Greek yogurt. Fat slows glucose absorption and blunts any glycemic impact. It also keeps you full, which reduces the temptation to keep reaching.
 

@@ -16,7 +16,7 @@ faqs:
  - q: "Will I gain weight when I reintroduce carbs?"
    a: "Almost certainly you'll see the scale go up 3-5 lbs in the first week, mostly from glycogen and water. This is not fat gain. Actual fat gain requires a sustained caloric surplus over time, and a gradual, intentional reintroduction minimizes the risk of that happening."
  - q: "How long does it take to feel normal again after adding carbs back?"
-   a: "Most people go through a 1-2 week adjustment period where energy fluctuates and digestion feels off. By week 3, the majority of my clients report feeling stable. If you're still feeling rough at four weeks, it's worth looking at what specifically you reintroduced and whether something doesn't agree with you."
+   a: "Most people go through a 1-2 week adjustment period where energy fluctuates and digestion feels off. By week 3, many people feel more stable, though individual responses vary. If you're still feeling rough at four weeks, look at what specifically you reintroduced. Keep a simple food and symptom log, then remove one suspect food at a time (refined grains, alcohol, and added sugars are common culprits) to see whether symptoms ease. If problems persist, talk with a healthcare provider."
  - q: "Can I go back to keto after reintroducing carbs?"
    a: "Yes, and many people cycle intentionally. The re-adaptation period back into ketosis is typically faster the second or third time, often 3-5 days versus the week or more it took initially. Your body has done it before."
  - q: "Should I reintroduce carbs if I was using keto for a medical condition like epilepsy?"
@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most people approach reintroducing carbs after keto like they're defusing a bomb. One wrong move and they're convinced they'll gain back every pound overnight. I'll be honest: I used to tell clients something close to that, framing reintroduction as this ultra-delicate process requiring military precision. Then I actually looked at the data more carefully, and what surprised me was how much the typical advice in keto communities is shaped by fear rather than physiology.
+Most people approach reintroducing carbs after keto like they're defusing a bomb. One wrong move and they're convinced they'll gain back every pound overnight. That framing treats reintroduction as an ultra-delicate process requiring military precision, and much of the typical advice in keto communities is shaped by fear rather than physiology.
 
 That doesn't mean the process is trivial. It isn't. But the way most people do it, or rather don't do it, tends to create the exact outcomes they were trying to avoid.
 
@@ -50,7 +50,7 @@ You're probably thinking: fine, but what about actual fat gain? That requires a 
 | Week 2 | +20-30g | ~60-90g | Continue quality sources | Moderate low-carb range; assess tolerance |
 | Week 3+ | Gradual or hold | 80-120g (or target) | Flexible carb sources | Find personal threshold for sustained results |
 
-I've run clients through a few different approaches over the years. The one that produces the least chaos goes something like this:
+There are several ways to reintroduce carbs, but a graduated approach tends to produce the least chaos. It goes something like this:
 
 **Week 1:** Add 20-30g of net carbs per day above your keto baseline. Choose high-quality, fiber-rich sources first: lentils, sweet potato, berries, oats. Stay away from refined carbs and sugar for now. Track how your energy and digestion feel.
 
@@ -72,7 +72,7 @@ The foods that tend to cause the roughest reintroduction: white bread, pasta, wh
 
 The foods that tend to reintroduce smoothly: sweet potatoes, legumes (black beans, lentils, chickpeas), whole oats, fruit. The fiber slows absorption, the nutrient density is high, and the glycemic response is more gradual.
 
-This isn't just theory. In clinical practice, I've tracked informal outcomes on this with dozens of people over the past few years. The ones who went straight to bread and pasta almost universally reported feeling worse in week one, which tanked their motivation. The ones who started with beans and berries usually reported feeling fine, which gave them confidence to keep going.
+This isn't just theory. Say someone goes straight to bread and pasta after months of very low carb intake. They are likely to feel worse in week one, with fogginess, sluggishness, and bloating, and that can tank motivation. Someone who starts with beans and berries is more likely to feel fine, which builds confidence to keep going. If you want to test this yourself, note how you feel for a few hours after each new food.
 
 A glycemic index isn't a perfect tool, but it's a useful rough guide here. Lentils clock in around 32 on the GI scale. White bread is around 71. That gap matters when your insulin sensitivity is in flux.
 

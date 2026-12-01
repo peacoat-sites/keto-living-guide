@@ -72,7 +72,7 @@ The forms worth using: magnesium glycinate (well absorbed, gentle on the gut, be
 
 Dosing: 300-400mg elemental magnesium before bed is a reasonable starting point for cramp prevention. "Elemental" is the actual magnesium content, not the compound weight. A capsule labeled "500mg magnesium glycinate" may contain only around 50-60mg elemental magnesium. Read the supplement facts panel, not the product name.
 
-Products I've recommended to clients currently (as of August 2026): Doctor's Best High Absorption Magnesium (glycinate/lysinate chelate, around $18-22 for 240 tablets on Amazon) and NOW Foods Magnesium Glycinate ($20-26 for 180 capsules). Both are legitimately well-absorbed and reasonably priced. The fancy $45 options from boutique keto brands aren't doing anything different.
+Two magnesium products that fit the criteria above are Doctor's Best High Absorption Magnesium (glycinate/lysinate chelate, around $18-22 for 240 tablets on Amazon) and NOW Foods Magnesium Glycinate ($20-26 for 180 capsules). Prices change, so check the current listing. Both use well-absorbed chelated forms and are reasonably priced. A $45 option from a boutique keto brand is not worth it unless its label shows a better form or more elemental magnesium per serving, so compare the supplement facts panel rather than the marketing.
 
 [Affiliate note: this site may earn a commission on Amazon purchases.]
 
@@ -86,7 +86,7 @@ The fix isn't less water. It's electrolyte-balanced water. A pinch of salt per l
 
 Products currently worth buying: LMNT packets run about $45 for 30 servings, which is pricey but they're one of the few that include meaningful sodium (1,000mg per packet). Redmond Re-Lyte is comparable in sodium content at a slightly lower price point. The mainstream sports drinks like Gatorade Zero have 160mg sodium per bottle, which is too low to matter much. Liquid IV is mostly sugar, not relevant here.
 
-The timing signal that took me too long to act on: clients whose cramps happened specifically within an hour of drinking a large glass of plain water. Once I started connecting that pattern, the sodium dilution mechanism became obvious.
+A useful timing clue is cramps that show up within an hour of drinking a large glass of plain water. That pattern points to sodium dilution. If you notice it, try adding a pinch of salt to the water or taking an electrolyte drink with meaningful sodium, and see whether the cramps ease. Keeping a short log of when cramps hit and what you drank beforehand makes the pattern easy to spot.
 
 ## Why Some People Cramp Months In, Not Just at the Start
 
@@ -96,7 +96,7 @@ One is that the person simply isn't maintaining their electrolyte intake consist
 
 Another is exercise intensity. Someone who ramps up their training three months in is sweating more and losing more sodium and magnesium through sweat than their current intake replaces. Magnesium loss through sweat is real and measurable, roughly 4-8mg per liter of sweat depending on the individual.
 
-The third cause is trickier: actual low carbohydrate intake combined with inadequate caloric intake. Very low calorie keto diets accelerate muscle protein breakdown, and muscle that's being catabolized is more prone to cramping. I can't give you a precise number on how common this is in keto dieters specifically, because I don't have solid data on it, but clinically I see it in clients who are pairing keto with aggressive calorie restriction.
+The third cause is trickier: very low carbohydrate intake combined with inadequate calorie intake. Very low calorie keto diets accelerate muscle protein breakdown, and muscle that is being broken down is more prone to cramping. There is no solid data on how common this is among keto dieters specifically. If your cramps persist despite good electrolyte intake and you are also eating well below your needs, try raising calories toward maintenance for a couple of weeks and see whether the cramps ease.
 
 Scenario: Client, three months into strict keto, began training for a half marathon. Cramps started appearing mid-run around week two of training. Was taking 300mg magnesium glycinate nightly. Increased sodium to 4,500mg daily, added 400mg potassium pre-run via Nu-Salt, bumped magnesium to 400mg. Cramps resolved within 10 days and didn't return through the rest of her training cycle.
 

@@ -39,7 +39,7 @@ Net carbs are your number. Total carbs minus fiber. Fiber in jerky is usually ze
 
 Protein and fat ratio matters more than most people think. Lean jerky made from top round is high protein, low fat. If you're eating keto and tracking macros, that's fine. If you're eating it as a fat source expecting to stay satiated, you'll be disappointed. Jerky isn't butter. It keeps you occupied; it doesn't keep you full the way fat does.
 
-## The Brands Worth Buying (and One I'd Skip)
+## The Brands Worth Buying (and One to Skip)
 
 | Brand | Net Carbs per Serving | Key Features | Price Point |
 | --- | --- | --- | --- |

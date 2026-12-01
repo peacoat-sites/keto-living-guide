@@ -38,7 +38,7 @@ Not all zero-calorie sweeteners behave the same way in your body. Some raise blo
 
 On keto specifically, you're working with a narrow carbohydrate window, usually 20 to 50 grams per day. A sweetener that causes even a modest insulin spike can [interrupt ketosis for hours](/how-long-to-enter-ketosis/). Add in the fact that "net carb" calculations on packaged keto products are often misleading, and you've got a real problem hiding in plain sight.
 
-There's also the individual variation issue. I've seen clients tolerate erythritol with zero issues while their spouse can't touch it without bloating. And it's why understanding the full landscape matters more than just picking "the best one" off a list.
+There's also the individual variation issue. Two people can eat the same amount of erythritol, and one may notice nothing while the other gets bloated and gassy. That is why understanding the full range of options matters more than just picking "the best one" off a list. If you share a pantry with someone, don't assume a sweetener that works for them will work for you.
 
 ## The Tier-One Sweeteners: What Works Best for Most People
 
@@ -57,7 +57,7 @@ The catch: it's more expensive than most alternatives, and it's not universally 
 
 **Monk fruit extract** (also called luo han guo) is the other tier-one option. It's 150 to 250 times sweeter than sugar, so you use very little. It doesn't raise blood glucose, doesn't cause digestive issues, and has a clean sweetness with minimal aftertaste at moderate amounts. The problem is that pure monk fruit is expensive and hard to find. Most products labeled "monk fruit sweetener" are actually monk fruit blended with erythritol or allulose, which isn't necessarily bad, but it means you're not just buying monk fruit.
 
-I keep both on my shelf. For baking, allulose is my go-to. For coffee or a quick smoothie, a few drops of liquid monk fruit extract does the job without the bulk.
+It helps to keep both on hand, since they do different jobs. For baking, allulose is the better fit because it browns and caramelizes like sugar. For coffee or a quick smoothie, a few drops of liquid monk fruit extract does the job without the bulk.
 
 ## The Tier-Two Sweeteners: Good but With Caveats
 

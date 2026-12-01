@@ -29,9 +29,9 @@ faqs:
 
 Roughly 85% of keto bakers report that sweetener choice is the single biggest reason their first batch of low-carb cookies either worked beautifully or ended up in the trash. A common mistake is investing in an expensive sweetener like allulose, making one disappointing batch, and giving up on keto baking altogether. The problem almost never is the recipe. It's that no one told them which sweetener actually behaves like sugar in the oven, and why the answer changes depending on what you're making.
 
-I want to fix that here. This isn't going to be a cheerleading piece about how keto sweets are "just as good as the real thing." Sometimes they are. Sometimes they're genuinely different, and you need to know that going in so you set the right expectations. What I can tell you, after years of working with clients and doing my own obsessive kitchen testing, is that there's a rational way to choose, and most of the popular advice gets it wrong in a few specific ways.
+This isn't going to be a cheerleading piece about how keto sweets are "just as good as the real thing." Sometimes they are. Sometimes they're genuinely different, and you need to know that going in so you set the right expectations. There's a rational way to choose a sweetener, and most of the popular advice gets it wrong in a few specific ways. The rest of this guide covers how.
 
-The biggest misconception I see: people treat all zero-carb sweeteners as interchangeable. They're not. Not even close. Erythritol, monk fruit, allulose, xylitol, and stevia each have completely different chemical properties that affect browning, texture, moisture retention, and aftertaste. Swap one for another cup-for-cup and you're not making a substitution, you're making a different product.
+The biggest misconception: people treat all zero-carb sweeteners as interchangeable. They're not. Not even close. Erythritol, monk fruit, allulose, xylitol, and stevia each have completely different chemical properties that affect browning, texture, moisture retention, and aftertaste. Swap one for another cup-for-cup and you're not making a substitution, you're making a different product.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Allulose browns like sugar and retains moisture; best for cookies, cakes, and caramel sauces.</li><li style="margin:5px 0">Erythritol is the most affordable at roughly $8-12/lb; causes cooling aftertaste in high amounts.</li><li style="margin:5px 0">Monk fruit and stevia concentrates work at 1/200th the volume of sugar; measure by the drop, not the cup.</li><li style="margin:5px 0">Xylitol performs closest to sugar texturally but is toxic to dogs and mildly laxative above 30g/day.</li><li style="margin:5px 0">Blended sweeteners (e.g., Lakanto, Swerve) solve most single-sweetener problems for most bakers.</li></ul></div>
 
@@ -59,15 +59,15 @@ Which sweetener for which application?
 | Swerve (blend) | ~0 | ~100% | General purpose | Mild cooling | $13-17 |
 | Lakanto (blend) | ~0 | ~100% | General purpose | Less cooling than Swerve | $14-16 |
 
-The blended sweeteners, Swerve and Lakanto specifically, are where I usually send beginners. They're calibrated to measure like sugar, which removes one of the biggest sources of error. The cooling sensation is reduced compared to pure erythritol, and they're available at most Whole Foods and Target locations, so you don't have to wait for an Amazon order before you can bake.
+The blended sweeteners, Swerve and Lakanto specifically, are the best place for beginners to start. They're calibrated to measure like sugar, which removes one of the biggest sources of error. The cooling sensation is reduced compared to pure erythritol, and they're available at most Whole Foods and Target locations, so you don't have to wait for an Amazon order before you can bake.
 
-A few concrete scenarios from my experience:
+A few concrete scenarios show how the choice plays out:
 
-**Caramel sauce**: Attempted with Swerve → crystallized within minutes of cooling → switched to 100% allulose → poured smoothly at room temperature and stayed liquid in the fridge for four days. Allulose is the only sweetener I know of that behaves properly in caramel. This is non-negotiable for me now.
+**Caramel sauce**: Swerve tends to crystallize as the sauce cools. 100% allulose is the better choice, because it stays smooth at room temperature and in the fridge. Allulose is the only sweetener in this list that reliably behaves properly in caramel, so if caramel is the goal, don't substitute anything else.
 
 **Chocolate chip cookies**: Client Elena in Portland was getting cookies that tasted great warm but became chalky and hard by the next morning (erythritol only) → replaced half the erythritol with allulose → cookies stayed chewy at room temperature for 48 hours. The 50/50 blend also reduced the cooling aftertaste significantly.
 
-**Cheesecake filling**: Xylitol, cup for cup → nearly identical texture and sweetness to a traditional cheesecake filling → zero aftertaste → note that her dog was kept completely out of the kitchen during prep. Xylitol at 0.1g/kg of body weight can be fatal to dogs, and I feel obligated to say that every time I mention it.
+**Cheesecake filling**: Xylitol, cup for cup, gives a texture and sweetness very close to a traditional cheesecake filling, with little aftertaste. The catch is safety: xylitol at 0.1g/kg of body weight can be fatal to dogs. If you have a dog, keep it out of the kitchen during prep, store xylitol well out of reach, and choose another sweetener if you can't guarantee that.
 
 ## The Stevia Problem Nobody Talks About
 
@@ -79,11 +79,11 @@ In small amounts, stevia is a useful flavor booster added to another sweetener t
 
 ## Getting the Measurements Right
 
-This is where most beginners make mistakes, and I made this mistake myself the first time I tried baking with pure monk fruit concentrate. I added what felt like a reasonable amount based on the conversion chart on the package, which suggested starting with 1/4 teaspoon per cup of sugar. The resulting muffins were still recognizably muffins, but the sweetness was uneven and there was a strange aftertaste I later tracked down to too-high a concentration of the mogrosides (the active compounds in monk fruit). The correct dose matters more with high-intensity sweeteners than with bulk sweeteners, and erring on the side of less-is-more is usually right.
+This is where most beginners make mistakes, especially with pure monk fruit concentrate. Package conversion charts often suggest starting with 1/4 teaspoon per cup of sugar, and even that can be too much. Overdoing it gives uneven sweetness and a strange aftertaste, caused by too high a concentration of mogrosides (the active compounds in monk fruit). The correct dose matters more with high-intensity sweeteners than with bulk sweeteners. Start below the suggested amount, taste the batter, and add more only if needed.
 
 For allulose: use 1.3 cups for every 1 cup of sugar called for, because it's about 70% as sweet. For erythritol: same ratio applies. For xylitol or the blended products calibrated to 1:1: go exactly cup for cup and adjust from there. For pure stevia powder: start at 1/8 teaspoon per cup of sugar equivalent and taste before adding more.
 
-One thing nobody tells you about allulose specifically: it browns faster than sugar. I now pull allulose-based baked goods out of the oven 5-10 minutes earlier than the recipe states, or I tent them with foil during the last portion of baking. The first time you forget this, you'll end up with a perfectly moist, great-tasting cake that looks aggressively over-browned on top. The taste is fine, but it's startling if you weren't expecting it.
+One thing nobody tells you about allulose specifically: it browns faster than sugar. Pull allulose-based baked goods out of the oven 5-10 minutes earlier than the recipe states, or tent them with foil during the last portion of baking. If you forget, you'll end up with a perfectly moist, great-tasting cake that looks aggressively over-browned on top. The taste is fine, but it's startling if you weren't expecting it.
 
 ## Sources
 

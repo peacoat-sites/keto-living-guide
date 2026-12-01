@@ -162,7 +162,7 @@ Alcohol is complicated. Dry wine (about 2 to 4 grams per 5-ounce pour) and spiri
 - Soy sauce: 1 gram per tablespoon. Fine in moderation.
 - Teriyaki, hoisin, and sweet chili sauces: skip them or make homemade versions.
 
-One area I always flag with new clients: salad dressings. "Low-fat" dressings are often loaded with sugar to compensate for flavor. Full-fat ranch, Caesar, and blue cheese dressings are usually better keto choices than their low-fat counterparts. Always check the label.
+Salad dressings are one of the easiest places to pick up hidden carbs. "Low-fat" dressings are often loaded with sugar to compensate for flavor. Full-fat ranch, Caesar, and blue cheese dressings are usually better keto choices than their low-fat counterparts. Always check the label, and look at the sugar line and the serving size before you pour. A single serving is often only 2 tablespoons, and most people use more.
 
 ---
 

@@ -26,7 +26,7 @@ author_title: "Keto Habits"
 author_bio: "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You've just committed to keto, you're standing in the produce section of the grocery store, and suddenly every vegetable you've ever eaten feels like a potential trap. Is that zucchini fine? What about carrots? And corn counts as a vegetable, right? This moment of produce-aisle paralysis is something I've heard from almost every client who starts a ketogenic diet. Most vegetables are not the enemy. The tricky part is knowing which ones are working with your goals and which ones are quietly blowing your carb budget before dinner even hits the table.
+You've just committed to keto, you're standing in the produce section of the grocery store, and suddenly every vegetable you've ever eaten feels like a potential trap. Is that zucchini fine? What about carrots? And corn counts as a vegetable, right? This produce-aisle paralysis is extremely common among people starting a ketogenic diet. Most vegetables are not the enemy. The tricky part is knowing which ones are working with your goals and which ones are quietly blowing your carb budget before dinner even hits the table.
 
 ## Why Vegetables Matter More on Keto Than You Might Think
 
@@ -143,7 +143,7 @@ A kitchen scale and a reliable carb-tracking app make this kind of monitoring mu
 
 ## Sources
 
-Here's a practical approach I give to clients who are meal prepping or just trying to get the week organized.
+Here's a practical approach for meal prepping or just getting the week organized.
 
 **Step 1: Choose your leafy green base.** Start every dinner plate with a foundation of leafy greens. Two cups of spinach, arugula, or romaine costs you almost nothing in carbs and gives you a real nutritional foundation.
 

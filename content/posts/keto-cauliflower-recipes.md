@@ -99,7 +99,7 @@ Scenario to ground this: a client who was struggling to hit fat targets and kept
 
 ---
 
-## What Not to Bother With (My Honest Shortlist)
+## What Not to Bother With (An Honest Shortlist)
 
 Cauliflower pizza crust works best if you go in knowing it's a casserole-style base, not a crust. If you want something that actually behaves like pizza dough, a fathead dough made with mozzarella and almond flour gets closer. Cauliflower crust is soggy on the bottom unless you press and pre-bake it extensively. By the time you finish those steps, you've spent 45 minutes on a result that often disappoints.
 

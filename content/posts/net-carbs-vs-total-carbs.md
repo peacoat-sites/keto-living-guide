@@ -109,7 +109,7 @@ A good kitchen scale ([like this one on Amazon](https://www.amazon.com)) elimina
 **Step 5: Use ketone testing to verify your approach is working**
 Blood ketone meters are the gold standard. Above 0.5 mmol/L means your carb counting is working. Below that, something's off, and tightening up to total carbs counting is the fastest fix.
 
-If electrolyte issues are part of your early-keto struggles (very common), a quality electrolyte supplement without hidden carbs or sugars helps. LMNT and Ultima Replenisher are two I frequently recommend. *This site may earn a commission on qualifying purchases.*
+If electrolyte issues are part of your early-keto struggles (very common), a quality electrolyte supplement without hidden carbs or sugars helps. LMNT and Ultima Replenisher are two options to consider. Check the label for sugar, maltodextrin, or other added carbs before you buy. *This site may earn a commission on qualifying purchases.*
 
 ## Which Method Should You Use? An Honest Answer
 
@@ -124,7 +124,7 @@ There's no universal right answer, which I know feels unhelpful when you want a 
 
 **Count net carbs if:** you've been keto long enough to be fat-adapted, your diet is mostly whole foods with minimal processed products, total carb counting feels too restrictive for vegetables and it's affecting sustainability, or you've verified with a ketone meter that you maintain ketosis at your net carb intake.
 
-The most common mistake I see isn't picking the wrong method. It's picking net carbs and then applying it uncritically to every product with a clever label. A stricter, simpler rule applied consistently almost always beats a more flexible rule applied sloppily.
+The most common mistake isn't picking the wrong method. It's picking net carbs and then applying it uncritically to every product with a clever label. A stricter, simpler rule applied consistently almost always beats a more flexible rule applied sloppily.
 
 ---
 

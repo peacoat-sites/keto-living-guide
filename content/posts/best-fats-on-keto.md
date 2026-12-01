@@ -33,7 +33,7 @@ Let me be direct: the quality of your fat sources matters more than most keto co
 
 ## The Fats That Should Anchor Your Diet
 
-Olive oil is the one I recommend most consistently, and I'd push back against anyone who says it's "not keto enough" because it has a Mediterranean-diet association. A 2022 meta-analysis in *Nutrients* looking at over 30 trials confirmed what clinical practice already showed: oleic acid (the primary fat in olive oil) supports HDL, reduces inflammatory markers, and doesn't mess with insulin. Get a good extra-virgin variety for dressing and low-heat cooking. Cobram Estate and California Olive Ranch are both solid options you'll find at most grocery stores for around $12-15 a bottle. For high-heat cooking, avocado oil is the better call since it has a smoke point above 500°F.
+Olive oil is the fat to reach for most often, and the objection that it's "not keto enough" because of its Mediterranean-diet association doesn't hold up. It has essentially no carbohydrate, so it fits keto fine. A 2022 meta-analysis in *Nutrients* looking at over 30 trials confirmed what clinical practice already showed: oleic acid (the primary fat in olive oil) supports HDL, reduces inflammatory markers, and doesn't mess with insulin. Get a good extra-virgin variety for dressing and low-heat cooking. Cobram Estate and California Olive Ranch are both solid options you'll find at most grocery stores for around $12-15 a bottle. For high-heat cooking, avocado oil is the better call since it has a smoke point above 500°F.
 
 Butter and ghee belong on this list too, full stop. The research on saturated fat and cardiovascular risk has gotten genuinely more complicated over the past decade. Dairy fat from ruminants contains conjugated linoleic acid (CLA), which has shown some modest anti-inflammatory and body composition effects in controlled trials. Ghee is just clarified butter with the milk solids removed, making it better for people who react to dairy proteins. The "grass-fed" label matters a bit here, as grass-fed dairy has a meaningfully better CLA profile than grain-fed.
 
@@ -41,7 +41,7 @@ Fatty cuts of meat, salmon, sardines, and eggs are doing double work as protein 
 
 ## The MCT Oil Question
 
-Here's what I tell people who ask about MCT oil: it's genuinely useful, but not magic, and the way it gets sold online is dramatically oversold.
+MCT oil is genuinely useful, but it's not magic, and the way it gets sold online is dramatically oversold. Treat it as a tool for specific situations rather than a required part of keto.
 
 MCTs (medium-chain triglycerides) bypass normal fat digestion and get converted to ketones faster than long-chain fats. That's real. If you're new to keto and struggling to [get into ketosis](/how-long-to-enter-ketosis/), adding a tablespoon of MCT oil to coffee or a smoothie can give you a measurable boost. If you're already fat-adapted and in ketosis, the practical difference is much smaller.
 

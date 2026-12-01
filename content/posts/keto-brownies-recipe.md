@@ -53,7 +53,7 @@ Try [these silicone baking mats](https://www.amazon.com) for even heat distribut
 
 ## The Recipe, With Actual Reasoning
 
-This is the version I've landed on after testing probably fifteen iterations. Fudgy, not cakey. Holds together when cut cold. No weird aftertaste.
+This version is built to be fudgy, not cakey. It holds together when cut cold and has no weird aftertaste. Each choice below has a reason, so if you change one ingredient, you will know what to watch for in the result.
 
 **Ingredients (makes 16 squares):**
 - 1 cup blanched almond flour

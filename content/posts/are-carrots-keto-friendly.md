@@ -55,7 +55,7 @@ Cooked carrots deserve a separate mention. Boiling or roasting doesn't meaningfu
 
 ## The Part Most Keto Advice Gets Wrong
 
-Here's what I used to think, and I'll be honest: I was wrong about this for years. I assumed that glycemic index was the most important factor for deciding whether a food fit keto. High GI? Skip it. Low GI? Fine. But glycemic index is calculated for a fixed 50-gram carbohydrate portion of food. To get 50 grams of carbs from carrots, you'd have to eat about 700 grams of carrots. Nobody does that.
+A common mistake is treating glycemic index as the main test for whether a food fits keto. High GI? Skip it. Low GI? Fine. But glycemic index is calculated for a fixed 50-gram carbohydrate portion of food. To get 50 grams of carbs from carrots, you'd have to eat about 700 grams of carrots. Nobody does that. Before ruling a food in or out, check the net carbs in the portion you will actually eat.
 
 Glycemic load corrects for this. It accounts for both the GI and the realistic portion size. Raw carrots have a glycemic load of only 3 for a typical 80-gram serving, which the Harvard T.H. Chan School of Public Health classifies as "low." The carrot's reputation as a blood-sugar spiker is, for practical portions, mostly undeserved. This won't make carrots a "free food" on keto. But it does mean a few baby carrots with hummus (if you're doing low-carb rather than strict keto) isn't going to torpedo your metabolism.
 

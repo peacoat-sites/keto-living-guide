@@ -82,8 +82,6 @@ If you're not seeing results and your carbs are genuinely low, cutting diet soda
 - [This one from LMNT](https://amzn.to/3example)
 - [MCT oil like this one from Sports Research](https://amzn.to/3example)
 - [Dovinda Rd](https://www.pexels.com/@dovinda-rd-993674313)
-- on whether artificial sweeteners affect insulin response or gut microbiome compo
-- isn't there yet
 
 Beyond the basics:
 

@@ -26,7 +26,7 @@ author_title: "Keto Recipes"
 author_bio: "Jake Torres is the byline used at Keto Living Guide for articles on keto cooking and recipes, including ingredient swaps and how cooking methods change macros. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Three drinks into a work happy hour, I realized I had no idea what was actually in my glass. I'd ordered a "vodka soda" from a bartender who apparently interpreted that as "vodka, soda, and a generous pour of something sweet." I was three weeks into a solid keto streak. That night taught me more about alcohol on keto than any article I'd read.
+Ordering a "vodka soda" doesn't guarantee you get one. Some bartenders add a splash of something sweet, and a few drinks in, you may not notice what's in your glass. Hidden sugar is the most common way a keto streak gets derailed at a bar. Before you order, ask what goes into the drink, and say "soda water, no juice, no syrup."
 
 Here's the honest version of what you need to know.
 
@@ -69,7 +69,7 @@ Let me be direct. The best alcohol choices on keto are ones with zero sugar and 
 
 Alcohol is a diuretic. Keto is already a state where you're holding less water and excreting more electrolytes. Combine them and you can get a hangover that feels dramatically worse than what you're used to, even from a modest amount of alcohol. The combination of alcohol and keto's diuretic effects can produce a hangover noticeably worse than expected, even from a modest amount.
 
-The practical fix is boring but it works: drink water aggressively while you're drinking, not just after. Replenish electrolytes. A product like [LMNT electrolyte packets](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20) (the unflavored or citrus versions, zero sugar) before bed after drinking has made a real difference for a lot of people I work with. The site may earn a commission on purchases made through links like that one, just so you know.
+The practical fix is boring but it works: drink water aggressively while you're drinking, not just after. Replenish electrolytes. A product like [LMNT electrolyte packets](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20) (the unflavored or citrus versions, zero sugar) before bed after drinking is an easy way to replace sodium, potassium, and magnesium. The site may earn a commission on purchases made through links like that one, just so you know.
 
 Salt, potassium, magnesium. These matter even on a normal keto day. After drinking, they matter more.
 
@@ -87,7 +87,7 @@ At a dinner party where wine is being poured: dry red or white, accept a smaller
 
 At a wedding or holiday event: Champagne or brut prosecco is fine for toasts. Club soda with a lime in a rocks glass looks exactly like a cocktail if you'd rather not field questions.
 
-The thing I always remind clients is that occasional, intentional drinking is very different from nightly habits. One or two low-carb drinks on a Friday doesn't undo the week. Three cocktails every night, with the usual late-night snacking and poor sleep that follows, absolutely does.
+Occasional, intentional drinking is very different from nightly habits. One or two low-carb drinks on a Friday doesn't undo the week. Three cocktails every night, with the usual late-night snacking and poor sleep that follows, absolutely does.
 
 *Photo: [Karolina Grabowska www.kaboompics.com](https://www.pexels.com/@karola-g2) via Pexels*
 

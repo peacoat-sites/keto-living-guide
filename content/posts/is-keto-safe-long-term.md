@@ -17,7 +17,7 @@ faqs:
  - q: "Does keto damage your heart long-term?"
    a: "The answer is genuinely complicated. Most standard markers (triglycerides, HDL, blood pressure, fasting glucose) tend to improve. The concern is around LDL, particularly in lean hyper-responders. If your LDL is elevated on keto, don't dismiss it because 'keto LDL is different.' Get an ApoB test and talk to a cardiologist who understands low-carb diets."
  - q: "Will keto cause nutrient deficiencies over time?"
-   a: "It can, if you're not paying attention. The most common deficiencies I see are magnesium, potassium, vitamin D, and B vitamins (especially if you're not eating much organ meat or fortified foods). Eating a wide variety of non-starchy vegetables, fatty fish, and whole-food sources covers most of this. A magnesium glycinate supplement, around $15-20 a month, is something I recommend to nearly all my long-term keto clients."
+   a: "It can, if you're not paying attention. The most common shortfalls on a low-carb diet are magnesium, potassium, vitamin D, and B vitamins, especially if you're not eating much organ meat or fortified foods. Eating a wide variety of non-starchy vegetables, fatty fish, and whole-food sources covers most of this. A magnesium glycinate supplement, which typically runs around $15-20 a month, is a common choice for long-term keto eaters, but check the dose with your doctor or pharmacist, particularly if you have kidney disease or take regular medications."
  - q: "Is keto safe long-term for women specifically?"
    a: "The research is thinner here, which is frustrating. Some women report menstrual irregularities, particularly at very low calorie intakes combined with keto. Thyroid function is another area worth monitoring, since some women see T3 shift downward in extended ketosis. These aren't universal effects, but they're worth watching for, especially if you notice changes in energy, hair loss, or cycle disruption."
 author: "Diana Walsh"
@@ -26,7 +26,7 @@ author_title: "Keto Meal Planning"
 author_bio: "Diana Walsh is the byline used at Keto Living Guide for articles on practical meal planning, pantry staples and family-friendly low-carb cooking. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people who ask me this have already been doing keto for three to six months. They've lost weight, they feel sharper, maybe their doctor mentioned their fasting glucose looked better. And now they're quietly worried they're doing something they'll regret in ten years.
+Most people who ask this question have already been doing keto for three to six months. They've lost weight, they feel sharper, maybe their doctor mentioned their fasting glucose looked better. And now they're quietly worried they're doing something they'll regret in ten years.
 
 That's a reasonable concern. Not paranoia.
 
@@ -59,7 +59,7 @@ That gap matters.
 
 ## The Real Risks Worth Taking Seriously
 
-Kidney stones. This shows up in the research often enough that I flag it with every client who's had one before. High-fat diets increase urinary calcium and uric acid, which raises stone risk for susceptible people. It's not inevitable, but it's real. If you've had a kidney stone before, talk to your doctor before going long-term keto. End of story.
+Kidney stones. This shows up in the research often enough that anyone with a stone history should treat it as a real flag. High-fat diets increase urinary calcium and uric acid, which raises stone risk for susceptible people. It's not inevitable, but it's real. If you've had a kidney stone before, talk to your doctor before going long-term keto. End of story.
 
 Bone density gets murkier. Some studies suggest ketogenic diets may affect bone mineral density over time, possibly through calcium absorption or through the acidity load of high protein. The research is genuinely mixed. I wouldn't say it's proven, but it's worth monitoring, especially for women over 40.
 
@@ -71,7 +71,7 @@ Electrolytes are underrated. Chronic low-grade depletion of sodium, potassium, a
 
 ## The Sustainability Problem Nobody Talks About
 
-After working with hundreds of people, here's what I've learned: the biggest long-term risk of keto isn't metabolic. It's restriction fatigue.
+Here's the pattern that matters most: the biggest long-term risk of keto isn't metabolic. It's restriction fatigue.
 
 Keto is one of the most restrictive dietary patterns with mainstream adoption. And restriction, held rigidly over years, tends to produce one of two outcomes: you become extremely good at it and genuinely prefer eating that way, or you eventually blow past your limits and rebound hard. The second scenario is common: someone maintains keto strictly for 18 months, loses 50 pounds, hits a frustrating stall, then deviates at a social event and never fully recovers their momentum.
 
@@ -91,7 +91,7 @@ A few things matter more than almost everything else if you're doing this for ye
 
 Regular bloodwork. At minimum: a full lipid panel with LDL-P or ApoB if you can get it, fasting glucose, HbA1c, a metabolic panel to check kidney and liver function, and vitamin D. Every six months for the first two years, then annually if everything looks stable.
 
-Fiber. This is the biggest nutritional gap I see in long-term keto eaters. Most people drop to 5-10g of fiber per day. The research on gut microbiome health is pretty clear that your bacteria need fermentable fiber to thrive, and that matters for everything from immunity to mental health. Non-starchy vegetables, chia seeds, flax, and psyllium husk can get you to 25g+ without blowing your carb budget.
+Fiber. This is the biggest nutritional gap in long-term keto eating. Many people drop to 5-10g of fiber per day. The research on gut microbiome health is pretty clear that your bacteria need fermentable fiber to thrive, and that matters for everything from immunity to mental health. Track your fiber for a few days. If you're under 25g, non-starchy vegetables, chia seeds, flax, and psyllium husk can get you to 25g+ without blowing your carb budget.
 
 ---
 

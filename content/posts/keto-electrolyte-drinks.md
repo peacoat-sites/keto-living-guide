@@ -24,7 +24,7 @@ faqs:
   - q: "Is there such a thing as too many electrolytes on keto?"
     a: "Yes. Excess potassium is the main concern, particularly for people with kidney disease or those on certain blood pressure medications. For healthy individuals, the kidneys handle moderate excess reasonably well, but don't treat 'more is always better' as a guiding principle. If you're taking separate potassium supplements in addition to electrolyte drinks, keep track of your total daily intake."
   - q: "Why do I still get leg cramps even when I'm taking electrolytes?"
-    a: "If cramps persist despite consistent sodium and potassium intake, magnesium is usually the missing piece. Many electrolyte products underdose magnesium or omit it entirely. Try adding a separate magnesium glycinate supplement (200-400mg) taken at night. This is the form most people tolerate without digestive upset, and in my experience it's the most reliable cramp fix once sodium and potassium are already covered."
+    a: "If cramps persist despite consistent sodium and potassium intake, magnesium is usually the missing piece. Many electrolyte products underdose magnesium or omit it entirely. Try adding a separate magnesium glycinate supplement (200-400mg) taken at night. This is the form most people tolerate without digestive upset, and it is a sensible first thing to try once sodium and potassium are already covered. If cramps continue after a couple of weeks, check in with your doctor."
 ---
 
 Most people don't realize they're not just tired on keto. They're depleted.
@@ -61,15 +61,15 @@ Here's how some of the most popular options compare as of July 2026:
 | Redmond Re-Lyte | 810 | 400 | 60 | 0 | ~$1.30 | Solid all-around; includes calcium |
 | DIY (salt + NoSalt + Mag glycinate) | ~1000 | ~500 | ~100-200 | 0 | ~$0.20-0.30 | Most flexible; takes 5 minutes to mix |
 
-A few things I'd flag looking at this table. LMNT is genuinely excellent, and it's the product I recommend most often in clinical conversations, but some people find the sodium load unpleasant on an empty stomach. Some people find it causes nausea first thing in the morning. Drink it with food or dilute it more than the package suggests. Ultima is worth knowing about if you have blood pressure concerns or just don't want that much sodium; it won't replace as much sodium, but it's one of the few mainstream options with a real magnesium dose.
+A few things worth flagging in this table. LMNT is a strong option, but some people find the sodium load unpleasant on an empty stomach, and some get nausea first thing in the morning. Drink it with food or dilute it more than the package suggests. Ultima is worth knowing about if you have blood pressure concerns or just don't want that much sodium; it won't replace as much sodium, but it's one of the few mainstream options with a real magnesium dose.
 
-Liquid I.V. original is not keto. I keep seeing it recommended in keto Facebook groups and I don't understand why. Eleven grams of sugar per serving will pull some people out of ketosis and will definitely add up if you're drinking it daily.
+Liquid I.V. original is not keto. It often gets recommended in keto forums and social media groups, but eleven grams of sugar per serving can pull some people out of ketosis and will definitely add up if you're drinking it daily. If you like the brand, choose the sugar-free version, and check the label for sugar before you buy any electrolyte mix.
 
 ## The DIY Route (It's Not As Annoying As It Sounds)
 
-I resisted making my own electrolyte mix for longer than I should have. It sounded fussy. Then I actually tried it and realized it takes about 90 seconds and costs almost nothing.
+Making your own electrolyte mix sounds fussy, but it takes about 90 seconds and costs almost nothing. Once the ingredients are on your counter, it's easier than opening a packet and hunting for a clean label.
 
-The basic recipe I give clients: a quarter teaspoon of regular table salt (about 600mg sodium), a quarter teaspoon of NoSalt or Nu-Salt (these are potassium chloride salt substitutes, each serving delivers roughly 650mg potassium), and either a magnesium glycinate powder or a crushed 200mg magnesium glycinate capsule. Mix into 16-20 oz of water, add a squeeze of lemon or a few drops of liquid stevia if you want flavor.
+The basic recipe: a quarter teaspoon of regular table salt (about 600mg sodium), a quarter teaspoon of NoSalt or Nu-Salt (these are potassium chloride salt substitutes, each serving delivers roughly 650mg potassium), and either a magnesium glycinate powder or a crushed 200mg magnesium glycinate capsule. Mix into 16-20 oz of water, add a squeeze of lemon or a few drops of liquid stevia if you want flavor.
 
 That's it. The whole thing costs maybe $0.25-0.35 per serving once you have the ingredients on hand. NoSalt runs about $8 for a canister that'll last months. Table salt is table salt. The only thing that trips people up is that potassium chloride tastes slightly bitter and metallic if you use too much, so start with a smaller amount and adjust.
 
@@ -85,7 +85,7 @@ After the initial adaptation phase (roughly weeks three and four), most people f
 
 Three illustrative examples:
 
-Marcus, 38, started keto and hit severe cramping and heart palpitations by day 5 → I had him start LMNT twice daily plus magnesium glycinate 400mg at night → cramping resolved within 36 hours, palpitations gone by day 8
+Example: say a 38-year-old starts keto and develops severe cramping and heart palpitations by day 5 → he starts an LMNT-style sodium, potassium, and magnesium drink twice daily plus magnesium glycinate 400mg at night → cramping often eases within a couple of days as intake catches up. Palpitations deserve a call to a doctor rather than self-treatment, since they can have causes other than electrolytes.
 
 Client began keto to manage blood sugar, was already on a blood pressure medication → we went with Ultima (lower sodium) plus food-based potassium sources rather than supplements → she avoided the electrolyte problems without disrupting her medication regimen
 

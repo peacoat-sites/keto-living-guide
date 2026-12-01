@@ -53,7 +53,7 @@ The sweetener question is where a lot of recipes fall apart. Erythritol is cheap
 
 Cocoa matters more than people think. Dutch-process cocoa (Droste is my standard, around $8 for 8.8 oz) produces a darker, smoother, less acidic chocolate flavor than natural cocoa. The difference in the finished cake is noticeable. If your recipe uses baking soda as the leavener, stick with natural cocoa since it reacts with the acid. If you're using baking powder, Dutch-process is fine.
 
-## The Actual Recipe I'd Make Today
+## The Actual Recipe to Make Today
 
 This is a two-layer, 8-inch cake that feeds 10-12 people depending on slice size. Total carbs roughly 6-8g per slice, net carbs closer to 3-5g depending on your sweetener and any mix-ins. Calculate based on your specific brands to be sure.
 
@@ -86,11 +86,6 @@ What surprised me was how much moisture retention improves when you refrigerate 
 One more thing: keto chocolate cake doesn't freeze especially well once frosted. The ganache can separate and the texture gets weird. Unfrosted layers freeze fine, wrapped tightly in plastic and foil.
 
 ## A Note on Realistic Expectations
-
-## Sources
-
-- [Nishant Sharma](https://www.pexels.com/@nishant-sharma-77755298)
-- on low-carb diets and blood sugar management is solid
 
 Many people try several keto chocolate cake recipes and find them disappointing. The key is matching your expectations to what's actually possible. If you're comparing it to a slice of Costco sheet cake, you'll always be disappointed. If you're evaluating it as its own thing, a rich, chocolate-forward, low-carb dessert that you can eat without spiking your blood sugar, it genuinely delivers.
 

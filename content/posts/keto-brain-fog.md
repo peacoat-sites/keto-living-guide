@@ -93,10 +93,7 @@ This is where I see people get truly stuck. First week's done, electrolytes are 
 ## Sources
 
 - [Timur Weber](https://www.pexels.com/@timur-weber)
-- actually shows
-- even suggests they're more efficient per unit of oxygen)
 - Actually Shows About Ketones and Cognition
-- on ketogenic diets and cognitive performance in healthy adults is mixed
 
 I'll be straight with you: the research on ketogenic diets and cognitive performance in healthy adults is mixed, and the improvements aren't huge.
 

@@ -40,13 +40,13 @@ Let's talk about what actually changes, when it changes, and why the transformat
 
 ## The First Two Weeks: What's Actually Happening
 
-Here's what I tell people before they start: the first week is almost always misleading, in both directions.
+Know this before you start: the first week is almost always misleading, in both directions.
 
 Your body stores carbs as glycogen in muscle tissue and the liver. Glycogen holds water. About 3-4 grams of water per gram of glycogen, to be exact. When you cut carbs down to the 20-50g range that most strict keto protocols call for, you burn through those glycogen stores fast, and that water goes with it. Most people drop somewhere between 3 and 8 pounds in week one. It feels incredible. It's mostly water.
 
-That's not a criticism of keto. It still represents real metabolic change. Your insulin's dropping, you're shifting toward fat oxidation, and for people who were bloated from carb overload or food sensitivities, that physical relief is immediate and actual. But I always want clients to know what they're looking at so they don't feel ripped off later when week three brings slower numbers.
+That's not a criticism of keto. It still represents real metabolic change. Your insulin's dropping, you're shifting toward fat oxidation, and for people who were bloated from carb overload or food sensitivities, that physical relief is immediate and actual. But it helps to know what you're looking at so you don't feel ripped off later when week three brings slower numbers. Expect the scale to slow once the water is gone, and judge progress by waist measurements and how your clothes fit, not by the week-one drop.
 
-Weeks one and two also bring keto flu for a lot of people. Not everyone, but enough that you should expect it. Fatigue, headaches, brain fog, sometimes cramps. This is mostly an electrolyte problem. Dropping insulin tells your kidneys to dump sodium more aggressively, and sodium pulls potassium and magnesium along with it. I've recommended [LMNT electrolyte packets](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20) to roughly a hundred clients by now. Not because they're magic, but because people who use them consistently in the adaptation phase report feeling noticeably better than those who don't. (Disclosure: this site may earn a commission on purchases made through links here.)
+Weeks one and two also bring keto flu for a lot of people. Not everyone, but enough that you should expect it. Fatigue, headaches, brain fog, sometimes cramps. This is mostly an electrolyte problem. Dropping insulin tells your kidneys to dump sodium more aggressively, and sodium pulls potassium and magnesium along with it. The fix is to replace what you lose: salt your food generously, eat potassium-rich foods like avocado and leafy greens, and consider a supplement. An option is [LMNT electrolyte packets](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20). They aren't magic, and plain salt, broth, and a magnesium supplement can do the same job, but a premixed packet makes it easier to stay consistent through the adaptation phase. (Disclosure: this site may earn a commission on purchases made through links here.)
 
 ## Months One Through Three: Where the Real Before-and-After Happens
 
@@ -76,9 +76,9 @@ Some people respond better to fat restriction than carb restriction. Individual 
 
 The photos always show a before and a specific after moment. They never show what happens at month 18.
 
-Long-term keto maintenance is genuinely possible for some people. I have clients who've eaten this way for four or five years and feel better than they have in decades. I also have clients who cycled off after a year, regained some weight, and are still trying to figure things out. Regain on keto isn't inevitable, but it's common if you slip back into old patterns without a transition plan.
+Long-term keto maintenance is genuinely possible for some people, and some feel better on it for years. Others cycle off after a year, regain some weight, and struggle to find a new approach. Regain on keto isn't inevitable, but it's common if you slip back into old patterns without a transition plan. A simple plan helps: add carbs back gradually, for example 10-15g of net carbs per week, while watching your weight and waist measurement so you can find the level you can hold.
 
-The most durable transformations I've witnessed weren't built on perfection. They were built on people who understood what they were eating and why, and who kept showing up even when the scale stalled.
+The most durable transformations aren't built on perfection. They're built on understanding what you're eating and why, and on continuing to show up even when the scale stalls.
 
 ---
 

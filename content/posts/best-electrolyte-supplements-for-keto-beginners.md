@@ -43,7 +43,7 @@ Potassium is trickier to supplement because high-dose potassium pills are actual
 
 Magnesium deficiency tends to show up a bit later, usually as leg cramps, poor sleep, or that low-grade anxious feeling. It's also one of the most common deficiencies in the general population before keto even starts.
 
-## The Supplements I Actually Recommend
+## The Supplements Actually Worth Recommending
 
 | Supplement | Sodium (mg) | Potassium (mg) | Magnesium (mg) | Cost Per Serving | Notes |
 | --- | --- | --- | --- | --- | --- |

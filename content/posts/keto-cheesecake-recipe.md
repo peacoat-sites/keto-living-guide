@@ -19,7 +19,7 @@ faqs:
  - q: "Why did my cheesecake crack on top?"
    a: "The most common causes are overmixing (too much incorporated air), baking at too high a temperature, or cooling too fast. If yours cracked, plan to cover it with berries or compote and don't stress. It will still taste right. For next time: lower oven temp, water in the oven, and don't open the oven door during baking."
  - q: "Can I freeze keto cheesecake?"
-   a: "Yes, and it freezes better than most people expect. Wrap individual slices tightly in plastic wrap and then foil, and freeze for up to 2 months. Thaw in the fridge overnight. The texture holds reasonably well, though it may be very slightly more dense after freezing. The allulose version freezes better than erythritol-based, in my experience."
+   a: "Yes, and it freezes better than most people expect. Wrap individual slices tightly in plastic wrap and then foil, and freeze for up to 2 months. Thaw in the fridge overnight. The texture holds reasonably well, though it may be very slightly more dense after freezing. The allulose version should freeze better than erythritol-based versions, because allulose does not recrystallize when chilled."
  - q: "Is erythritol or allulose better for this recipe?"
    a: "Allulose wins on texture, especially once the cheesecake is chilled. Erythritol can recrystallize in cold, high-fat environments, which creates a faint grittiness some people notice and some don't. If you already have a powdered erythritol blend at home, use it, it's fine. If you're buying specifically for this, get allulose."
  - q: "How many carbs are in a slice of keto cheesecake?"
@@ -29,7 +29,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 A common assumption on keto is that cheesecake is off the table. After weeks of staying on plan, it's easy to feel like one slice at a birthday party means everything is ruined. But cheesecake can actually work well on keto with the right recipe.
 
-Here's what I tell them: cheesecake is actually one of the most naturally keto-friendly desserts on the planet. The filling is mostly cream cheese, eggs, and fat. The only real problem is the graham cracker crust and the sugar. Swap those out intelligently and you have a dessert that legitimately works on a ketogenic diet, holds its texture, and doesn't taste like a compromise.
+Here's the good news: cheesecake is actually one of the most naturally keto-friendly desserts on the planet. The filling is mostly cream cheese, eggs, and fat. The only real problem is the graham cracker crust and the sugar. Swap those out intelligently and you have a dessert that legitimately works on a ketogenic diet, holds its texture, and doesn't taste like a compromise.
 
 Keto cheesecake recipes vary widely in results. A flaxseed-heavy crust, for example, often becomes dense and doesn't hold up well. What follows is a reliable version that produces consistent results.
 
@@ -37,7 +37,7 @@ Keto cheesecake recipes vary widely in results. A flaxseed-heavy crust, for exam
 
 ## Why Most Keto Cheesecake Recipes Get the Texture Wrong
 
-The number one complaint I hear about low-carb cheesecakes is that they're grainy, rubbery, or they weep liquid after they set. Almost always, this comes down to three mistakes: cold cream cheese, overmixing, and skipping the water bath.
+The most common complaint about low-carb cheesecakes is that they're grainy, rubbery, or they weep liquid after they set. Almost always, this comes down to three mistakes: cold cream cheese, overmixing, and skipping the water bath.
 
 Cold cream cheese doesn't incorporate smoothly. Full stop. You need it at genuine room temperature, which means leaving it out for at least 90 minutes, not 20 minutes on the counter while you preheat the oven. If you've ever had tiny white lumps in a finished cheesecake, that's why.
 
@@ -47,7 +47,7 @@ The water bath question is where I'll acknowledge real nuance: it's not strictly
 
 ---
 
-## The Crust: Almond Flour Works, But Here's What I Actually Prefer
+## The Crust: Almond Flour Works, But Here's the Better Option
 
 | Sweetener | Recrystallization Risk | Best Use | Typical Price |
 | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ The water bath question is where I'll acknowledge real nuance: it's not strictly
 
 Almond flour crust is fine. It's the default for most keto baking, and it's genuinely decent. But I want to be honest: a straight almond flour crust can be a little soft and prone to crumbling once refrigerated, especially if you cut it while it's still cold from the fridge.
 
-What I actually use now is a 50/50 blend of almond flour and finely ground pecans (or walnuts), with butter and a small amount of erythritol. The nut mixture creates a slightly more cohesive crust that holds a cleaner slice. The carb count is similar.
+A better option is a 50/50 blend of almond flour and finely ground pecans (or walnuts), with butter and a small amount of erythritol. The nut mixture creates a slightly more cohesive crust that holds a cleaner slice. The carb count is similar.
 
 **Crust recipe for a 9-inch springform pan:**
 
@@ -94,19 +94,19 @@ Pour into the cooled crust. Tap the pan gently on the counter a few times to rel
 
 Refrigerate for at least 4 hours. Overnight is better.
 
-Worked example: A client of mine, Diane, from our clinic's group cooking session in April, had attempted keto cheesecake twice before using a different recipe and gotten rubbery texture both times. She switched to this process, specifically letting the cream cheese reach true room temperature and using allulose instead of erythritol. Result: texture she described as "indistinguishable from regular cheesecake." Her husband, who eats no dietary restrictions, agreed.
+Worked example: Say you have tried keto cheesecake twice with a different recipe and got a rubbery texture both times. The two fixes to change first are letting the cream cheese reach true room temperature (at least 90 minutes out of the fridge) and using allulose instead of erythritol. If the texture is still off after that, check your mixing time and oven temperature next. A well-made version should be smooth and creamy enough that people who don't follow keto won't notice the difference.
 
 ---
 
 ## Toppings, Variations, and Where to Take It
 
-Plain is underrated. A properly made vanilla cheesecake doesn't need anything. But if you want to add something, here are the options I've seen work well without wrecking the carb count:
+Plain is underrated. A properly made vanilla cheesecake doesn't need anything. But if you want to add something, here are the options that work well without wrecking the carb count:
 
 Fresh raspberries or strawberries, just sliced, on top right before serving. About 1/2 cup of raspberries across the whole cake adds maybe 3-4 grams of net carbs distributed across 12 slices. Negligible.
 
 A sugar-free berry compote: simmer 1 cup of frozen mixed berries with 2 tablespoons of allulose and a tablespoon of lemon juice until thickened. Tastes like actual jam. Passes the skeptic test.
 
-For a chocolate swirl version: melt 2 oz of 90% dark chocolate (Lindt 90% is my standard, about $3 a bar) with a tablespoon of butter and a teaspoon of allulose, then drop spoonfuls onto the filled (unbaked) cheesecake and swirl with a knife before baking. Adds minimal carbs and looks impressive.
+For a chocolate swirl version: melt 2 oz of 90% dark chocolate (a 90% bar such as Lindt is a good choice) with a tablespoon of butter and a teaspoon of allulose, then drop spoonfuls onto the filled (unbaked) cheesecake and swirl with a knife before baking. Adds minimal carbs and looks impressive.
 
 For example, a chocolate swirl version can easily pass for a regular cheesecake to people not on keto, tasting richer than usual but not noticeably different.
 

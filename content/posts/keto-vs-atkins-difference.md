@@ -21,12 +21,12 @@ faqs:
  - q: "Which is better for weight loss, keto or Atkins?"
    a: "The research doesn't cleanly favor one. Both produce meaningful weight loss short-term through carb restriction. What tends to matter more is adherence, which is deeply personal. Some people do better with the structured phase system of Atkins; others prefer the simpler, more explicit rules of keto. Neither has been shown to be dramatically superior in long-term head-to-head comparisons."
  - q: "Do you need to count calories on keto or Atkins?"
-   a: "Neither program officially requires calorie counting, and there's real evidence that carb restriction naturally reduces appetite in many people. That said, I've seen plenty of clients who stall on both approaches until they pay attention to total food intake. Not counting calories is a starting point, not a guarantee."
+   a: "Neither program officially requires calorie counting, and there's real evidence that carb restriction naturally reduces appetite in many people. That said, plenty of people stall on both approaches until they pay attention to total food intake. If the scale stops moving, track portions for a week or two, especially calorie-dense foods like nuts, cheese, and added fats. Not counting calories is a starting point, not a guarantee."
  - q: "Can you switch between keto and Atkins?"
    a: "Functionally, yes. If you're doing strict keto and want to experiment with a higher carb threshold, you're essentially moving toward an Atkins-style approach. Going the other direction means tightening carb and protein limits to maintain deeper ketosis. There's no metabolic harm in transitioning between the two, though expect some adjustment time (and possible water weight fluctuation) as your glycogen stores shift."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people treat "keto" and "Atkins" as synonyms. I did too, for a while. Then I actually sat down with both the original Dr. Robert Atkins books, the Atkins 20 and Atkins 40 guidelines, and the clinical literature on ketogenic diets, and I'll be honest: they're related but they're not the same thing, and conflating them leads to real confusion about why something "isn't working."
+Most people treat "keto" and "Atkins" as synonyms. They aren't. The original Dr. Robert Atkins books, the Atkins 20 and Atkins 40 guidelines, and the clinical literature on ketogenic diets describe related approaches, but not the same thing, and conflating them leads to real confusion about why something "isn't working."
 
 Here's the short version: Atkins is a commercial weight-loss program that happens to use carbohydrate restriction. Keto is a metabolic state you're either in or you're not. One is a diet plan. The other is a physiological condition. That distinction sounds academic until you're two weeks in and wondering why your Atkins bars aren't keeping you in ketosis.
 
@@ -36,7 +36,7 @@ Dr. Robert Atkins published *Dr. Atkins' Diet Revolution* in 1972. His core idea
 
 Ketogenic diets have an older lineage. Mayo Clinic physicians were using them in the 1920s to treat epilepsy in children. The wellness version you see today is borrowed from that clinical research, but with a consumer twist: it typically targets 20-50g of total carbs per day with explicit attention to staying in ketosis, not just losing weight.
 
-When I compared the origin stories directly, here's what stood out: Atkins took ketogenic science and repackaged it as a weight-loss system. Keto in its medical form was never about weight loss at all. From day one, they had different purposes.
+Look at the origin stories side by side and the split is clear: Atkins took ketogenic science and repackaged it as a weight-loss system. Keto in its medical form was never about weight loss at all. From day one, they had different purposes.
 
 ## The Macros Look Similar. The Targets Are Not.
 
@@ -65,7 +65,7 @@ Keto is defined by an outcome: you're in ketosis or you're not. You can actually
 
 Atkins is defined by behavior. Follow the plan. Hit your carb targets for your phase. Trust the structure. There's no ketosis verification built in, and at higher tiers, there's not supposed to be.
 
-I've had clients come in frustrated that keto "stopped working," and when I checked their ketones, they'd been following Atkins phase 3 the whole time. Their reading: 0.1 mmol/L. Not ketosis. Just low-carb, which is fine and does produce weight loss, but it's metabolically different.
+A common complaint is that keto "stopped working," when the person has actually been following Atkins phase 3 the whole time. The way to tell is to measure. Say a blood ketone meter reads 0.1 mmol/L (an example number). That is not ketosis, which sits roughly at 0.5-3.0 mmol/L. It's just low-carb, which is fine and does produce weight loss, but it's metabolically different.
 
 ## Who Should Actually Care About the Difference
 

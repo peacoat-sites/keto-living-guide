@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 You've probably typed some version of "keto vs low carb" into a search bar at least once already, maybe while standing in a grocery store aisle trying to decide if the almond flour tortillas are going to fit your plan. Or maybe you've been doing "low carb" for a few weeks and someone told you it doesn't count unless you're actually in ketosis. Either way, you're here because the line between these two approaches feels blurry, and the internet tends to make it blurrier with confident-sounding contradictions that don't actually help you make a decision.
 
-Here's what I tell people who come in confused about this: keto and low carb aren't enemies, and they're not the same thing either. They exist on a spectrum. Understanding where they differ, and why that difference matters for your body and your life, is genuinely useful, not just semantic.
+Keto and low carb aren't enemies, and they're not the same thing either. They exist on a spectrum. Understanding where they differ, and why that difference matters for your body and your life, is genuinely useful, not just semantic.
 
 ---
 

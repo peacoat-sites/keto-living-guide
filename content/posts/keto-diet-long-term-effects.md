@@ -23,20 +23,20 @@ faqs:
   - q: "Does your body stop producing ketones after years of keto?"
     a: "No. As long as carbohydrates stay below the threshold (typically under 20 to 50g net per day for most people), ketone production continues. Some people do experience reduced ketone levels over time because fat adaptation improves mitochondrial efficiency, meaning tissues use ketones faster. This is actually a positive adaptation, not a failure."
   - q: "Should I take breaks from keto if I'm doing it long-term?"
-    a: "This is genuinely debated and I don't have a confident answer. Anecdotally, some clients report better energy and hormonal stability with periodic carbohydrate refeed days or weeks. There's some mechanistic rationale around thyroid and cortisol. But the RCT evidence for cycling vs. continuous keto over multi-year periods doesn't exist yet in any form I'd stake strong advice on."
+    a: "This is genuinely debated, and no one has a confident answer. Some people report better energy and hormonal stability with periodic carbohydrate refeed days or weeks, and there is a mechanistic rationale involving thyroid and cortisol signaling. But long-term randomized trials comparing cycling with continuous keto over multiple years do not exist yet, so any strong advice either way goes beyond the evidence. If you want to try refeeds, change one thing at a time and track energy, sleep, and labs such as free T3 and fasting glucose so you can tell whether it helps you."
 ---
 
 Roughly one in three people who start keto quit within six months. That number comes from adherence studies. But the more interesting question isn't who quits. It's what happens to the people who don't.
 
 Long-term keto research is genuinely messier than the community wants to admit. Long-term metabolic data has confirmed some short-term findings but not others. A few patterns have emerged that warrant adjusting how low-carb approaches are managed.
 
-What surprised me most was how different the long-term picture looks depending on why someone went keto in the first place. The cardiovascular outcomes for someone using therapeutic ketogenic diet for epilepsy look nothing like the lipid panel of a guy who went carnivore-adjacent keto for weight loss and never looked back. Context matters enormously, and anyone flattening this to "keto is safe long-term" or "keto is dangerous long-term" is selling you something.
+The long-term picture looks very different depending on why someone went keto in the first place. The cardiovascular outcomes for someone using a therapeutic ketogenic diet for epilepsy look nothing like the lipid panel of a person who went carnivore-adjacent keto for weight loss and never looked back. Context matters enormously, and anyone flattening this to "keto is safe long-term" or "keto is dangerous long-term" is selling you something.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Most metabolic benefits of keto peak in year one; research beyond two years is sparse and mixed.</li><li style="margin:5px 0">LDL response is highly individual: roughly 30% of people on sustained keto see significant LDL increases (some concerning).</li><li style="margin:5px 0">Long-term keto can impair thyroid signaling and cortisol regulation in a subset of people, especially women.</li><li style="margin:5px 0">Kidney stone risk increases with duration; adequate hydration and citrate intake matter more than most keto guides acknowledge.</li><li style="margin:5px 0">Therapeutic keto for epilepsy has the most robust long-term safety data, with studies tracking patients up to 10 years.</li></ul></div>
 
 ## What the Short-Term vs. Long-Term Data Actually Shows
 
-The metabolic wins from keto in the first three to six months are real and reasonably well-documented. A 2020 meta-analysis in *Obesity Reviews* looking at 13 randomized trials found that very-low-carbohydrate diets produced significantly greater weight loss than low-fat diets at six months, but by 12 months the gap had largely closed. That's a pattern I see clinically all the time. People lose 20 pounds, feel great, get evangelical about it. Then month nine rolls around and things plateau, hunger comes back differently, and the diet starts feeling like a discipline problem rather than a metabolic advantage.
+The metabolic wins from keto in the first three to six months are real and reasonably well-documented. A 2020 meta-analysis in *Obesity Reviews* looking at 13 randomized trials found that very-low-carbohydrate diets produced significantly greater weight loss than low-fat diets at six months, but by 12 months the gap had largely closed. The typical arc looks like this: fast early loss, a feeling of great energy, and plenty of enthusiasm. Then around month nine, progress plateaus, hunger comes back differently, and the diet starts feeling like a discipline problem rather than a metabolic advantage. If you hit that point, it is a known pattern and not a personal failure. It is a good time to review protein, total calories, and sleep rather than simply trying harder.
 
 The honest read on this: keto's weight loss edge is front-loaded. The mechanism, reduced appetite from ketone production plus water weight loss from glycogen depletion, is real but not permanent. At two years out, the evidence for superior weight maintenance over other dietary approaches is thin.
 
@@ -48,7 +48,7 @@ Beyond year two, the data gets sparse. I don't have good long-term RCT data on m
 
 ## The Cholesterol Problem Nobody Wants to Talk About
 
-I've had this conversation with probably 80 clients. They've been doing keto for 18 months, feeling fantastic, and then their annual labs come back with an LDL of 210 or 240 or once, memorably, 310. And they email me something like: "but I thought the type of LDL matters?" which, yes, particle size does matter, but a cardiologist seeing a 310 total LDL isn't going to shrug that off and neither should you.
+Here is a common scenario. Someone has been doing keto for 18 months and feels fantastic, then annual labs come back with an LDL of 210 or 240, or even 310. The natural response is "but I thought the type of LDL matters?" Yes, particle size does matter, but a cardiologist seeing an LDL of 310 is not going to shrug that off, and neither should you. If your number lands that high, repeat the test, ask for an ApoB measurement, and book a follow-up with your doctor rather than assuming it is harmless.
 
 The research here is genuinely mixed. A 2021 review in *Current Atherosclerosis Reports* described a phenotype called "lean mass hyper-responder," people (often lean, athletic, metabolically healthy) who show dramatic LDL increases on very-low-carb diets. Dave Feldman's work on this is worth reading, though I'd note it's still largely hypothesis-generating rather than conclusive. What we don't have is long-term cardiovascular event data on this subgroup. That's a real gap.
 
@@ -68,7 +68,7 @@ My stance: if you've been on keto for more than a year, get an ApoB test, not ju
 
 This is the section most keto articles skip because it's not fun to write.
 
-Kidney stones. A 2002 study in *Pediatrics* found that among children on therapeutic ketogenic diets for epilepsy, 6.7% developed kidney stones. Adult data is less clear, but the mechanism is understood: ketogenic diets are acidifying, they increase urinary calcium excretion, and they reduce urinary citrate, which normally inhibits stone formation. If you're prone to stones, or if you have a family history, you should know this before committing to years of very-low-carb eating. Potassium citrate supplementation is one mitigation, and I've started recommending it more routinely to long-term keto clients.
+Kidney stones. A 2002 study in *Pediatrics* found that among children on therapeutic ketogenic diets for epilepsy, 6.7% developed kidney stones. Adult data is less clear, but the mechanism is understood: ketogenic diets are acidifying, they increase urinary calcium excretion, and they reduce urinary citrate, which normally inhibits stone formation. If you're prone to stones, or if you have a family history, you should know this before committing to years of very-low-carb eating. Potassium citrate supplementation is one mitigation, and it is worth asking your doctor whether it makes sense for you if you plan to stay keto long term.
 
 Bone density is murkier. A small 2021 study in *JBMR Plus* found that adults on ketogenic diets for two or more years had lower bone mineral density than matched controls. The effect size wasn't enormous, but it wasn't negligible either. The proposed mechanism involves both the acidifying effect and potential reductions in IGF-1 from lowered protein intake in some keto approaches. Worth monitoring, especially for women over 40.
 
@@ -80,17 +80,17 @@ Here's where keto's long-term safety case is actually strongest. Children using 
 
 This context matters because a lot of the most alarming long-term keto data comes from therapeutic populations with higher fat ratios and more restrictive protein. If you're doing a moderate-protein keto at 70g carbs or under per day, your physiological situation is meaningfully different from a child on a medically supervised 4:1 ketogenic protocol.
 
-## What I Actually Tell Clients in 2026
+## The Practical Takeaway for 2026
 
 As of August 2026, my general guidance for someone considering keto as a long-term lifestyle (not just a 90-day reset) is this: it can work well, but it needs active management beyond year one.
 
-Three scenarios I've worked through with clients recently:
+Here are three hypothetical scenarios showing how long-term keto might be adjusted:
 
 Client pursuing keto for type 2 diabetes management, two years in, HbA1c stabilized at 6.7%, off one of three medications → recommended continuing with quarterly blood sugar monitoring and annual ApoB, kidney function, and thyroid panel. Adjusted protein upward to 130g/day to protect bone mass.
 
 Client, 45-year-old recreational cyclist, keto for 18 months, LDL jumped from 130 to 218, performance declining on long rides → transitioned to targeted ketogenic diet (TKD) with 30g fast carbs around training. LDL dropped to 164 within three months. Performance recovered.
 
-Client with history of calcium oxalate kidney stones who wanted to try keto → I suggested a modified low-carb approach (under 100g carbs rather than under 20g) and added potassium citrate from day one. She's been at it for 14 months with no stone recurrence and HbA1c improvement.
+Someone with a history of calcium oxalate kidney stones who wants to try keto → a reasonable approach to discuss with their doctor is a modified low-carb plan (under 100g carbs rather than under 20g), with potassium citrate added from day one. They would then watch for stone recurrence and track HbA1c over time.
 
 The common thread: keto long-term isn't a set-it-and-forget-it protocol. The people who do best are the ones who treat it as a living dietary approach, not a doctrine.
 

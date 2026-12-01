@@ -18,7 +18,7 @@ faqs:
   - q: "Can you actually gain muscle on a ketogenic diet?"
     a: "Yes, but protein and caloric surplus still have to be right. When calories and protein are properly matched, keto produces muscle gain outcomes roughly comparable to higher-carb diets, though most controlled studies show a modest advantage for carbohydrate in pure hypertrophy."
   - q: "How much protein should I eat on keto to build muscle?"
-    a: "Aim for 0.7–1.0g per pound of bodyweight daily. The lower end of that range (around 0.7g/lb) is supported by the meta-analysis literature; I use the higher end with clients who are training hard and want extra margin."
+    a: "Aim for 0.7–1.0g per pound of bodyweight daily. The lower end of that range (around 0.7g/lb) is supported by the meta-analysis literature. Lean toward the higher end if you are training hard, eating in a deficit, or want extra margin, since keto already reduces the anabolic signaling environment a bit."
   - q: "Will eating more protein kick me out of ketosis?"
     a: "It can, in theory, through gluconeogenesis, but for most people doing resistance training the effect is smaller than commonly claimed. Many individuals eat 150–180g of protein and stay in measurable ketosis. Test it yourself with a blood ketone meter if you're concerned."
   - q: "Should I use exogenous ketones for my workouts?"
@@ -63,7 +63,7 @@ A 2020 study in the *Journal of the International Society of Sports Nutrition* f
 
 If you're dogmatically committed to staying in ketosis 24/7 for therapeutic or metabolic reasons, that's your call and I respect it. If you're just doing keto because you feel good on it and you want to maximize muscle gains, targeted or cyclical keto is worth considering.
 
-The practical version of targeted keto: 25–50g of fast carbs (white rice, dextrose, fruit) 30–60 minutes pre-workout. You'll likely drop out of ketosis temporarily and return within 4–8 hours for most people. Training performance tends to improve noticeably. I tried this myself during a strength block in early 2025 and my squat numbers moved in a way they hadn't on strict keto for months.
+The practical version of targeted keto: 25–50g of fast carbs (white rice, dextrose, fruit) 30–60 minutes pre-workout. You'll likely drop out of ketosis temporarily and return within 4–8 hours for most people. Training performance tends to improve noticeably. To test it fairly, keep your program the same, use targeted carbs for 3–4 weeks, and compare your top sets and total reps on the main lifts against the weeks before. If your numbers stay flat, go back to strict keto.
 
 ## Supplements That Actually Matter
 

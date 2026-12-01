@@ -59,7 +59,7 @@ I want to be careful not to catastrophize here because for the vast majority of 
 
 ---
 
-## What I Actually Recommend to Clients
+## What to Actually Do While Breastfeeding
 
 | Approach | Carb Range | Calorie Target | Supply Risk | Weight Loss | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -85,7 +85,7 @@ The solution wasn't to quit low-carb. It was to eat more. Aim for at least 1,800
 
 ---
 
-## Real-World Scenarios from My Practice
+## Example Scenarios
 
 For example, consider a breastfeeding woman who switches to strict keto, around 25g carbs per day, and after three weeks notices a reduced supply and unexplained exhaustion.  
 
