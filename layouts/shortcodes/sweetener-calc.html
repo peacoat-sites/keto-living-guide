@@ -190,3 +190,8 @@
   window.swCalc();
 })();
 </script>
+<style>/* dark-mode: light widget boxes re-tinted from the dark surface */
+@media (prefers-color-scheme: dark) {
+  :root body .sw-callout { background: color-mix(in srgb,var(--accent) 10%, var(--surface)) !important; border-color: var(--border); }
+}
+</style>
