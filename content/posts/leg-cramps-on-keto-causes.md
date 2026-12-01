@@ -43,13 +43,13 @@ Here's where it gets counterintuitive: the cramps most people blame on magnesium
 
 Magnesium is often recommended as a first step for early cramps, but sodium intake deserves closer attention. People who salt their food aggressively and drink broth tend to have fewer early cramps than those eating "clean" keto meals with no added salt.
 
-Potassium gets less attention than it deserves. You need roughly 4,700mg a day according to the National Institutes of Health, and most people on keto don't get close to that because they've cut out the standard potassium sources: fruit, starchy vegetables, beans. Avocado, salmon, and [leafy greens](/keto-leafy-greens/) will get you some of the way there, but not all the way.
+Potassium gets less attention than it deserves. You need roughly 4,700mg a day according to the National Institutes of Health, and most people on keto don't get close to that because they've cut out the standard potassium sources: fruit, starchy vegetables, beans. Avocado, salmon, and leafy greens will get you some of the way there, but not all the way.
 
 ## The Real Breakdown: Which Electrolyte Is Actually Missing
 
 The honest answer is: probably several. But they don't all cause identical symptoms, and paying attention to the pattern helps.
 
-Sodium deficiency tends to cause cramps that come with headaches, [brain fog](/keto-brain-fog/), and fatigue. You feel genuinely awful, not just crampy. Potassium deficiency produces more widespread muscle weakness and cramps that span multiple muscle groups, not just your calves. Magnesium deficiency tends to be the classic nighttime calf cramp, the kind that wakes you up and won't release for a full minute while you frantically flex your foot.
+Sodium deficiency tends to cause cramps that come with headaches, brain fog, and fatigue. You feel genuinely awful, not just crampy. Potassium deficiency produces more widespread muscle weakness and cramps that span multiple muscle groups, not just your calves. Magnesium deficiency tends to be the classic nighttime calf cramp, the kind that wakes you up and won't release for a full minute while you frantically flex your foot.
 
 Here's a rough guide to what the research supports on daily targets for people actively doing keto:
 

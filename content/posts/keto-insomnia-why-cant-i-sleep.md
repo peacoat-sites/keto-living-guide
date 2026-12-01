@@ -27,9 +27,9 @@ faqs:
     a: "That specific window corresponds to when your liver's glycogen reserves are most depleted and when cortisol naturally starts rising in preparation for waking. On a low-carb diet, this cortisol surge can be exaggerated, pulling you out of sleep. Improving overnight glucose stability, through adequate protein timing, electrolytes, and potentially a small evening carb, usually addresses it."
 ---
 
-Three weeks into keto, sleeping four hours a night, I was convinced I'd broken something. My diet was dialed in, I was hitting ketosis, [losing weight](/why-am-i-not-losing-weight-on-keto/), feeling sharper during the day, and then 2 a.m. would roll around and I'd be staring at the ceiling like I'd mainlined espresso. Nobody warned me this was a thing.
+Three weeks into keto, sleeping four hours a night, I was convinced I'd broken something. My diet was dialed in, I was hitting ketosis, losing weight, feeling sharper during the day, and then 2 a.m. would roll around and I'd be staring at the ceiling like I'd mainlined espresso. Nobody warned me this was a thing.
 
-Keto insomnia is one of the most commonly reported early-stage [side effects](/keto-diet-side-effects/), yet it's almost completely left out of the mainstream "keto explained" conversation. You'll read about the keto flu, bad breath, maybe some initial fatigue. Sleep disruption? Barely mentioned. Sleep disruption in the first two to four weeks is a common concern many people encounter on keto. Something is clearly happening metabolically that messes with sleep architecture, and the explanations most people find online are either too vague or flat-out wrong.
+Keto insomnia is one of the most commonly reported early-stage side effects, yet it's almost completely left out of the mainstream "keto explained" conversation. You'll read about the keto flu, bad breath, maybe some initial fatigue. Sleep disruption? Barely mentioned. Sleep disruption in the first two to four weeks is a common concern many people encounter on keto. Something is clearly happening metabolically that messes with sleep architecture, and the explanations most people find online are either too vague or flat-out wrong.
 
 I'll be honest, I went in expecting a simple answer. What I found is a genuinely complicated picture with a few high-confidence mechanisms and some real uncertainty at the edges.
 

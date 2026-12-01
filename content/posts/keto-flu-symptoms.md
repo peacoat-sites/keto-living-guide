@@ -67,7 +67,7 @@ For most people, the worst symptoms peak around days 2 through 4 and begin fadin
 
 A smaller group, maybe 20 to 30 percent, has a rougher experience. Symptoms linger for two weeks or more. This usually happens when they're not replacing electrolytes, not eating enough fat (a common beginner mistake), or have metabolic factors like insulin resistance that slow the transition.
 
-Full [fat adaptation](/keto-fat-adapted-signs/), where your body runs efficiently on fat and ketones without residual sluggishness, takes 4 to 12 weeks. The keto flu is just the acute opening phase.
+Full fat adaptation, where your body runs efficiently on fat and ketones without residual sluggishness, takes 4 to 12 weeks. The keto flu is just the acute opening phase.
 
 Age, fitness level, how high-carb your previous diet was, and your individual biochemistry all influence how hard keto flu hits you and how long it sticks.
 
@@ -81,7 +81,7 @@ Age, fitness level, how high-carb your previous diet was, and your individual bi
 
 You don't have to just wait it out. Most of the misery is directly addressable. Here's what to prioritize, in order.
 
-**Step 1: [Fix your electrolytes](/electrolytes-on-keto/) immediately.**
+**Step 1: Fix your electrolytes immediately.**
 
 This is the single most impactful thing you can do. Don't wait until you feel bad, start the day you begin keto.
 

@@ -67,7 +67,7 @@ Your BHB levels fluctuate throughout the day and across the week. You'll typical
 
 Blood ketone testing is accurate but not cheap. The Keto-Mojo meter is currently the most popular choice among people doing this seriously, and for good reason: it's been independently validated, and the strips cost around $1 each when you buy in bulk (the GK+ bundle with glucose strips runs about $50 upfront). That's significantly cheaper than older options like Precision Xtra, where strips have historically run $3 to $5 each.
 
-Urine strips like Ketostix are cheap, but they stop working reliably once you're [fat-adapted](/keto-fat-adapted-signs/). Your body stops excreting as many ketones in urine as it learns to use them efficiently. Many people think they've "fallen out of ketosis" when their urine strips go from dark purple to light pink, when actually they've just become more metabolically efficient. Don't rely on urine strips past the first few weeks.
+Urine strips like Ketostix are cheap, but they stop working reliably once you're fat-adapted. Your body stops excreting as many ketones in urine as it learns to use them efficiently. Many people think they've "fallen out of ketosis" when their urine strips go from dark purple to light pink, when actually they've just become more metabolically efficient. Don't rely on urine strips past the first few weeks.
 
 Breath ketone meters like the Biosense or Ketonix measure acetone, which correlates with BHB but isn't the same thing. They're useful for trend tracking without the ongoing strip cost, but if you want precise numbers, blood testing is the standard. (Note: affiliate links to these products may earn this site a commission.)
 
@@ -84,7 +84,7 @@ Once you know your patterns, once or twice a week at a consistent time gives you
 
 A few scenarios I get asked about constantly:
 
-You've been strict for two weeks and you're reading 0.2 mmol/L. Most likely culprits: protein is too high (excess protein can be gluconeogenic, though this is overstated in the keto world), you're eating more carbs than you think, or your body just needs more time. Some people take three to four weeks to fully shift. Also check [your electrolytes](/electrolytes-on-keto/). Severe sodium depletion can affect how your body metabolizes fuels.
+You've been strict for two weeks and you're reading 0.2 mmol/L. Most likely culprits: protein is too high (excess protein can be gluconeogenic, though this is overstated in the keto world), you're eating more carbs than you think, or your body just needs more time. Some people take three to four weeks to fully shift. Also check your electrolytes. Severe sodium depletion can affect how your body metabolizes fuels.
 
 You ate something off-plan and your ketones tanked to 0.1 mmol/L. This happens fast. A single high-carb meal can drop you out of measurable ketosis within hours. The good news: you can often get back to 0.5+ within 24-48 hours if you return to your protocol. It's not a disaster.
 

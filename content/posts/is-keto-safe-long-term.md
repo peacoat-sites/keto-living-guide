@@ -49,7 +49,7 @@ The research shows certain risks that don't always match where people focus thei
 
 The data we do have is mostly encouraging. Two-year clinical trials, including some funded by the NIH, show that well-formulated ketogenic diets don't wreck lipids for most people, improve insulin sensitivity, and don't appear to damage kidney function in people without pre-existing kidney disease. A 2020 study in *Frontiers in Endocrinology* followed 349 patients through a medically supervised ketogenic program for two years and found sustained improvements in weight, HbA1c, and triglycerides, with no significant adverse events.
 
-For people with [type 2 diabetes](/keto-for-type-2-diabetes/), the evidence actually holds up pretty well. Virta Health published follow-up data out to five years showing that many participants maintained substantial weight loss and reduced their medication burden significantly.
+For people with type 2 diabetes, the evidence actually holds up pretty well. Virta Health published follow-up data out to five years showing that many participants maintained substantial weight loss and reduced their medication burden significantly.
 
 But here's what gets glossed over: nearly all the positive long-term data comes from supervised programs. People with regular check-ins, lab monitoring, and dietary guidance. Not people doing keto based on a Reddit thread and some YouTube videos.
 

@@ -60,7 +60,7 @@ The more practical concern is what else is in your day. If you're already at 15g
 
 Greek yogurt earns its place in a few specific scenarios. It's a reasonable base for a quick high-protein meal when you're not cooking. It works well mixed with low-carb toppings like chia seeds, unsweetened shredded coconut, or a handful of raspberries (which are among the lowest-sugar berries). It also acts as a substitute for sour cream in dips, dressings, and baked goods, where you'd use a smaller quantity and the carbs become negligible.
 
-The protein content is legitimately useful. At 15-20g of protein per serving, full-fat Greek yogurt competes well with other keto [protein sources](/best-protein-sources-keto/) like eggs or cottage cheese, without requiring any cooking. For anyone on keto who finds themselves under-eating protein (which matters for muscle retention, satiety, and metabolic rate), it's a convenient option.
+The protein content is legitimately useful. At 15-20g of protein per serving, full-fat Greek yogurt competes well with other keto protein sources like eggs or cottage cheese, without requiring any cooking. For anyone on keto who finds themselves under-eating protein (which matters for muscle retention, satiety, and metabolic rate), it's a convenient option.
 
 What it doesn't do is function as a fat source in any meaningful keto sense. Even the 5% fat version delivers only 7-8g of fat per serving. That's not nothing, but if you're targeting 130-160g of fat per day on a typical 2,000-calorie keto setup, Greek yogurt isn't moving that needle much. Pair it with something genuinely fatty if you're using it as a meal.
 

@@ -97,7 +97,7 @@ The useful framing: think about total carbs per portion, not whether an ingredie
 
 ## The Cream-Cheese and Yogurt Middle Ground
 
-Cream cheese gets used heavily in keto baking as a flour substitute, in [fat bombs](/keto-fat-bombs-recipe/), and in savory dips. At about 1 gram of net carbs per ounce, it's genuinely versatile. Full-fat versions have a better flavor and no added stabilizers compared to light versions.
+Cream cheese gets used heavily in keto baking as a flour substitute, in fat bombs, and in savory dips. At about 1 gram of net carbs per ounce, it's genuinely versatile. Full-fat versions have a better flavor and no added stabilizers compared to light versions.
 
 Greek yogurt occupies an uncomfortable middle position. It's higher in protein than most dairy options, which some people prioritize, and the fermentation process does reduce lactose compared to regular milk. But it's not a free food. A half cup of plain full-fat Greek yogurt (about 5-6 grams of net carbs) is manageable in a carefully planned day. A full cup is 10-12 grams, which crowds out everything else. If you enjoy it, treat it like a budgeted item, not a default breakfast.
 

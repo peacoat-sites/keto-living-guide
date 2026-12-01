@@ -27,7 +27,7 @@ faqs:
     a: "Worth investigating rather than ignoring. Persistent strong breath past the typical adaptation window usually points to very high protein intake, very aggressive caloric restriction, or (less commonly) a medical issue worth ruling out with a doctor. It's not dangerous on its own, but it's a signal worth paying attention to."
 ---
 
-Nobody warns you about the breath. The diet changes, the [meal prep](/how-to-meal-prep-keto-lunches-for-the-week/), the first week of fatigue, sure, plenty of coverage on all of that. But the smell? Most articles either skip it entirely or bury it under reassurances like "it fades!" without explaining *why* it happens or what you can actually do about it. That's where the useful information lives.
+Nobody warns you about the breath. The diet changes, the meal prep, the first week of fatigue, sure, plenty of coverage on all of that. But the smell? Most articles either skip it entirely or bury it under reassurances like "it fades!" without explaining *why* it happens or what you can actually do about it. That's where the useful information lives.
 
 Keto breath is real, it's distinctive, and it's not the same as regular bad breath. Understanding what's causing it changes what you do about it.
 

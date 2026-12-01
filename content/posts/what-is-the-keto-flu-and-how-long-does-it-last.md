@@ -70,7 +70,7 @@ Here's where most keto writing gives false hope. "Keto flu lasts 3-5 days" gets 
 
 More honest breakdown:
 
-**Days 1-2:** Often fine. Insulin is dropping, glycogen stores are depleting, but [you haven't hit bottom yet](/how-to-test-for-ketosis-at-home/). Some people feel oddly energized as blood sugar stabilizes.
+**Days 1-2:** Often fine. Insulin is dropping, glycogen stores are depleting, but you haven't hit bottom yet. Some people feel oddly energized as blood sugar stabilizes.
 
 **Days 3-5:** Peak symptoms. This is when you question all your choices. Electrolyte depletion is worst, ketone production is ramping but not yet efficient, and your brain is caught between metabolisms.
 

@@ -36,7 +36,7 @@ Let's fix that.
 
 ## Why Keto Can Lower Blood Pressure (And Why It's Not Magic)
 
-The most reliable pathway is [insulin and water weight](/keto-and-insulin-resistance/). High insulin levels signal the kidneys to retain sodium. Lower insulin (which happens quickly on keto, usually within days) means the kidneys start excreting sodium instead of hoarding it. More sodium out, less fluid retained, less pressure on vessel walls.
+The most reliable pathway is insulin and water weight. High insulin levels signal the kidneys to retain sodium. Lower insulin (which happens quickly on keto, usually within days) means the kidneys start excreting sodium instead of hoarding it. More sodium out, less fluid retained, less pressure on vessel walls.
 
 A 2020 meta-analysis in *Nutrients* looking at low-carb diets across 17 trials found average systolic reductions of around 4-5 mmHg and diastolic reductions of 3-4 mmHg. That's modest but real. For someone sitting at 138/88, that can mean the difference between "watch and wait" and "here's your prescription."
 

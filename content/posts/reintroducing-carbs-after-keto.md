@@ -80,7 +80,7 @@ A glycemic index isn't a perfect tool, but it's a useful rough guide here. Lenti
 
 ## The Blood Sugar Reality Check
 
-Here's where I have to be straight with you: if you've been on keto for more than a few months, there's reasonable evidence that your acute insulin response may be temporarily blunted. This is sometimes called "[physiological insulin resistance](/keto-and-insulin-resistance/)," and it's distinct from pathological insulin resistance. Your muscles have downregulated their glucose transporters somewhat because they haven't needed them much.
+Here's where I have to be straight with you: if you've been on keto for more than a few months, there's reasonable evidence that your acute insulin response may be temporarily blunted. This is sometimes called "physiological insulin resistance," and it's distinct from pathological insulin resistance. Your muscles have downregulated their glucose transporters somewhat because they haven't needed them much.
 
 The research here is genuinely mixed on how long this lasts and how clinically significant it is for most people. Some studies suggest it normalizes within a week or two of reintroducing carbohydrates. Others suggest the transition period can stretch longer in people who were keto for six months or more. I don't have clean numbers on this because the long-term reintroduction studies are sparse, as of June 2026 this is still an understudied area.
 

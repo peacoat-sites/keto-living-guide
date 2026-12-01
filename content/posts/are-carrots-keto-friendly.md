@@ -26,7 +26,7 @@ faqs:
     a: "Baby carrots are just smaller, not botanically different. The carb density per gram is essentially the same. The advantage is portion control: it's much easier to eat two baby carrots (1.4g net carbs) and stop than to eat a precise fraction of a large carrot."
 ---
 
-11.4 grams of net carbs per cup. That one number gets carrots kicked off more [keto meal](/keto-meal-prep-ideas/) plans than almost any other vegetable, and honestly, it's worth taking seriously before you decide either way.
+11.4 grams of net carbs per cup. That one number gets carrots kicked off more keto meal plans than almost any other vegetable, and honestly, it's worth taking seriously before you decide either way.
 
 You might be wondering whether carrots are just one of those foods that sounds borderline but is actually fine, or whether the keto community is right to treat them like contraband. The answer isn't "eat all you want" and it isn't "never touch them." It's more specific than that, and it depends on how you're eating keto and what your actual carb target looks like.
 

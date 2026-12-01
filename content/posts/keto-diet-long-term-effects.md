@@ -26,9 +26,9 @@ faqs:
     a: "This is genuinely debated and I don't have a confident answer. Anecdotally, some clients report better energy and hormonal stability with periodic carbohydrate refeed days or weeks. There's some mechanistic rationale around thyroid and cortisol. But the RCT evidence for cycling vs. continuous keto over multi-year periods doesn't exist yet in any form I'd stake strong advice on."
 ---
 
-Roughly one in three people who [start keto](/keto-diet-for-beginners/) quit within six months. That number comes from adherence studies. But the more interesting question isn't who quits. It's what happens to the people who don't.
+Roughly one in three people who start keto quit within six months. That number comes from adherence studies. But the more interesting question isn't who quits. It's what happens to the people who don't.
 
-Long-[term keto](/new-studies-clash-on-long-term-keto-what-the-science-actually-says/) research is genuinely messier than the community wants to admit. Long-term metabolic data has confirmed some short-term findings but not others. A few patterns have emerged that warrant adjusting how low-carb approaches are managed.
+Long-term keto research is genuinely messier than the community wants to admit. Long-term metabolic data has confirmed some short-term findings but not others. A few patterns have emerged that warrant adjusting how low-carb approaches are managed.
 
 What surprised me most was how different the long-term picture looks depending on why someone went keto in the first place. The cardiovascular outcomes for someone using therapeutic ketogenic diet for epilepsy look nothing like the lipid panel of a guy who went carnivore-adjacent keto for weight loss and never looked back. Context matters enormously, and anyone flattening this to "keto is safe long-term" or "keto is dangerous long-term" is selling you something.
 

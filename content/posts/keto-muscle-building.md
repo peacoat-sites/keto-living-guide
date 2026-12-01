@@ -57,7 +57,7 @@ Scenario: Client, 34-year-old male, 175 lbs, 6 months of serious lifting. He'd b
 
 ## The Carb Timing Question
 
-Here's where I'll be blunt: [targeted keto](/targeted-keto-diet/) (small carb doses around workouts) and cyclical keto (carb refeeds on training days or weekends) both work for muscle building, and both outperform strict keto in most controlled comparisons for hypertrophy.
+Here's where I'll be blunt: targeted keto (small carb doses around workouts) and cyclical keto (carb refeeds on training days or weekends) both work for muscle building, and both outperform strict keto in most controlled comparisons for hypertrophy.
 
 A 2020 study in the *Journal of the International Society of Sports Nutrition* found that athletes doing cyclical keto with carbohydrate refeeds maintained performance better and gained slightly more lean mass than those on strict keto, though fat loss was comparable. The difference wasn't dramatic, but it was consistent.
 

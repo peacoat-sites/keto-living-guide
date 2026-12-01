@@ -43,7 +43,7 @@ Here's a side-by-side view of the three diets on the main outcomes:
 
 The "a calorie is a calorie" argument has always been a bit of an oversimplification, and fatty liver disease is one of the clearest places to see why. The liver processes dietary carbohydrates into fat through a process called de novo lipogenesis. When you restrict carbohydrates sharply enough to push the body into ketosis, that pathway quiets down significantly. At the same time, ketones themselves may have direct anti-inflammatory effects on liver tissue.
 
-The Washington University findings align with earlier mechanistic work, but prior trials often confounded diet composition with calorie restriction or [weight loss](/keto-for-weight-loss/) differences. This trial's ability to show liver-specific benefits at similar weight loss makes the composition argument much harder to dismiss.
+The Washington University findings align with earlier mechanistic work, but prior trials often confounded diet composition with calorie restriction or weight loss differences. This trial's ability to show liver-specific benefits at similar weight loss makes the composition argument much harder to dismiss.
 
 That said, 42 participants over five months is not enough to settle the debate. We don't yet know whether the liver-fat advantage holds at 12 or 24 months, whether it applies equally to people without prediabetes, or whether the benefits would differ in populations with more advanced liver fibrosis.
 
@@ -63,7 +63,7 @@ The Mediterranean diet produced a 45% liver fat reduction, which is not trivial.
 
 The cholesterol finding, that the keto group saw no increase despite getting 73% of calories from fat, is reassuring but was measured over a short window. Longer trials show mixed results depending on the specific types of fat consumed and the individual's lipid response profile. Some people see significant LDL increases on high-fat diets, particularly with high saturated fat intake. That's worth monitoring.
 
-And keto is not a single diet. A [keto diet](/what-is-keto-diet/) built around olive oil, avocado, nuts, fatty fish, and non-starchy vegetables is metabolically different from one built around bacon, butter, and processed keto snack bars. The trial didn't specify which fat sources participants used, and that detail matters for long-term cardiovascular outcomes.
+And keto is not a single diet. A keto diet built around olive oil, avocado, nuts, fatty fish, and non-starchy vegetables is metabolically different from one built around bacon, butter, and processed keto snack bars. The trial didn't specify which fat sources participants used, and that detail matters for long-term cardiovascular outcomes.
 
 The Washington University trial gives liver patients, clinicians, and anyone with prediabetes the clearest diet-comparison evidence to date. It won't be the last word, but it's a meaningfully better data point than what we had before.
 
