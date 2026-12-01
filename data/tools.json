@@ -51,6 +51,7 @@
   {
     "label": "Keto Grocery Prices",
     "url": "/keto-grocery-prices/",
+    "spotlight": true,
     "icon": "📊",
     "match": [
       "budget",
