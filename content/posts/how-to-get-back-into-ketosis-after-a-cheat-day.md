@@ -91,11 +91,10 @@ What I'd skip: elaborate MCT "protocols" involving 6+ tablespoons a day. That's 
 
 ## Sources
 
-- Volek JS, Phinney SD (2012): "The Art and Science of Low Carbohydrate Performance" (Prism Press). Core reference on glycogen depletion timelines and keto adaptation.
-- Stubbs BJ et al. (2017): "On the Metabolism of Exogenous Ketones in Humans," *Frontiers in Physiology*. Covers how exogenous BHB is processed vs. dietary ketosis.
-- Cox PJ et al. (2016): "Nutritional Ketosis Alters Fuel Preference and Thereby Endurance Performance in Athletes," *Cell Metabolism*. Useful context on fat oxidation and glycogen interplay.
-- Spriet LL (1995): "Anaerobic Metabolism During High-Intensity Exercise," in *Exercise Metabolism* (Human Kinetics). Background on glycogen utilization rates during exercise.
-- Leckey JJ et al. (2017): "Ketone Diester Ingestion Impairs Time-Trial Performance in Professional Cyclists," *Frontiers in Physiology*. Useful reminder that elevated ketone readings don't always mean better outcomes.
+- [Stubbs et al. (2017), Frontiers in Physiology: On the Metabolism of Exogenous Ketones in Humans](https://doi.org/10.3389/fphys.2017.00848): Covers how exogenous ketones are metabolized.
+- [Cox et al. (2016), Cell Metabolism: Nutritional Ketosis Alters Fuel Preference and Thereby Endurance Performance in Athletes](https://doi.org/10.1016/j.cmet.2016.07.010): Study on fat oxidation and fuel use in athletes.
+- [Spriet (2006), Exercise Metabolism: Anaerobic Metabolism During Exercise](https://doi.org/10.5040/9781492596240.ch-002): Book chapter on anaerobic metabolism during exercise
+- [Leckey et al. (2017), Frontiers in Physiology: Ketone Diester Ingestion Impairs Time-Trial Performance in Professional Cyclists](https://doi.org/10.3389/fphys.2017.00806): Shows elevated ketones do not guarantee better performance.
 
 ---
 

@@ -104,11 +104,9 @@ What it doesn't offer: a metabolic shortcut to more muscle. The fundamental driv
 
 ## Sources
 
-- Stokes T, et al. (2018). "The Time Course of the Human Gut Microbiota... and Dietary Protein." *Nutrients*. Cited for protein distribution data.
-- Paoli A, et al. (2021). "Ketogenic Diet and Body Composition in Resistance Trained Males." *Nutrients*. Direct keto vs. moderate-carb hypertrophy comparison.
-- Morton RW, et al. (2018). "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength." *British Journal of Sports Medicine*. Protein dose thresholds.
-- Wilson JM, et al. (2020). "The Effects of Ketogenic Dieting on Body Composition, Strength, Power, and Hormonal Profiles in Resistance Training Males." *Journal of Strength and Conditioning Research*.
-- Antonio J, et al. (2020). "Ketogenic Diets and Exercise Performance." *Nutrients*. Covers cyclical vs. strict keto comparisons for athletes.
+- [Paoli et al. (2021), Nutrients: Effects of Two Months of Very Low Carbohydrate Ketogenic Diet on Body Composition, Muscle Strength, Muscle Area, and Blood Parameters in Competitive Natural Body Builders](https://doi.org/10.3390/nu13020374): Ketogenic diet study in bodybuilders
+- [Morton et al. (2018), British Journal of Sports Medicine: A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength](https://doi.org/10.1136/bjsports-2017-097608): Protein dose thresholds.
+- [Wilson et al. (2020), Journal of Strength and Conditioning Research: Effects of Ketogenic Dieting on Body Composition, Strength, Power, and Hormonal Profiles in Resistance Training Men](https://doi.org/10.1519/jsc.0000000000001935): Study of keto dieting in resistance-trained men.
 
 ---
 

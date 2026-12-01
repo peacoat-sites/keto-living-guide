@@ -126,11 +126,9 @@ One thing worth knowing: allulose is listed on nutrition labels as a carbohydrat
 
 ## Sources
 
-- Blaak EE, et al. (2020): "Impact of nutrition on gut microbiota and metabolic health" in *Beneficial Microbes*, covering carbohydrate metabolism and sugar alcohol digestion.
-- FDA GRAS Notice for Allulose (GRN 000714): U.S. Food and Drug Administration determination on d-allulose classification and metabolic handling.
-- Volek JS & Phinney SD: *The Art and Science of Low Carbohydrate Living* (2011), foundational reference on ketogenic macronutrient principles and fat adaptation.
-- USDA FoodData Central: Nutritional composition data for cream cheese, almond flour, and common keto baking ingredients, used for macro estimation.
-- Westman EC, et al. (2007): "Effect of a low-carbohydrate, ketogenic diet program compared to a low-fat diet on fasting lipoprotein subclasses," *International Journal of Cardiology*, cited for metabolic context around dietary fat and ketosis.
+- [Volek & Phinney (2011), The Art and Science of Low Carbohydrate Living](https://www.goodreads.com/book/show/11476367-the-art-and-science-of-low-carbohydrate-living): Book on low-carbohydrate and ketogenic eating.
+- [USDA FoodData Central](https://fdc.nal.usda.gov/): Nutrient composition database for foods, useful for estimating macros of baking ingredients.
+- [Westman et al. (2006), International Journal of Cardiology: Effect of a low-carbohydrate, ketogenic diet program compared to a low-fat diet on fasting lipoprotein subclasses](https://doi.org/10.1016/j.ijcard.2005.08.034): Study comparing lipoprotein subclasses on two diets.
 
 ---
 

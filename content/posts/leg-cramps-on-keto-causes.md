@@ -103,10 +103,8 @@ Scenario: Client, three months into strict keto, began training for a half marat
 ## Sources
 
 - [National Institutes of Health Office of Dietary Supplements](https://ods.od.nih.gov): Magnesium, potassium, and sodium fact sheets with RDAs and upper limits.
-- Volek JS, Phinney SD (2012): "The Art and Science of Low Carbohydrate Performance." Detailed discussion of electrolyte physiology during carbohydrate restriction.
-- Felig P, et al. (1969): "Muscle glycogen and glucose turnover in prolonged starvation." Early data on renal sodium excretion under low-carb conditions.
-- Rosanoff A, Weaver CM, Rude RK (2012): "Suboptimal magnesium status in the United States: are the health consequences underestimated?" Nutrition Reviews. Establishes widespread baseline magnesium insufficiency, which keto exacerbates.
-- Phinney SD (2004): "Ketogenic diets and physical performance." Nutrition and Metabolism. Covers adaptation physiology including electrolyte losses in trained athletes.
+- [Rosanoff, Weaver, Rude (2012), Nutrition Reviews: Suboptimal magnesium status in the United States: are the health consequences underestimated?](https://doi.org/10.1111/j.1753-4887.2011.00465.x): Review of magnesium insufficiency in the US.
+- [Phinney (2004), Nutrition & Metabolism: Ketogenic diets and physical performance](https://doi.org/10.1186/1743-7075-1-2): Review of ketogenic diets, adaptation, and physical performance.
 
 ---
 

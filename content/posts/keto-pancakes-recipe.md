@@ -101,9 +101,7 @@ Freezing works, but the pancakes get denser, so fresh or refrigerated is better.
 
 ## Sources
 
-- USDA FoodData Central: Nutritional data for eggs, almond flour, and coconut oil.
-- A 2020 study in Nutrients examining the effects of low-carb breakfasts on satiety and midday hunger, relevant to understanding why egg-based foods hold you longer than traditional carb-heavy breakfasts.
-- McGill University Department of Dietetics and Human Nutrition: General guidance on ketogenic meal composition and macronutrient ratios.
+- [USDA FoodData Central](https://fdc.nal.usda.gov/): USDA nutrient database with data for foods such as eggs, almond flour, and coconut oil.
 
 *Photo: [Monserrat Soldú](https://www.pexels.com/@monserratsoldu) via Pexels*
 

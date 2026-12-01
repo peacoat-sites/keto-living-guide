@@ -86,11 +86,10 @@ Low-dose melatonin (0.5mg, not 5mg, which is higher than your body naturally pro
 
 ## Sources
 
-- Afaghi A, O'Connor H, Chow CM (2008). "Acute effects of the very low carbohydrate diet on sleep indices." *Nutritional Neuroscience*: Found low-carb diets altered sleep architecture, reducing REM and increasing slow-wave sleep short-term.
-- Jalal, D. et al. "Renal handling of sodium during low-carbohydrate diets." *American Journal of Physiology* (multiple years): Documents increased urinary sodium excretion under low-insulin conditions, supporting the electrolyte depletion mechanism.
-- Abbasi B, et al. (2012). "The effect of magnesium supplementation on primary insomnia in elderly." *Journal of Research in Medical Sciences*: RCT showing magnesium supplementation significantly improved sleep quality, duration, and early morning awakening.
-- National Sleep Foundation, sleepfoundation.org: Current (2026) guidelines on sleep hygiene, temperature, and macronutrient timing.
-- Volek JS, Phinney SD. *The Art and Science of Low Carbohydrate Living* (2011): The most rigorous practitioner-level treatment of keto physiology, including electrolyte management.
+- [Afaghi, O'Connor & Chow (2008), Nutritional Neuroscience: Acute effects of the very low carbohydrate diet on sleep indices](https://doi.org/10.1179/147683008x301540): Study of how a very low carbohydrate diet affects sleep.
+- [Abbasi et al. (2012), Journal of Research in Medical Sciences: The effect of magnesium supplementation on primary insomnia in elderly](https://www.semanticscholar.org/paper/The-effect-of-magnesium-supplementation-on-primary-Abbasi-Kimiagar/042fc87490256d934f2b025b6ca6c6115be73404): Double-blind placebo-controlled trial of magnesium for insomnia in older adults.
+- [Sleep Foundation](https://www.sleepfoundation.org/): Sleep advice and information on sleep hygiene.
+- [Volek JS, Phinney SD (2011), The Art and Science of Low Carbohydrate Living](https://www.abebooks.com/9780983490708/Art-Science-Low-Carbohydrate-Living-0983490708/plp): Book on low carbohydrate and ketogenic diet physiology.
 
 ---
 

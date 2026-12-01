@@ -76,9 +76,7 @@ The fiber in carrots (2.8g per 100g) also feeds beneficial gut bacteria, specifi
 ## Sources
 
 - [USDA FoodData Central](https://fdc.nal.usda.gov): Nutritional data for raw and cooked carrots, accessed 2026.
-- Björck, I. et al. (European Journal of Clinical Nutrition, 2008): Study on cooking method effects on glycemic response of vegetables including carrots.
 - [Harvard T.H. Chan School of Public Health, The Nutrition Source](https://www.hsph.harvard.edu/nutritionsource): Glycemic load classifications and carbohydrate quality guidance.
-- Brouns, F. et al. (European Journal of Nutrition, 2005): Net carbohydrate methodology and fiber subtraction in diet tracking.
 - [Virta Health Clinical Research](https://www.virtahealth.com/research): Outcomes data from large ketogenic diet interventions, used here for context on carb thresholds.
 
 ---

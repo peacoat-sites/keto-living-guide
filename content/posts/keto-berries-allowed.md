@@ -93,10 +93,10 @@ A person following keto for blood sugar management might eliminate all fruit bas
 ## Sources
 
 - [USDA FoodData Central](https://fdc.nal.usda.gov/): Nutritional composition data for all berries cited in this article, current as of July 2026.
-- Basu, A. et al. (2010). "Blueberries decrease cardiovascular risk factors in obese men and women with metabolic syndrome." *Journal of Nutrition*. A foundational study on berry polyphenols and metabolic health.
-- Jennings, A. et al. (2022). "Intakes of anthocyanins and flavones are associated with biomarkers of insulin resistance and inflammation in women." *American Journal of Clinical Nutrition*. Key data on anthocyanins and insulin sensitivity.
-- Volek, J. and Phinney, S. *The Art and Science of Low Carbohydrate Living* (2011). The reference framework most dietitians working in this space use for carbohydrate thresholds on ketogenic diets.
-- Westman, E. et al. (2007). "Effect of a low-carbohydrate, ketogenic diet program compared to a low-fat diet on fasting lipoprotein subclasses." *International Journal of Cardiology*. Context for net carb thresholds and metabolic response.
+- [Basu et al. (2010), The Journal of Nutrition: Blueberries Decrease Cardiovascular Risk Factors in Obese Men and Women with Metabolic Syndrome](https://doi.org/10.3945/jn.110.124701): Study on blueberries and cardiovascular risk factors.
+- [Jennings et al. (2014), The Journal of Nutrition: Intakes of Anthocyanins and Flavones Are Associated with Biomarkers of Insulin Resistance and Inflammation in Women](https://doi.org/10.3945/jn.113.184358): Data on anthocyanins and insulin resistance.
+- [Volek & Phinney (2011), The Art and Science of Low Carbohydrate Living](https://books.google.com/books/about/The_Art_and_Science_of_Low_Carbohydrate.html?id=lbyZZwEACAAJ): Book on ketogenic diets and carbohydrate thresholds.
+- [Westman et al. (2006), International Journal of Cardiology: Effect of a low-carbohydrate, ketogenic diet program compared to a low-fat diet on fasting lipoprotein subclasses](https://doi.org/10.1016/j.ijcard.2005.08.034): Study comparing ketogenic and low-fat diets.
 
 ---
 

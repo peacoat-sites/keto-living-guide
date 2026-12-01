@@ -110,11 +110,9 @@ Don't expect linear results. Week one and two are often weird: electrolytes fluc
 
 ## Sources
 
-- Sievert K et al. (2019), *BMJ*: "Effect of breakfast on weight and energy intake: systematic review and meta-analysis of randomised controlled trials" (referenced for context on dietary intervention studies methodology)
-- Neter JE et al. (2003), *Hypertension*: Effect of weight reduction on blood pressure, quantifying the ~1 mmHg per kg lost relationship
-- Dong T et al. (2020), *Nutrients*: Meta-analysis of low-carbohydrate diets and blood pressure outcomes across 17 randomized trials
-- Kidney International (2015), Ivy JR & Bailey MA: Sodium retention mechanisms linked to hyperinsulinemia
-- American Heart Association Hypertension Guidelines (current): Standard reference for blood pressure classification and treatment thresholds
+- [Sievert et al. (2019), BMJ: Effect of breakfast on weight and energy intake: systematic review and meta-analysis of randomised controlled trials](https://doi.org/10.1136/bmj.l42): Meta-analysis of breakfast trials.
+- [Neter et al. (2003), Hypertension: Influence of Weight Reduction on Blood Pressure](https://doi.org/10.1161/01.hyp.0000094221.86888.ae): Meta-analysis of weight loss and blood pressure.
+- [AHA/ACC High Blood Pressure Guideline](https://www.ahajournals.org/guidelines/high-blood-pressure): Current guideline for blood pressure classification and treatment.
 
 ---
 

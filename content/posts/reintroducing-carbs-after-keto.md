@@ -108,11 +108,7 @@ If you were supplementing heavily with sodium, potassium, or magnesium during ke
 
 ## Sources
 
-- Petersen, M.C. et al. (2020). *Cell Metabolism*: Study on metabolic adaptations and mitochondrial function in response to dietary carbohydrate manipulation.
-- Volek, J.S. & Phinney, S.D., *The Art and Science of Low Carbohydrate Performance* (2012): Foundational reference on keto adaptation, glycogen dynamics, and metabolic flexibility.
-- Ludwig, D.S. et al. (2021). *American Journal of Clinical Nutrition*: Research on carbohydrate quality, glycemic response, and metabolic outcomes.
-- Burke, L.M. et al. (2020). *Journal of Physiology*: Investigation of physiological insulin resistance following low-carbohydrate dietary periods in athletes.
-- National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK): Overview of insulin function, glucose metabolism, and dietary carbohydrate effects.
+- [National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)](https://www.niddk.nih.gov/): NIH institute with information on diabetes, metabolism, and nutrition.
 
 ---
 

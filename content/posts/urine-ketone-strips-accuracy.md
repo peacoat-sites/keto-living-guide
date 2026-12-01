@@ -89,11 +89,10 @@ And understand the color chart for what it is: a rough gradient, not a precise s
 
 ## Sources
 
-- Laffel L (1999). "Ketone monitoring and diabetic ketoacidosis." *Diabetes/Metabolism Research and Reviews*. Foundational review of ketone body biochemistry and detection methods.
-- Musa-Veloso K, et al. (2002). "Breath acetone is a reliable indicator of ketosis in adults consuming ketogenic meals." *American Journal of Clinical Nutrition*. Relevant to breath meter comparisons.
-- Keto-Mojo validation data (published on their clinical resources page): Independent accuracy comparisons of blood BHB meters vs. urine strips.
-- Phinney S & Volek J. *The Art and Science of Low Carbohydrate Living* (2011): Detailed explanation of keto-adaptation and why urinary ketones decline over time in adapted individuals.
-- Veech RL (2004). "The therapeutic implications of ketone bodies." *Prostaglandins, Leukotrienes and Essential Fatty Acids*. Background on BHB as the primary circulating ketone in established ketosis.
+- [Laffel (1999), Diabetes/Metabolism Research and Reviews: Ketone bodies: a review of physiology, pathophysiology and application of monitoring to diabetes](https://doi.org/10.1002/(sici)1520-7560(199911/12)15:6<412::aid-dmrr72>3.0.co;2-8): Review of ketone physiology and monitoring.
+- [Musa-Veloso et al. (2002), American Journal of Clinical Nutrition: Breath acetone is a reliable indicator of ketosis in adults consuming ketogenic meals](https://doi.org/10.1093/ajcn/76.1.65): Relevant to breath ketone meters.
+- [Volek JS, Phinney SD (2011), The Art and Science of Low Carbohydrate Living](https://ia801500.us.archive.org/15/items/theartandscienceoflowcarb/The%20Art%20and%20Science%20of%20Low%20Carb.pdf): Book covering keto-adaptation and ketones.
+- [Veech (2004), Prostaglandins, Leukotrienes and Essential Fatty Acids: The therapeutic implications of ketone bodies](https://doi.org/10.1016/j.plefa.2003.09.007): Review of ketone bodies in ketosis, ketogenic diet, and metabolism.
 
 ---
 

@@ -112,11 +112,10 @@ That's a full week, zero eggs, macros that work at both 20g and 50g net carb tar
 
 ## Sources
 
-- USDA FoodData Central (2025/2026): Nutritional composition data for Greek yogurt, cottage cheese, eggs, smoked salmon, hemp seeds, and other foods cited. fooddata.nal.usda.gov
-- International Food Information Council Food and Health Survey (2022): Consumer attitudes toward food avoidance, including egg avoidance rates among U.S. adults. foodinsight.org
-- Volek JS, Phinney SD, "The Art and Science of Low Carbohydrate Living" (2011): Foundational research on ketogenic macronutrient targets and protein requirements; frequently cited in clinical low-carb practice.
-- Paoli A et al., "Beyond weight loss: a review of the therapeutic uses of very-low-carbohydrate (ketogenic) diets," European Journal of Clinical Nutrition (2013): Comprehensive review of ketogenic diet adherence factors and common dropout patterns.
-- Batch JT et al., "Advantages and Disadvantages of the Ketogenic Diet: A Review Article," Cureus (2020): Summary of adherence barriers and practical challenges in long-term ketogenic dieting.
+- [USDA FoodData Central](https://fdc.nal.usda.gov/): Nutrient composition data for foods such as Greek yogurt, cottage cheese, eggs, smoked salmon and hemp seeds.
+- [Volek & Phinney (2011), The Art and Science of Low Carbohydrate Living](https://books.google.com/books/about/The_Art_and_Science_of_Low_Carbohydrate.html?id=lbyZZwEACAAJ): Book on ketogenic macronutrient targets and protein.
+- [Paoli et al. (2013), European Journal of Clinical Nutrition: Beyond weight loss: a review of the therapeutic uses of very-low-carbohydrate (ketogenic) diets](https://doi.org/10.1038/ejcn.2013.116): Review of therapeutic uses of ketogenic diets.
+- [Batch et al. (2020), Cureus: Advantages and Disadvantages of the Ketogenic Diet: A Review Article](https://doi.org/10.7759/cureus.9639): Review of the benefits and drawbacks of ketogenic dieting.
 
 ---
 

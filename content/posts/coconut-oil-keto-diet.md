@@ -88,10 +88,9 @@ A [kitchen scale](https://www.amazon.com/s?k=kitchen+scale+grams&tag=contentport
 
 ## Sources
 
-- American Heart Association: Presidential Advisory on Dietary Fats and Cardiovascular Disease (2017), which addresses saturated fat and LDL effects
-- National Institutes of Health, National Library of Medicine: Overview of medium-chain triglyceride metabolism and ketogenesis
-- USDA FoodData Central: Nutritional composition data for coconut oil (use this to verify exact fatty acid percentages)
-- Nutrients journal (MDPI): Peer-reviewed research on MCT oil, ketone production, and cognitive and metabolic effects
+- [Sacks et al. (2017), Circulation: Dietary Fats and Cardiovascular Disease, AHA Presidential Advisory](https://www.ahajournals.org/doi/10.1161/cir.0000000000000510): Addresses saturated fat and LDL effects.
+- [National Library of Medicine, NIH](https://www.nlm.nih.gov/): National biomedical library; a gateway to literature on medium-chain triglyceride metabolism and ketogenesis.
+- [USDA FoodData Central](https://fdc.nal.usda.gov/): Nutrient database that includes coconut oil composition and fatty acid data.
 
 ---
 

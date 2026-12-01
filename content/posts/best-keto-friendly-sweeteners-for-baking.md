@@ -87,11 +87,8 @@ One thing nobody tells you about allulose specifically: it browns faster than su
 
 ## Sources
 
-- Nutrients (2021): "Allulose: Physiology, Metabolism, and Safety", confirms near-zero glycemic response in human subjects.
-- *Nature Medicine* (2023), Hazen et al., Cleveland Clinic: Study linking plasma erythritol levels to cardiovascular event risk in high-risk patients; important but not conclusive for general population.
-- FDA GRAS Notification (2019): FDA ruling that allulose may be excluded from "added sugars" labeling; available via FDA.gov regulatory database.
-- Nutrients meta-analysis (2022): Compiled glycemic index values for common low-calorie sweeteners across 14 controlled studies.
-- International Journal of Dentistry (2020): Review of xylitol's anti-cariogenic properties and dose-dependent gastrointestinal tolerance thresholds.
+- [Witkowski et al. (2023), Nature Medicine: The artificial sweetener erythritol and cardiovascular event risk](https://doi.org/10.1038/s41591-023-02223-9): Study linking plasma erythritol to cardiovascular event risk.
+- [FDA Guidance: Declaration of Allulose and Calories from Allulose on Nutrition and Supplement Facts Labels](https://www.fda.gov/media/123342/download): FDA guidance (2019 draft) excluding allulose from added sugars
 
 ---
 

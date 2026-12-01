@@ -105,11 +105,10 @@ One thing keto spaces often overstate: the idea that fermented dairy is essentia
 
 ## Sources
 
-- U.S. Department of Agriculture, FoodData Central: Nutritional database searchable by food name; use it to verify exact carb counts for any dairy product or milk alternative.
-- Virta Health Research: Published clinical trial data on ketogenic diet carbohydrate thresholds and metabolic outcomes (available at virtahealth.com/research).
-- American Diabetes Association, Standards of Medical Care in Diabetes: Contains guidance on low-carbohydrate dietary patterns and their evidence base.
-- Harvard T.H. Chan School of Public Health, The Nutrition Source: Overview of dairy, plant-based milks, and their nutritional profiles.
-- Atkins Nutritionals, Carbohydrate Counter: Practical reference for net carb values across common foods including dairy.
+- [USDA FoodData Central](https://fdc.nal.usda.gov/): Nutrient database searchable by food name, useful for checking carb counts of dairy products and milk alternatives.
+- [Virta Health Research](https://www.virtahealth.com/research): Peer-reviewed research on metabolic health and disease from Virta Health.
+- [American Diabetes Association, Standards of Care in Diabetes (Diabetes Care, Volume 48, Supplement 1)](https://diabetesjournals.org/care/issue/48/Supplement_1): Annual standards of care including guidance on dietary patterns.
+- [Harvard T.H. Chan School of Public Health, The Nutrition Source](https://nutritionsource.hsph.harvard.edu/): Nutrition guidance and articles on foods and diet.
 
 ---
 

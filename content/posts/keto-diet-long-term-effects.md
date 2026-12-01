@@ -100,11 +100,8 @@ A few things I genuinely recommend for long-term keto management: a quality elec
 
 ## Sources
 
-- Hallberg SJ et al. (2019): "Reversing Type 2 Diabetes: A Narrative Review of the Evidence," *Diabetes Therapy*. Two-year intervention data on HbA1c and medication reduction in T2D patients on ketogenic diet.
-- Batch JT et al. (2020): Meta-analysis in *Obesity Reviews* comparing very-low-carbohydrate to low-fat diets at 6 and 12 months.
-- Kossoff EH et al. (2010): Ten-year follow-up of pediatric ketogenic diet for epilepsy, published in *Epilepsia*.
-- Norwitz NG & Feldman D (2021): "Lean Mass Hyper-Responder Phenotype," *Current Atherosclerosis Reports*. Framework for understanding LDL elevation in metabolically healthy low-carb dieters.
-- Simm PJ et al. (2021): Bone mineral density outcomes in long-term ketogenic diet users, *JBMR Plus*.
+- [Hallberg et al. (2019), Nutrients: Reversing Type 2 Diabetes: A Narrative Review of the Evidence](https://doi.org/10.3390/nu11040766): Narrative review of evidence on reversing type 2 diabetes.
+- [Norwitz & Feldman (2022), Current Developments in Nutrition: Elevated LDL Cholesterol with a Carbohydrate-Restricted Diet: Evidence for a "Lean Mass Hyper-Responder" Phenotype](https://doi.org/10.1093/cdn/nzab144): Describes the lean mass hyper-responder phenotype.
 
 ---
 

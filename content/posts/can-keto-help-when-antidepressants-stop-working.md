@@ -70,8 +70,8 @@ The 2026 data is the most credible signal yet that diet-brain connections in dep
 
 - [Keto Diet a Potential Treatment for Depression, Trial Shows](https://medicalxpress.com/news/2026-02-keto-diet-potential-treatment-depression.html) (February 6, 2026)
 - [A Ketogenic Diet for Treatment-Resistant Depression: A Randomized Clinical Trial](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2844388) (February 4, 2026)
-- [Ketogenic Diets and Depression and Anxiety: A Systematic Review and Meta-Analysis](https://pubmed.ncbi.nlm.nih.gov/41191382/) (January 1, 2026)
-- [A Closer Look at Ketogenic Diet Effects in Depression](https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2848533) (July 2026)
+- [Janssen-Aguilar et al. (2026), JAMA Psychiatry: Ketogenic Diets and Depression and Anxiety: A Systematic Review and Meta-Analysis](https://pubmed.ncbi.nlm.nih.gov/41191382/): Meta-analysis of ketogenic diets for depression and anxiety.
+- [Stubberud (2026), JAMA Psychiatry: A Closer Look at Ketogenic Diet Effects in Depression](https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2848533): Commentary on ketogenic diet effects in depression.
 - [Ketogenic Diets May Improve Depression Symptoms](https://www.ajmc.com/view/ketogenic-diets-may-improve-depression-symptoms) (June 17, 2026)
 
 *Photo: [MART  PRODUCTION](https://www.pexels.com/@mart-production) via Pexels*

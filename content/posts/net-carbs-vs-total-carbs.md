@@ -116,7 +116,6 @@ If electrolyte issues are part of your early-keto struggles (very common), a qua
 ## Sources
 
 - [Silviu Din](https://www.pexels.com/@silviu-din-1620549)
-- Total Carbohydrates. Net
 
 There's no universal right answer, which I know feels unhelpful when you want a clear rule. But here's how to think about it:
 

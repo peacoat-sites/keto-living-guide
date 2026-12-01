@@ -94,10 +94,10 @@ Endurance athlete cycling keto for body composition, measuring blood ketones dai
 
 ## Sources
 
-- Musa-Veloso K, et al. (2002): "Breath acetone is a reliable indicator of ketosis in adults consuming ketogenic meals." *American Journal of Clinical Nutrition*, foundational work on exhaled acetone as a ketosis marker.
-- Taboulet P, et al. (2007): "Correlation between urine ketones and blood glucose and ketones in diabetic patients." *Diabetes & Metabolism*, contextualizes ketone production levels across different metabolic states.
-- Paoli A, et al. (2013): "Beyond weight loss: a review of the therapeutic uses of very-low-carbohydrate (ketogenic) diets." *European Journal of Clinical Nutrition*, covers keto-adaptation timeline and metabolic changes.
-- Laffel L (1999): "Ketone bodies: a review of physiology, pathophysiology and application of monitoring to diabetes." *Diabetes/Metabolism Research and Reviews*, useful background on acetone specifically.
+- [Musa-Veloso et al. (2002), American Journal of Clinical Nutrition: Breath acetone is a reliable indicator of ketosis in adults consuming ketogenic meals](https://doi.org/10.1093/ajcn/76.1.65): Work on breath acetone as a ketosis marker.
+- [Taboulet et al. (2007), Diabetes & Metabolism: Correlation between urine ketones (acetoacetate) and capillary blood ketones (3-beta-hydroxybutyrate) in hyperglycaemic patients](https://doi.org/10.1016/j.diabet.2006.11.006): Compares urine and blood ketone measures
+- [Paoli et al. (2013), European Journal of Clinical Nutrition: Beyond weight loss: a review of the therapeutic uses of very-low-carbohydrate (ketogenic) diets](https://doi.org/10.1038/ejcn.2013.116): Review of therapeutic uses and metabolic effects of ketogenic diets.
+- [Laffel (1999), Diabetes/Metabolism Research and Reviews: Ketone bodies: a review of physiology, pathophysiology and application of monitoring to diabetes](https://doi.org/10.1002/(sici)1520-7560(199911/12)15:6<412::aid-dmrr72>3.0.co;2-8): Background review on ketone bodies and monitoring.
 
 ---
 

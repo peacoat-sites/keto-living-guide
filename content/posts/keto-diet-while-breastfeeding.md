@@ -101,11 +101,9 @@ The contrast isn't "keto works or it doesn't." It's that the aggressive version 
 
 ## Sources
 
-- Academy of Nutrition and Dietetics: Position paper on nutrition during pregnancy and lactation, addressing caloric and macronutrient needs in breastfeeding women.
-- Nasser et al., *Diabetes Care* (2019): Case report and discussion of starvation ketoacidosis in non-diabetic breastfeeding women, mechanisms and risk factors.
-- Dewey KG, *Journal of Nutrition* (2004): Research on dietary intake and milk supply, examining the relationship between caloric restriction and lactation outcomes.
-- Institute of Medicine: *Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Protein, and Amino Acids*, reference data for protein and caloric needs in lactating women.
-- Breastfeeding Medicine Academy guidelines (current): Clinical protocols for managing weight loss and dietary restriction during lactation.
+- [Academy of Nutrition and Dietetics](https://www.eatright.org/): Professional organization offering nutrition guidance, including pregnancy and lactation.
+- [Institute of Medicine (2005), Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids](https://www.nationalacademies.org/read/10490): Reference values for energy and protein needs, including lactation.
+- [Academy of Breastfeeding Medicine](https://www.bfmed.org/): Organization providing clinical protocols and guidance on breastfeeding medicine.
 
 ---
 

@@ -102,11 +102,11 @@ Electrolytes remain relevant in maintenance if you're staying low-carb. Many peo
 
 ## Sources
 
-- **Virta Health**: Clinical resources and published research on sustained low-carb and ketogenic dietary interventions.
-- **National Institutes of Health, National Library of Medicine (PubMed)**: Searchable database of peer-reviewed studies on ketogenic diets and weight maintenance.
-- **American Diabetes Association**: Standards of Medical Care in Diabetes, including guidance on low-carbohydrate dietary patterns.
-- **Harvard T.H. Chan School of Public Health, The Nutrition Source**: Evidence-based nutrition resources including low-carb diet comparisons and long-term weight management.
-- **Precision Nutrition**: Practical resources on body composition and dietary flexibility during weight maintenance phases.
+- [Virta Health](https://www.virtahealth.com/): Virtual care program for sustainable weight loss and diabetes reversal using low-carb and ketogenic approaches.
+- [National Library of Medicine, PubMed](https://pubmed.ncbi.nlm.nih.gov): Searchable database of peer-reviewed biomedical studies, including research on ketogenic diets and weight maintenance.
+- [American Diabetes Association](https://diabetes.org/): Diabetes research, education, and advocacy organization that publishes the Standards of Care in Diabetes.
+- [Harvard T.H. Chan School of Public Health, The Nutrition Source](https://nutritionsource.hsph.harvard.edu): Evidence-based nutrition resources, including diet comparisons and weight management.
+- [Precision Nutrition](https://www.precisionnutrition.com/): Nutrition coaching, certification, and courses with practical resources on diet and body composition.
 
 ---
 

@@ -93,11 +93,10 @@ The third example matters because it points at something the keto content world 
 
 ## Sources
 
-- Batch JT, et al. (2020). "Advantages and Disadvantages of the Ketogenic Diet." *Cureus*. Covers electrolyte shifts in early ketosis and clinical management.
-- Shilpa J & Mohan V (2018). "Ketogenic diets: Boon or bane?" *Indian Journal of Medical Research*. Discusses sodium excretion mechanisms under low-carb conditions.
-- Nutrients (2021). Review of low-carbohydrate diet adherence factors, including electrolyte management as a primary early side effect.
-- Volek JS & Phinney SD. *The Art and Science of Low Carbohydrate Living* (2011). Foundational clinical text on electrolyte needs in ketogenic populations; still the most detailed practical resource available.
-- USDA FoodData Central (current): used for verifying potassium content of food-based sources referenced here.
+- [Batch et al. (2020), Cureus: Advantages and Disadvantages of the Ketogenic Diet: A Review Article](https://doi.org/10.7759/cureus.9639): Review of the benefits and drawbacks of the ketogenic diet.
+- [Shilpa & Mohan (2018), Indian Journal of Medical Research: Ketogenic diets](https://doi.org/10.4103/ijmr.ijmr_1666_18): Review article on ketogenic diets.
+- [Volek & Phinney (2011), The Art and Science of Low Carbohydrate Living](https://www.abebooks.com/9780983490708/Art-Science-Low-Carbohydrate-Living-0983490708/plp): Book covering low-carbohydrate living, including electrolytes.
+- [USDA FoodData Central](https://fdc.nal.usda.gov/): Nutrient database for checking potassium content of foods.
 
 ---
 
