@@ -1,15 +1,14 @@
 {
  "source": "Google Search Console, clicks x10 + impressions per page",
- "start": "2026-08-31",
- "end": "2026-11-28",
+ "start": "2026-09-07",
+ "end": "2026-12-05",
  "pages": {
+  "/keto-diet-long-term-effects/": 5,
   "/keto-as-anorexia-nervosa-therapy-what-a-new-clinical-trial-found/": 4,
   "/keto-brownies-recipe/": 3,
-  "/keto-diet-long-term-effects/": 3,
   "/keto-on-ozempic-what-new-research-says-about-combining-both/": 3,
   "/are-carrots-keto-friendly/": 2,
   "/can-keto-help-when-antidepressants-stop-working/": 1,
-  "/how-to-become-fat-adapted/": 1,
   "/keto-and-blood-pressure/": 1,
   "/keto-breakfast-ideas-without-eggs/": 1
  }
