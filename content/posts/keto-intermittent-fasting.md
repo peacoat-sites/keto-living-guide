@@ -55,7 +55,7 @@ What most people don't realize: if you're already eating keto, you may already b
 
 Not everyone benefits from adding fasting on top of keto. Some corners of the keto world treat it as a universal upgrade, and that's wrong.
 
-If you're in the first two to four weeks of keto and still dealing with the [keto flu](/keto-diet-side-effects/), low energy, brain fog, or electrolyte imbalances, layering in a strict fasting protocol usually makes things harder. Your body is already under adaptation stress. Adding a caloric restriction window on top of that is too much at once. Get stable first.
+If you're in the first two to four weeks of keto and still dealing with the keto flu, low energy, brain fog, or electrolyte imbalances, layering in a strict fasting protocol usually makes things harder. Your body is already under adaptation stress. Adding a caloric restriction window on top of that is too much at once. Get stable first.
 
 People who tend to do well combining keto with IF:
 - Those who've been eating keto for at least four to six weeks and feel metabolically adapted

@@ -41,7 +41,7 @@ A medium zucchini weighing around 200 grams contains about 3.1g [net carbs](/net
 
 What the chart above actually tells you: zucchini isn't just "lower" than pasta, it's in a completely different carb category. Spaghetti squash, often recommended as a pasta swap, carries nearly three times the net carbs. If you're tracking tightly, that distinction matters. Butternut squash is practically a cheat food by comparison.
 
-A 2021 study in *Nutrients* examining vegetable intake on low-carbohydrate diets found that participants who maintained higher non-starchy vegetable consumption, including zucchini and [leafy greens](/keto-leafy-greens/), had better diet adherence at 12 weeks compared to those who relied primarily on meat and cheese. The mechanism isn't surprising: volume, fiber, and variety reduce diet fatigue. Zucchini's bulk-to-carb ratio makes it one of the better tools for staying full without going over your carb target.
+A 2021 study in *Nutrients* examining vegetable intake on low-carbohydrate diets found that participants who maintained higher non-starchy vegetable consumption, including zucchini and leafy greens, had better diet adherence at 12 weeks compared to those who relied primarily on meat and cheese. The mechanism isn't surprising: volume, fiber, and variety reduce diet fatigue. Zucchini's bulk-to-carb ratio makes it one of the better tools for staying full without going over your carb target.
 
 As of July 2026, you can buy a [spiralizer like the Paderno 4-Blade model](https://www.amazon.com) for around $35 on Amazon, which covers 90% of what you'd use a fancy countertop version for. *(Disclosure: this site may earn a commission on purchases.)*
 

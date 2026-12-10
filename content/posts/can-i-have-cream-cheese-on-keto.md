@@ -70,7 +70,7 @@ Two checks to make on any tub: read the "Includes added sugars" line, and read t
 
 Cream cheese is useful because it adds fat, creaminess, and binding without carbs. A few uses that earn their place:
 
-1. **[Fat bomb](/keto-fat-bombs-recipe/) or savory bites.** Mix with herbs and spread on cucumber rounds or wrapped in deli turkey.
+1. **Fat bomb or savory bites.** Mix with herbs and spread on cucumber rounds or wrapped in deli turkey.
 2. **Sauce thickener.** A spoonful stirred into a pan sauce or soup adds body without flour. Melt it over low heat; high heat can make it grainy.
 3. **Egg dishes.** Whisked into scrambled eggs or an omelet, it makes them custardy. About 1 tablespoon per two eggs is plenty.
 4. **Baking.** Cheesecake, fathead-style dough (mozzarella, cream cheese, almond flour), and low-carb pancakes rely on it. Use full-fat and bring it to room temperature to avoid lumps.
@@ -89,7 +89,7 @@ If you log meals, our [Macro Tracker](/keto-macro-tracker/) lets you set a gram 
 
 ## Is it a good staple?
 
-For most people on keto, yes, as a condiment and cooking ingredient. It's a poor primary protein source and not a nutrient-dense food in the way eggs, fish, or [leafy greens](/keto-leafy-greens/) are. Keep it in the fridge, use it where it makes food better, and don't build meals around it.
+For most people on keto, yes, as a condiment and cooking ingredient. It's a poor primary protein source and not a nutrient-dense food in the way eggs, fish, or leafy greens are. Keep it in the fridge, use it where it makes food better, and don't build meals around it.
 
 If you're building a shopping list, the [Food List](/foods-allowed-on-keto/) is a decent reference for how it stacks up against other cheeses.
 

@@ -33,7 +33,7 @@ So the useful question isn't "are sweeteners bad?" It's "which one, how much, an
 
 **High-intensity sweeteners** (aspartame, sucralose, saccharin, acesulfame potassium, and the plant-derived stevia and monk fruit extracts) are hundreds of times sweeter than sugar, so the amounts used are tiny. **Sugar alcohols** (erythritol, xylitol, maltitol, sorbitol, allulose is technically a rare sugar) are used in bulk, so you eat grams, not milligrams. **Blends** combine them, which is how a "zero sugar" bar can contain both sucralose and a heap of maltitol.
 
-The [side effects](/keto-diet-side-effects/) differ by family. Keep that in mind through the rest of this.
+The side effects differ by family. Keep that in mind through the rest of this.
 
 ## Digestive effects: the one that's real
 

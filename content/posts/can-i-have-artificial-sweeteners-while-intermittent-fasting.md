@@ -104,7 +104,7 @@ Most "I broke my fast" moments aren't sweeteners at all. They're the things arou
 
 Flavored creamers, "sugar-free" syrups with sugar alcohols, collagen-flavored water, gum with xylitol, and electrolyte mixes with added sugar all show up in the diet of fasters who swear they only had a sweetener. Check the nutrition panel and look for grams of carbohydrate, not just the front-of-pack claim.
 
-Diet soda is the other big one. It's calorie-free, and for most people it doesn't interfere with [weight loss](/keto-for-weight-loss/). But it can keep a sweet-seeking habit alive, and the carbonation makes some people hungrier. If you drink it, treat it as a tool, not a food group.
+Diet soda is the other big one. It's calorie-free, and for most people it doesn't interfere with weight loss. But it can keep a sweet-seeking habit alive, and the carbonation makes some people hungrier. If you drink it, treat it as a tool, not a food group.
 
 If you want to figure out your fasting window first, the [intermittent fasting calculator](/intermittent-fasting-calculator/) can help you match a schedule to your routine before you start fine-tuning what goes in the cup.
 
