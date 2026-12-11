@@ -84,6 +84,7 @@ These are the genuinely starchy vegetables that can kick you out of ketosis if y
 
 ## A Quick-Reference Comparison: Net Carbs at a Glance
 
+{{< ib "ranges" >}}
 | Vegetable | Serving Size | Net Carbs (g) | Category |
 | --- | --- | --- | --- |
 | Spinach (raw) | 1 cup | 1 | Green Light |
@@ -113,6 +114,7 @@ These are the genuinely starchy vegetables that can kick you out of ketosis if y
 | Corn, medium ear | 1 ear | 25 | Red Light |
 | Parsnip (cooked) | 1 cup | 19 | Red Light |
 | Plantain | 1 cup | 30+ | Red Light |
+{{< /ib >}}
 
 This table breaks down vegetables by carb content to make keto meal planning simpler. All figures are approximate and based on standard serving sizes.
 

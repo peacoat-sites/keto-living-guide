@@ -43,6 +43,7 @@ If you just want the numbers, here they are:
 
 And here's a more complete side-by-side, because [net carbs](/net-carbs-vs-total-carbs/) alone don't tell the full story:
 
+{{< ib "ranges" >}}
 | Berry | Total Carbs (per 100g) | Fiber (per 100g) | Net Carbs (per 100g) | Keto-Friendliness |
 |---|---|---|---|---|
 | Raspberries | 11.9g | 6.5g | 5.4g | Excellent |
@@ -51,6 +52,7 @@ And here's a more complete side-by-side, because [net carbs](/net-carbs-vs-total
 | Cranberries (raw) | 12.2g | 3.6g | 8.6g | Moderate |
 | Blueberries | 14.5g | 2.4g | 12.1g | Use sparingly |
 | Goji berries | 21.6g | 3.7g | 17.9g | Avoid on strict keto |
+{{< /ib >}}
 
 Source: USDA FoodData Central, current as of July 2026.
 
