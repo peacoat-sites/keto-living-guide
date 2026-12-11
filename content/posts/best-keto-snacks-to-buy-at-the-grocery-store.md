@@ -119,8 +119,6 @@ A Lily's chocolate bar or a couple squares of 85%+ dark chocolate. Not zero carb
 
 ## What to Skip (And Why the Labels Are Misleading)
 
-## Sources
-
 The research here is mixed on whether certain "keto" products belong in the category at all, and I'd rather flag the problem categories than let you find out at the register.
 
 **Quest bars and similar protein bars.** Not bad products, and not entirely off limits. But a lot of them run 4-8g net carbs after subtracting fiber, and the texture comes from ingredients your body may have an unpredictable response to. Many people find their progress stalls when bars become daily staples, which is why they're better used as occasional fallbacks rather than daily snacks.

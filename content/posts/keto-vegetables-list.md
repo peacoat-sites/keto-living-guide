@@ -141,8 +141,6 @@ A kitchen scale and a reliable carb-tracking app make this kind of monitoring mu
 
 ## How to Build a Keto Plate Around Vegetables
 
-## Sources
-
 Here's a practical approach for meal prepping or just getting the week organized.
 
 **Step 1: Choose your leafy green base.** Start every dinner plate with a foundation of leafy greens. Two cups of spinach, arugula, or romaine costs you almost nothing in carbs and gives you a real nutritional foundation.

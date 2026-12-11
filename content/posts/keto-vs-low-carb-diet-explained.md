@@ -114,8 +114,6 @@ If you're trying to decide, talk it through with a healthcare provider or regist
 
 ## Practical Steps for Choosing and Starting
 
-## Sources
-
 Once you've thought through your goals, here's how to actually move forward without overthinking it.
 
 **Step 1: Define your goal, specifically.** "Losing weight" is not specific enough. Are you targeting 20 pounds over six months? Managing A1C? Getting off a medication under a doctor's supervision? Specificity helps determine how aggressive your carb restriction needs to be.

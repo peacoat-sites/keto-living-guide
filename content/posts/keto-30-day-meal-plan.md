@@ -120,8 +120,6 @@ It happens around day 14 for most people. Everything tastes like eggs and sadnes
 
 ## Electrolytes, Supplements, and What's Actually Worth Taking
 
-## Sources
-
 The supplement market around keto is bloated with products you don't need. Here's the short version.
 
 **Exogenous ketones: optional and often oversold.** They temporarily raise blood ketone levels but don't necessarily deepen fat adaptation. If you're mid-adaptation and want an energy boost, they're not harmful. They're also not necessary.

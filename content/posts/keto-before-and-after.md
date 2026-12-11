@@ -72,8 +72,6 @@ Some people respond better to fat restriction than carb restriction. Individual 
 
 ## What Sustainable "After" Actually Looks Like
 
-## Sources
-
 The photos always show a before and a specific after moment. They never show what happens at month 18.
 
 Long-term keto maintenance is genuinely possible for some people, and some feel better on it for years. Others cycle off after a year, regain some weight, and struggle to find a new approach. Regain on keto isn't inevitable, but it's common if you slip back into old patterns without a transition plan. A simple plan helps: add carbs back gradually, for example 10-15g of net carbs per week, while watching your weight and waist measurement so you can find the level you can hold.
