@@ -158,3 +158,8 @@
 # 2026-12-10: GA4 404s found by audit after restore
 /keto-meal-plan-1500-calories /keto-30-day-meal-plan/ 301
 /keto-meal-plan-1500-calories/ /keto-30-day-meal-plan/ 301
+# 2026-12-12: old URLs still requested (GA4 404 report)
+/keto-and-hormones/ / 301
+/keto-and-hormones / 301
+/tags/chipotle/ / 301
+/tags/chipotle / 301
