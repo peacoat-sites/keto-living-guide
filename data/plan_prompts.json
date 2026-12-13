@@ -1,0 +1,116 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Get a personal keto plan in two minutes",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a plan built around your body, your food habits and your schedule, written the way a registered dietitian would lay it out.",
+  "note": "This plan is a starting point, so check it with your doctor or a registered dietitian, especially if you take medication or have a health condition, and confirm facts against official sources such as the NIH, USDA and the American Diabetes Association.",
+  "plans": [
+    {
+      "key": "start",
+      "label": "Start keto as a beginner",
+      "fields": [
+        {
+          "k": "body",
+          "l": "Age, sex, height, weight",
+          "ph": "42, female, 5'6\", 190 lb"
+        },
+        {
+          "k": "activity",
+          "l": "Activity level",
+          "ph": "desk job, walk 30 minutes a day, lift twice a week"
+        },
+        {
+          "k": "foods",
+          "l": "Foods you love and foods you avoid",
+          "ph": "love eggs and cheese, dislike fish, vegetarian dinners"
+        },
+        {
+          "k": "health",
+          "l": "Health conditions and medications",
+          "ph": "none, or high blood pressure and metformin"
+        }
+      ],
+      "prompt": "Act as a registered dietitian who teaches beginners how to follow a ketogenic diet safely. Build me a plan for my first 2 weeks on keto.\n\nAbout me:\n- Age, sex, height, weight: {body}\n- Activity level: {activity}\n- Foods I love and avoid: {foods}\n- Health conditions and medications: {health}\n\nGive me:\n1. A starting macro target (net carbs, protein, fat) with the method you used shown step by step, how net carbs differ from total carbs, how sugar alcohols are counted, and how I should adjust after 2 weeks.\n2. A foods-to-eat and foods-to-avoid list matched to my tastes, including which vegetables, nuts, fruit, dairy and sweeteners are fine and which need portion limits.\n3. A day-by-day plan for the first 14 days: what to set up, what to eat, and how to prevent keto flu with fluids, sodium and other electrolytes. Separate normal symptoms from ones that mean I should stop and call a doctor.\n4. A 3-day sample menu using food I can find at a regular grocery store.\n5. What to do if I go over my carbs or have a cheat meal, so one slip does not turn into a week.\n\nFlag anything in my health or medications that needs a licensed professional before I start, and point me to official sources (for example NIH, USDA, American Diabetes Association) for anything I should verify. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me where to check."
+    },
+    {
+      "key": "plateau",
+      "label": "Break a weight-loss plateau",
+      "fields": [
+        {
+          "k": "body",
+          "l": "Age, sex, height, current weight",
+          "ph": "47, female, 5'4\", 168 lb"
+        },
+        {
+          "k": "history",
+          "l": "Time on keto and weight change",
+          "ph": "10 weeks, lost 14 lb, no change for 4 weeks"
+        },
+        {
+          "k": "day",
+          "l": "A typical day of eating",
+          "ph": "2 eggs and bacon, salad with chicken, cheese and nuts, keto bars"
+        },
+        {
+          "k": "life",
+          "l": "Activity, sleep and stress",
+          "ph": "walk daily, 6 hours sleep, high stress at work"
+        }
+      ],
+      "prompt": "Act as a registered dietitian who helps people on a ketogenic diet get past a stall in weight loss. Help me work out why I have stopped losing and what to change.\n\nAbout me:\n- Age, sex, height, current weight: {body}\n- Time on keto and weight change: {history}\n- A typical day of eating: {day}\n- Activity, sleep and stress: {life}\n\nGive me:\n1. The most likely causes of my plateau given what I described, ranked, such as hidden carbs, sweeteners, nuts and dairy portions, calories, protein, sleep, stress or normal water-weight changes.\n2. A 2-week test plan that changes one variable at a time, with what to log each day and how to read the results.\n3. How to recalculate my macros and protein for weight loss now that my weight has changed, with the method shown.\n4. Ways to track progress besides the scale (measurements, clothes, energy, labs) and how long a stall is normal before I should worry.\n5. A list of signs that my plateau may have a medical cause (thyroid, PCOS, perimenopause, medication effects) and what to ask my doctor.\n\nFlag anything that needs a licensed professional, including very low calorie intake or unusual symptoms, and point me to official sources for anything I should verify. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me where to check."
+    },
+    {
+      "key": "meals",
+      "label": "Plan a week of keto meals",
+      "fields": [
+        {
+          "k": "household",
+          "l": "Who you cook for",
+          "ph": "me and a partner who is not keto"
+        },
+        {
+          "k": "stores",
+          "l": "Where you shop",
+          "ph": "Costco, Trader Joe's, local grocery"
+        },
+        {
+          "k": "schedule",
+          "l": "Schedule and eating out",
+          "ph": "busy mornings, lunch at the office, dinner out once a week"
+        },
+        {
+          "k": "limits",
+          "l": "Allergies, dislikes, budget",
+          "ph": "no shellfish, $90 a week"
+        }
+      ],
+      "prompt": "Act as a registered dietitian and meal prep coach who specialises in low carb and ketogenic eating. Build me a practical week of keto meals and snacks.\n\nAbout my situation:\n- Who I cook for: {household}\n- Where I shop: {stores}\n- Schedule and eating out: {schedule}\n- Allergies, dislikes, budget: {limits}\n\nGive me:\n1. A 7-day menu with breakfast, lunch, dinner and snacks, including fast food breakfast and restaurant orders for the days I eat out, with the swaps to ask for.\n2. A shopping list grouped by store and aisle, including low carb snack ideas from my stores. Tell me to check current labels and availability instead of naming specific products as certain.\n3. A meal prep schedule of about 2 hours that covers the week, with storage and reheating notes and a pointer to official food safety guidance for how long food keeps.\n4. A quick label-reading guide for net carbs, sugar alcohols, artificial sweeteners, canned vegetables, dairy, nuts and fruit, so I can judge any food that is not on the list.\n5. A plan for the non-keto person I cook for, so I do not make two separate dinners.\n\nFlag anything that needs a licensed professional, such as food allergies or medical conditions, and point me to official sources (for example USDA FoodData Central) for nutrition numbers. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me where to check."
+    },
+    {
+      "key": "health",
+      "label": "Plan keto around a health condition",
+      "fields": [
+        {
+          "k": "condition",
+          "l": "Your health condition or goal",
+          "ph": "type 2 diabetes, PCOS, high cholesterol, high blood pressure"
+        },
+        {
+          "k": "meds",
+          "l": "Medications and supplements",
+          "ph": "metformin, a blood pressure pill, none"
+        },
+        {
+          "k": "goal",
+          "l": "What you hope keto will do",
+          "ph": "lower A1C, lose 20 lb, fewer medications"
+        },
+        {
+          "k": "team",
+          "l": "Your care team",
+          "ph": "primary care doctor, no dietitian yet"
+        }
+      ],
+      "prompt": "Act as a registered dietitian experienced in therapeutic low carb and ketogenic diets, preparing me for a conversation with my healthcare team. I want to know if keto is a reasonable option and how to do it safely.\n\nAbout me:\n- Health condition or goal: {condition}\n- Medications and supplements: {meds}\n- What I hope keto will do: {goal}\n- My care team: {team}\n\nGive me:\n1. A plain summary of what research shows about keto for my condition, including benefits, limits and who it is not suitable for, with the official or peer-reviewed sources I should read to check it.\n2. A list of questions to ask my doctor or dietitian before I start, including whether my medications may need adjusting and which blood tests to get as a baseline.\n3. What to monitor at home and how often (for example glucose, blood pressure, weight, symptoms), and what to bring to follow-up visits.\n4. Warning signs that mean I should stop and contact a doctor or seek urgent care.\n5. A cautious first-month food plan I can bring to my appointment, covering low carb snacks, sweeteners and protein targets, marked clearly as a draft for my care team to review.\n\nFlag anything that needs a licensed professional, and do not tell me to change or stop any medication. Point me to official sources (for example NIH, American Diabetes Association, American Heart Association) for anything I should verify. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me where to check."
+    }
+  ]
+}
