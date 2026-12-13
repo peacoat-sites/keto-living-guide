@@ -1,5 +1,5 @@
 ---
-title: "Artificial Sweeteners Side Effects: What Research Actually Shows"
+title: "Artificial Sweetener Side Effects: What Research Actually Shows"
 date: 2026-12-03T15:19:58.711385+00:00
 draft: false
 description: "Discover the documented side effects of artificial sweeteners, from digestive issues to metabolic concerns, based on current scientific evidence."

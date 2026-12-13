@@ -1,5 +1,5 @@
 ---
-title: "72% See Results: Keto OMAD One Meal Daily"
+title: "Keto OMAD: Eating One Meal a Day on Keto"
 date: 2026-08-14T13:57:35.187629+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z

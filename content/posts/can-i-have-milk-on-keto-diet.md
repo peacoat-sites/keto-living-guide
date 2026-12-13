@@ -1,5 +1,5 @@
 ---
-title: "Milk On Keto: Which Types Fit Your Carb Limits"
+title: "Milk on Keto: Which Types Fit Your Carb Limits"
 date: 2026-11-24T22:46:28.018115+00:00
 draft: false
 description: "Learn which milk options work on keto, their carb counts, and how to include dairy in your low-carb diet without breaking ketosis."

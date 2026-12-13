@@ -1,5 +1,5 @@
 ---
-title: "Creamy Keto Cheesecake Without The Carbs"
+title: "Creamy Keto Cheesecake Without the Carbs"
 date: 2026-06-29T16:29:01.376865+00:00
 googlebot_noindex: true
 draft: false
