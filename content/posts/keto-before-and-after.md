@@ -5,7 +5,7 @@ draft: false
 description: "Discover inspiring keto before and after transformations. Real weight loss stories, tips, and results to motivate your ketogenic diet journey starting today."
 image: "/img/heroes/5714307.jpg"
 categories: ["trending"]
-tags: ["keto", "before", "after"]
+tags: ["weight loss", "ketosis"]
 slug: "keto-before-and-after"
 affiliate_disclosure: false
 faqs:

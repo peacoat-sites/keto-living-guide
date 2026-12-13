@@ -5,7 +5,7 @@ draft: false
 description: "Discover the documented side effects of artificial sweeteners, from digestive issues to metabolic concerns, based on current scientific evidence."
 image: "/img/heroes/8670449.jpg"
 categories: ["health"]
-tags: ["artificial", "sweeteners", "side", "effects"]
+tags: ["sweeteners", "side effects"]
 author: "Emma Lawson"
 author_slug: "emma-lawson"
 author_title: "Keto Habits"

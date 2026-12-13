@@ -7,7 +7,7 @@ draft: true
 description: "Discover which cruciferous vegetables fit your keto diet, their carb counts, and how to prepare them for maximum flavor and nutrition."
 image: "/img/heroes/4162147.jpg"
 categories: ["basics"]
-tags: ["cruciferous", "vegetables", "keto"]
+tags: ["vegetables", "net carbs"]
 author: "Emma Lawson"
 author_slug: "emma-lawson"
 author_title: "Keto Habits"

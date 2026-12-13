@@ -5,7 +5,7 @@ draft: false
 description: "Researchers tested the ketogenic diet as a therapy for anorexia nervosa. Discover what a new clinical trial found about its safety, feasibility, and potential b"
 image: "/img/heroes/16845479.jpg"
 categories: ["trending"]
-tags: ["keto", "anorexia", "nervosa", "therapy:", "what"]
+tags: ["mental health", "health conditions"]
 author: "Emma Lawson"
 author_slug: "emma-lawson"
 author_title: "Keto Habits"

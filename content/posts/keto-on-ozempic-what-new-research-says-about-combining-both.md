@@ -6,7 +6,7 @@ draft: false
 description: "Discover what new research reveals about combining keto and Ozempic for weight loss, blood sugar control, and potential risks you should know before trying both"
 image: "/img/heroes/13376599.jpg"
 categories: ["trending"]
-tags: ["keto", "ozempic:", "what", "research", "says"]
+tags: ["weight loss", "blood sugar", "health conditions"]
 author: "Emma Lawson"
 author_slug: "emma-lawson"
 author_title: "Keto Habits"

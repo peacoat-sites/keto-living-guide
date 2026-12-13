@@ -6,7 +6,7 @@ draft: true
 description: "Discover the easiest ways to test for ketosis at home using urine strips, blood meters, or breath analyzers and find out which method suits you best."
 image: "/img/heroes/6823611.jpg"
 categories: ["basics"]
-tags: ["test", "ketosis", "home"]
+tags: ["ketone testing", "ketosis"]
 slug: "how-to-test-for-ketosis-at-home"
 affiliate_disclosure: false
 faqs:

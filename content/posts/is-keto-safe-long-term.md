@@ -6,7 +6,7 @@ draft: false
 description: "Wondering if keto is safe long term? Discover what research says about the risks, benefits, and expert recommendations for following a ketogenic diet over time."
 image: "/img/heroes/5507657.jpg"
 categories: ["health"]
-tags: ["keto", "safe", "long", "term"]
+tags: ["side effects", "ketosis", "health conditions"]
 slug: "is-keto-safe-long-term"
 affiliate_disclosure: false
 faqs:

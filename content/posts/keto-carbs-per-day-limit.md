@@ -6,7 +6,7 @@ draft: false
 description: "Discover the ideal keto carbs per day limit to stay in ketosis. Learn how many grams of carbs you need to cut to burn fat and boost your results fast."
 image: "/img/heroes/7299855.jpg"
 categories: ["basics"]
-tags: ["keto", "carbs", "limit"]
+tags: ["net carbs", "ketosis"]
 slug: "keto-carbs-per-day-limit"
 affiliate_disclosure: false
 faqs:

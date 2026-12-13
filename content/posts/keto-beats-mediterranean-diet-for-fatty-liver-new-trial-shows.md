@@ -5,7 +5,7 @@ draft: false
 description: "Keto diet outperforms Mediterranean diet for reducing fatty liver disease, according to latest clinical trial results. Learn what the study reveals."
 image: "/img/heroes/7065125.jpg"
 categories: ["trending"]
-tags: ["keto", "beats", "mediterranean", "diet", "fatty"]
+tags: ["health conditions", "fats"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

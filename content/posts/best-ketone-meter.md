@@ -6,7 +6,7 @@ draft: true
 description: "Find the best ketone meter for accurate ketosis tracking. Compare top blood and breath ketone monitors by accuracy, cost, and ease of use."
 image: "/img/heroes/17071586.jpg"
 categories: ["tools"]
-tags: ["best", "ketone", "meter"]
+tags: ["ketone testing", "ketosis"]
 author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"

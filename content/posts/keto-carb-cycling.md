@@ -6,7 +6,7 @@ draft: true
 description: "Learn how keto carb cycling works, its benefits for fat loss and performance, and how to implement strategic carb refeeds on a ketogenic diet."
 image: "/img/heroes/9760205.jpg"
 categories: ["basics"]
-tags: ["keto", "carb", "cycling"]
+tags: ["net carbs", "weight loss"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

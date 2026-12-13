@@ -6,7 +6,7 @@ draft: true
 description: "Try this keto bread recipe for low-carb baking at home. Easy steps, simple ingredients, and delicious results. Perfect for your ketogenic diet goals."
 image: "/img/heroes/7118921.jpg"
 categories: ["recipes"]
-tags: ["keto", "bread", "recipe"]
+tags: ["baking", "recipes"]
 slug: "keto-bread-recipe"
 affiliate_disclosure: false
 faqs:

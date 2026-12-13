@@ -5,7 +5,7 @@ draft: false
 description: "Discover how a ketogenic diet may help lower blood pressure naturally. Learn the science, benefits, and tips for managing hypertension on keto."
 image: "/img/heroes/7446776.jpg"
 categories: ["health"]
-tags: ["keto", "blood", "pressure"]
+tags: ["heart health", "health conditions"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

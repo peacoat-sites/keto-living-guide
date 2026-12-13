@@ -7,7 +7,7 @@ draft: true
 description: "Understand how ketogenic diets impact insulin, cortisol, thyroid, and reproductive hormones. Evidence-based insights on hormonal changes from keto."
 image: "/img/heroes/6823508.jpg"
 categories: ["health"]
-tags: ["keto", "hormones"]
+tags: ["hormones", "health conditions"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

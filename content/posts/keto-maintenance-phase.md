@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to maintain ketosis with 100g carbs daily. Expert strategies for sustainable low-carb eating without weight regain."
 image: "/img/heroes/793759.jpg"
 categories: ["basics"]
-tags: ["keto", "maintenance", "phase"]
+tags: ["ketosis", "net carbs", "weight loss"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

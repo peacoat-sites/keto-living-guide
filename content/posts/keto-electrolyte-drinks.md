@@ -7,7 +7,7 @@ draft: false
 description: "Learn which electrolyte drinks work best for keto diets, why they matter, and how to choose options without hidden sugars."
 image: "/img/heroes/4853241.jpg"
 categories: ["supplements"]
-tags: ["keto", "electrolyte", "drinks"]
+tags: ["electrolytes", "beverages", "sweeteners"]
 author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"

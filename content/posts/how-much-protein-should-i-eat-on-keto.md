@@ -6,7 +6,7 @@ draft: true
 description: "Discover how much protein you should eat on keto to stay in ketosis, preserve muscle, and reach your goals. Get expert guidelines and easy daily intake tips."
 image: "/img/heroes/34415588.jpg"
 categories: ["basics"]
-tags: ["much", "protein", "should", "keto"]
+tags: ["protein", "ketosis"]
 slug: "how-much-protein-should-i-eat-on-keto"
 affiliate_disclosure: false
 faqs:

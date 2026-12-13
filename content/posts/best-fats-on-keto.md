@@ -6,7 +6,7 @@ draft: false
 description: "Discover the best fats to eat on keto for energy and fat loss. From avocado to butter, learn which healthy fats fuel ketosis most effectively."
 image: "/img/heroes/1253619.jpg"
 categories: ["basics"]
-tags: ["best", "fats", "keto"]
+tags: ["fats", "ketosis"]
 author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"

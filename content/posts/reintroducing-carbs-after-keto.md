@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to reintroduce carbs after keto without weight gain or digestive issues. Follow our step-by-step plan to transition off keto successfully."
 image: "/img/heroes/14365854.jpg"
 categories: ["health"]
-tags: ["reintroducing", "carbs", "after", "keto"]
+tags: ["ketosis", "weight loss", "side effects"]
 author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"

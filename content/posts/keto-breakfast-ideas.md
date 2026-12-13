@@ -6,7 +6,7 @@ draft: true
 description: "Start your day right with our best keto breakfast ideas. Quick, delicious, and low-carb recipes to keep you in ketosis and energized all morning long."
 image: "/img/heroes/4869425.jpg"
 categories: ["recipes"]
-tags: ["keto", "breakfast", "ideas"]
+tags: ["breakfast", "recipes"]
 slug: "keto-breakfast-ideas"
 affiliate_disclosure: false
 faqs:

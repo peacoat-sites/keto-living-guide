@@ -6,7 +6,7 @@ draft: true
 description: "Discover the key signs you are fat adapted on keto, from steady energy and reduced hunger to better mental clarity and improved athletic performance."
 image: "/img/heroes/33089686.jpg"
 categories: ["basics"]
-tags: ["keto", "adapted", "signs"]
+tags: ["ketosis", "fats", "side effects"]
 slug: "keto-fat-adapted-signs"
 affiliate_disclosure: false
 faqs:

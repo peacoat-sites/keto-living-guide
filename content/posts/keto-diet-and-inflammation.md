@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the keto diet may reduce chronic inflammation, the science behind ketones and inflammatory markers, and tips to optimize your results for better he"
 image: "/img/heroes/9486816.jpg"
 categories: ["health"]
-tags: ["keto", "diet", "inflammation"]
+tags: ["health conditions", "ketosis", "fats"]
 slug: "keto-diet-and-inflammation"
 affiliate_disclosure: false
 faqs:

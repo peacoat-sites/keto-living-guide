@@ -5,7 +5,7 @@ draft: false
 description: "Not all keto fats are created equal. Discover what new research reveals about choosing the right fats for optimal ketogenic diet results and health benefits."
 image: "/img/heroes/19808820.jpg"
 categories: ["trending"]
-tags: ["keto", "fats", "equal:", "what", "research"]
+tags: ["fats", "ketosis", "heart health"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

@@ -7,7 +7,7 @@ draft: true
 description: "Explore the latest scientific evidence on how ketogenic diet may help manage Multiple Sclerosis symptoms. Discover potential benefits and considerations for MS "
 image: "/img/heroes/4553029.jpg"
 categories: ["trending"]
-tags: ["keto", "diet", "multiple", "sclerosis:", "what"]
+tags: ["health conditions", "brain health", "ketosis"]
 author: "Emma Lawson"
 author_slug: "emma-lawson"
 author_title: "Keto Habits"

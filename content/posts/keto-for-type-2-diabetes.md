@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the keto diet may help manage type 2 diabetes by lowering blood sugar, improving insulin sensitivity, and supporting weight loss. Learn the benefit"
 image: "/img/heroes/6823517.jpg"
 categories: ["health"]
-tags: ["keto", "type", "diabetes"]
+tags: ["blood sugar", "health conditions", "weight loss"]
 slug: "keto-for-type-2-diabetes"
 affiliate_disclosure: false
 faqs:

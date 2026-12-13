@@ -7,7 +7,7 @@ draft: true
 description: "Scientists are testing the ketogenic diet as a treatment for brain cancer in a major clinical trial. Learn what the research means for future glioma patients."
 image: "/img/heroes/5463882.jpg"
 categories: ["trending"]
-tags: ["keto", "being", "tested", "against", "brain"]
+tags: ["health conditions", "brain health", "ketosis"]
 author: "Mark Chen"
 author_slug: "mark-chen"
 author_title: "Keto Research"

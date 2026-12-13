@@ -5,7 +5,7 @@ draft: false
 description: "Low-protein keto diets may cause liver stress during weight loss. Discover how insufficient protein affects your liver function and overall health on ketogenic"
 image: "/img/heroes/33815578.jpg"
 categories: ["trending"]
-tags: ["low-protein", "keto", "weight", "loss", "come"]
+tags: ["side effects", "protein", "health conditions"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

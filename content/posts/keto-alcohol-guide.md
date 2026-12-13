@@ -6,7 +6,7 @@ draft: false
 description: "Discover which alcoholic drinks fit your keto lifestyle. Learn low-carb alcohol options, what to avoid, and how drinking affects ketosis in our complete guide."
 image: "/img/heroes/6366.jpg"
 categories: ["basics"]
-tags: ["keto", "alcohol", "guide"]
+tags: ["beverages", "ketosis"]
 slug: "keto-alcohol-guide"
 affiliate_disclosure: false
 faqs:

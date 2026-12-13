@@ -5,7 +5,7 @@ draft: false
 description: "Find the best canned vegetables for keto diets. We break down carb counts, sodium levels, and top brands to keep you in ketosis."
 image: "/img/heroes/6399810.jpg"
 categories: ["Is It Keto"]
-tags: ["best", "canned", "vegetables", "keto"]
+tags: ["vegetables", "grocery"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"

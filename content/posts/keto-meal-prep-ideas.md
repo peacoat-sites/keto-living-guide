@@ -6,7 +6,7 @@ draft: true
 description: "Discover easy keto meal prep ideas to save time and stay on track. Simple recipes, shopping lists, and storage tips for successful ketogenic dieting."
 image: "/img/heroes/6969765.jpg"
 categories: ["recipes"]
-tags: ["keto", "meal", "prep", "ideas"]
+tags: ["meal prep", "recipes", "meal plans"]
 slug: "keto-meal-prep-ideas"
 affiliate_disclosure: false
 faqs:

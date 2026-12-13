@@ -6,7 +6,7 @@ draft: true
 description: "Discover how a ketogenic diet may restore damaged pancreatic cells and improve insulin production in ways that traditional low-fat diets simply cannot achieve."
 image: "/img/heroes/6942002.jpg"
 categories: ["trending"]
-tags: ["keto", "repair", "pancreas", "cells", "that"]
+tags: ["health conditions", "blood sugar", "fats"]
 author: "Emma Lawson"
 author_slug: "emma-lawson"
 author_title: "Keto Habits"

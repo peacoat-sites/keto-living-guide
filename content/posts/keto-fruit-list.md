@@ -6,7 +6,7 @@ draft: false
 description: "Discover the best low-carb fruits for your keto diet. Our keto fruit list helps you enjoy sweet flavors while staying in ketosis and reaching your health goals."
 image: "/img/heroes/32096101.jpg"
 categories: ["basics"]
-tags: ["keto", "fruit", "list"]
+tags: ["fruits", "net carbs", "sweeteners"]
 slug: "keto-fruit-list"
 affiliate_disclosure: false
 faqs:

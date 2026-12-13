@@ -5,7 +5,7 @@ draft: false
 description: "Learn which milk options work on keto, their carb counts, and how to include dairy in your low-carb diet without breaking ketosis."
 image: "/img/heroes/672974.jpg"
 categories: ["Is It Keto"]
-tags: ["have", "milk", "keto", "diet"]
+tags: ["dairy", "net carbs"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

@@ -7,7 +7,7 @@ draft: true
 description: "Peanut butter has 16g fat but 20g carbs per serving. Find out if it fits your keto macros and which brands to choose."
 image: "/img/heroes/6659693.jpg"
 categories: ["Is It Keto"]
-tags: ["peanut", "butter", "keto", "friendly"]
+tags: ["fats", "net carbs", "snacks"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

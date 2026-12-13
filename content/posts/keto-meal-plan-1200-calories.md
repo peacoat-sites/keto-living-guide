@@ -6,7 +6,7 @@ draft: true
 description: "Discover a simple keto meal plan at 1200 calories to burn fat fast. Get easy low-carb recipes, shopping lists, and tips to kickstart your weight loss today."
 image: "/img/heroes/4519053.jpg"
 categories: ["meal planning"]
-tags: ["keto", "meal", "plan", "1200", "calories"]
+tags: ["meal plans", "weight loss", "recipes"]
 slug: "keto-meal-plan-1200-calories"
 affiliate_disclosure: false
 faqs:

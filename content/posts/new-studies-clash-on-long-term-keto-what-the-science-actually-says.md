@@ -6,7 +6,7 @@ draft: true
 description: "Conflicting research on long-term keto diets has experts divided. We break down the latest studies to reveal what the science actually says about safety and res"
 image: "/img/heroes/7845367.jpg"
 categories: ["trending"]
-tags: ["studies", "clash", "long-term", "keto:", "what"]
+tags: ["ketosis", "side effects", "weight loss"]
 author: "Emma Lawson"
 author_slug: "emma-lawson"
 author_title: "Keto Habits"

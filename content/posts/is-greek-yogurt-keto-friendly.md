@@ -5,7 +5,7 @@ draft: false
 description: "Learn if Greek yogurt fits your keto diet. See the carbs, fat, and protein per serving plus best low-carb yogurt options."
 image: "/img/heroes/15048304.jpg"
 categories: ["Is It Keto"]
-tags: ["greek", "yogurt", "keto", "friendly"]
+tags: ["dairy", "net carbs", "protein"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"

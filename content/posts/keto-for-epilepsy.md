@@ -7,7 +7,7 @@ draft: true
 description: "Learn how the keto diet may reduce seizures in epilepsy patients, what the evidence reveals, and whether it's right for you."
 image: "/img/heroes/5622195.jpg"
 categories: ["health"]
-tags: ["keto", "epilepsy"]
+tags: ["health conditions", "brain health", "ketosis"]
 author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"

@@ -6,7 +6,7 @@ draft: true
 description: "Discover how to combine the keto diet with a vegetarian lifestyle. Explore delicious low-carb plant-based meals, tips, and food lists to start your journey toda"
 image: "/img/heroes/33323285.jpg"
 categories: ["basics"]
-tags: ["keto", "diet", "vegetarian"]
+tags: ["plant-based", "meal plans", "recipes"]
 slug: "keto-diet-vegetarian"
 affiliate_disclosure: false
 faqs:

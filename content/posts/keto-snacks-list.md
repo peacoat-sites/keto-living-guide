@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best keto-friendly snacks to keep you satisfied while staying in ketosis. Low-carb, high-fat snack ideas for weight loss success."
 image: "/img/heroes/8793939.jpg"
 categories: ["recipes"]
-tags: ["keto", "snacks", "list"]
+tags: ["snacks", "ketosis", "weight loss"]
 slug: "keto-snacks-list"
 affiliate_disclosure: false
 faqs:

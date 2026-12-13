@@ -6,7 +6,7 @@ draft: true
 description: "Discover delicious keto cauliflower recipes that are low carb and satisfying. From cauliflower rice to pizza crusts, enjoy healthy meals without the guilt."
 image: "/img/heroes/4963456.jpg"
 categories: ["recipes"]
-tags: ["keto", "cauliflower", "recipes"]
+tags: ["vegetables", "recipes"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

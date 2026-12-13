@@ -6,7 +6,7 @@ draft: true
 description: "Make a delicious keto pizza with a crispy low-carb crust, melted cheese, and all your favorite toppings. Easy recipe ready in under 30 minutes!"
 image: "/img/heroes/16203831.jpg"
 categories: ["recipes"]
-tags: ["keto", "pizza", "recipe"]
+tags: ["recipes", "baking", "ketosis"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

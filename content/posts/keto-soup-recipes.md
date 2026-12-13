@@ -7,7 +7,7 @@ draft: true
 description: "Easy, delicious keto soup recipes loaded with fat and protein. Stay satisfied and maintain ketosis with these low-carb soup ideas."
 image: "/img/heroes/20843704.jpg"
 categories: ["recipes"]
-tags: ["keto", "soup", "recipes"]
+tags: ["recipes", "protein", "ketosis"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

@@ -7,7 +7,7 @@ draft: true
 description: "Discover keto-friendly Instant Pot recipes that save time and carbs. Simple, delicious meals for low-carb diets."
 image: "/img/heroes/551997.jpg"
 categories: ["recipes"]
-tags: ["keto", "instant", "recipes"]
+tags: ["recipes", "meal prep", "ketosis"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"

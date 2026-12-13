@@ -7,7 +7,7 @@ draft: false
 description: "Learn what causes keto breath, why ketosis produces that distinctive odor, and proven strategies to eliminate it quickly."
 image: "/img/heroes/7622552.jpg"
 categories: ["health"]
-tags: ["keto", "breath", "causes"]
+tags: ["side effects", "ketosis"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

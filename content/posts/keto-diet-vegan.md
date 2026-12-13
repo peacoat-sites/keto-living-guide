@@ -6,7 +6,7 @@ draft: true
 description: "Discover how to combine keto and vegan diets successfully. Learn top plant-based fat sources, low-carb foods, and easy meal ideas to fuel your healthy lifestyle"
 image: "/img/heroes/142520.jpg"
 categories: ["basics"]
-tags: ["keto", "diet", "vegan"]
+tags: ["plant-based", "fats", "weight loss"]
 slug: "keto-diet-vegan"
 affiliate_disclosure: false
 author: "Mark Chen"

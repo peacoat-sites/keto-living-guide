@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the lazy keto diet works, what you can eat, and how it differs from strict keto. A simple guide to effortless low-carb eating for beginners."
 image: "/img/heroes/6509214.jpg"
 categories: ["basics"]
-tags: ["lazy", "keto", "diet"]
+tags: ["ketosis", "meal plans", "net carbs"]
 slug: "lazy-keto-diet"
 affiliate_disclosure: false
 faqs:

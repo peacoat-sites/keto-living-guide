@@ -7,7 +7,7 @@ draft: true
 description: "The 2025-2030 Dietary Guidelines Finally Validate Low-Carb Eating. Learn how updated nutrition recommendations now support low-carbohydrate diets for weight man"
 image: "/img/heroes/5693047.jpg"
 categories: ["trending"]
-tags: ["2025-2030", "dietary", "guidelines", "finally", "validate"]
+tags: ["health conditions", "weight loss", "protein"]
 author: "Emma Lawson"
 author_slug: "emma-lawson"
 author_title: "Keto Habits"

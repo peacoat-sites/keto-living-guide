@@ -6,7 +6,7 @@ draft: true
 description: "Discover what the keto diet is, how it works, and its key benefits. Learn about foods to eat, avoid, and how this low-carb lifestyle can transform your health."
 image: "/img/heroes/361184.jpg"
 categories: ["basics"]
-tags: ["what", "keto", "diet"]
+tags: ["ketosis", "weight loss", "meal plans"]
 slug: "what-is-keto-diet"
 affiliate_disclosure: false
 faqs:

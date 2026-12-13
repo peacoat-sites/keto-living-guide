@@ -6,7 +6,7 @@ draft: true
 description: "Discover easy, delicious keto dessert recipes that satisfy your sweet cravings while keeping carbs low. From brownies to cheesecake, find your new favorite trea"
 image: "/img/heroes/45245.jpg"
 categories: ["recipes"]
-tags: ["keto", "dessert", "recipes"]
+tags: ["desserts", "recipes", "sweeteners"]
 slug: "keto-dessert-recipes"
 affiliate_disclosure: false
 faqs:

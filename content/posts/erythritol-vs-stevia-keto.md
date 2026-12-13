@@ -7,7 +7,7 @@ draft: true
 description: "Compare erythritol and stevia on keto: taste, blood sugar impact, digestive effects, and which sweetener fits your low-carb diet best."
 image: "/img/heroes/7332939.jpg"
 categories: ["basics"]
-tags: ["erythritol", "stevia", "keto"]
+tags: ["sweeteners", "blood sugar", "side effects"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

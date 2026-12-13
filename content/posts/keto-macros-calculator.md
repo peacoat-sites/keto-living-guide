@@ -6,7 +6,7 @@ draft: true
 description: "Calculate your perfect keto macros with our free calculator. Get personalized fat, protein, and carb targets based on your goals, weight, and activity level."
 image: "/img/heroes/4378645.jpg"
 categories: ["basics"]
-tags: ["keto", "macros", "calculator"]
+tags: ["net carbs", "weight loss", "ketosis"]
 slug: "keto-macros-calculator"
 affiliate_disclosure: false
 faqs:

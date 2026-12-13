@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the keto diet can fuel your running performance, boost fat burning, and enhance endurance. Learn tips, benefits, and potential risks for runners."
 image: "/img/heroes/12683172.jpg"
 categories: ["health"]
-tags: ["keto", "diet", "runners"]
+tags: ["fasting", "protein", "ketosis"]
 slug: "keto-diet-for-runners"
 affiliate_disclosure: false
 faqs:

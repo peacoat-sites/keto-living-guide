@@ -6,7 +6,7 @@ draft: true
 description: "Discover how combining keto and intermittent fasting can accelerate fat loss, boost energy, and improve metabolic health. Learn the best strategies to get start"
 image: "/img/heroes/48770.jpg"
 categories: ["health"]
-tags: ["keto", "intermittent", "fasting"]
+tags: ["fasting", "ketosis", "weight loss"]
 slug: "keto-intermittent-fasting"
 affiliate_disclosure: false
 faqs:

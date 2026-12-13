@@ -6,7 +6,7 @@ draft: true
 description: "Keto and Small Intestine Cancer: What the New MIT Study Actually Shows. Learn what recent research reveals about ketogenic diets and cancer risk."
 image: "/img/heroes/1759055.jpg"
 categories: ["trending"]
-tags: ["keto", "small", "intestine", "cancer:", "what"]
+tags: ["health conditions", "ketosis"]
 author: "Mark Chen"
 author_slug: "mark-chen"
 author_title: "Keto Research"

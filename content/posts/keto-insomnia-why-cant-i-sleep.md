@@ -7,7 +7,7 @@ draft: false
 description: "Discover why the ketogenic diet causes sleep problems and learn proven strategies to sleep better while staying in ketosis."
 image: "/img/heroes/6753361.jpg"
 categories: ["health"]
-tags: ["keto", "insomnia", "cant", "sleep"]
+tags: ["side effects", "ketosis", "health conditions"]
 author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"

@@ -6,7 +6,7 @@ draft: false
 description: "Discover what happens to your body after months on keto. Real data on metabolic changes, muscle loss, and sustainable results."
 image: "/img/heroes/7991942.jpg"
 categories: ["health"]
-tags: ["keto", "diet", "long", "term", "effects"]
+tags: ["weight loss", "side effects", "ketosis"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"

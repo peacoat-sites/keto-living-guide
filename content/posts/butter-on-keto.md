@@ -6,7 +6,7 @@ draft: true
 description: "Discover why butter is a keto superfood! High in healthy fats and nearly zero carbs, learn how to use butter to fuel ketosis and enhance your low-carb meals."
 image: "/img/heroes/7965889.jpg"
 categories: ["basics"]
-tags: ["butter", "keto"]
+tags: ["dairy", "fats"]
 slug: "butter-on-keto"
 affiliate_disclosure: false
 author: "Diana Walsh"

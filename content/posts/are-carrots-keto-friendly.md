@@ -6,7 +6,7 @@ draft: false
 description: "Carrots contain 11.4g net carbs per cup, making them questionable for strict keto. Learn which vegetables work better for ketogenic diets."
 image: "/img/heroes/33293165.jpg"
 categories: ["Is It Keto"]
-tags: ["carrots", "keto", "friendly"]
+tags: ["vegetables", "net carbs"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"

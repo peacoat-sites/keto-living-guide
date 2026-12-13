@@ -7,7 +7,7 @@ draft: false
 description: "Discover why leg cramps happen on keto diet and learn proven strategies to prevent muscle pain and stay comfortable during ketosis."
 image: "/img/heroes/8700843.jpg"
 categories: ["health"]
-tags: ["cramps", "keto", "causes"]
+tags: ["side effects", "electrolytes", "keto flu"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

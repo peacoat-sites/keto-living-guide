@@ -6,7 +6,7 @@ draft: true
 description: "Discover why electrolytes on keto matter, which minerals you need most, and how to prevent fatigue, cramps, and keto flu with simple daily strategies."
 image: "/img/heroes/4720515.jpg"
 categories: ["basics"]
-tags: ["electrolytes", "keto"]
+tags: ["electrolytes", "keto flu"]
 slug: "electrolytes-on-keto"
 affiliate_disclosure: false
 faqs:

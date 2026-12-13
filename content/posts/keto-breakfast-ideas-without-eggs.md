@@ -6,7 +6,7 @@ draft: false
 description: "Skip the eggs without breaking ketosis. These 18 keto breakfast ideas keep fat at 65% of calories with zero eggs required."
 image: "/img/heroes/3957527.jpg"
 categories: ["recipes"]
-tags: ["keto", "breakfast", "ideas", "without", "eggs"]
+tags: ["breakfast", "recipes", "fats"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"

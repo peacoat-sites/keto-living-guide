@@ -6,7 +6,7 @@ draft: false
 description: "Discover the key differences between keto and low carb diets, how each affects your body, and which approach may work best for your health and weight loss goals"
 image: "/img/heroes/15306424.jpg"
 categories: ["basics"]
-tags: ["keto", "carb", "diet", "explained"]
+tags: ["ketosis", "weight loss", "fats"]
 slug: "keto-vs-low-carb-diet-explained"
 affiliate_disclosure: false
 faqs:

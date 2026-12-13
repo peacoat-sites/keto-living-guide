@@ -6,7 +6,7 @@ draft: true
 description: "Discover the top keto diet benefits, from rapid weight loss and improved energy to better blood sugar control. Learn how going keto can transform your health to"
 image: "/img/heroes/16134559.jpg"
 categories: ["basics"]
-tags: ["keto", "diet", "benefits"]
+tags: ["weight loss", "ketosis", "blood sugar"]
 slug: "keto-diet-benefits"
 affiliate_disclosure: false
 faqs:

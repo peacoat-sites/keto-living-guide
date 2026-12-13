@@ -7,7 +7,7 @@ draft: true
 description: "Discover 200 delicious keto zucchini recipes perfect for breakfast, lunch, dinner and snacks. Low-carb, high-fat meals that fit your ketogenic diet."
 image: "/img/heroes/1194435.jpg"
 categories: ["recipes"]
-tags: ["keto", "zucchini", "recipes"]
+tags: ["recipes", "vegetables", "fats"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

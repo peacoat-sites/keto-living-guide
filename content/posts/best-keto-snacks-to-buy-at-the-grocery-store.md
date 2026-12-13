@@ -6,7 +6,7 @@ draft: false
 description: "Stock your pantry with the best keto snacks from any grocery store. Discover low-carb, high-fat options that satisfy cravings and keep you in ketosis all day lo"
 image: "/img/heroes/4090833.jpg"
 categories: ["recipes"]
-tags: ["best", "keto", "snacks", "grocery", "store"]
+tags: ["snacks", "grocery", "budget"]
 slug: "best-keto-snacks-to-buy-at-the-grocery-store"
 affiliate_disclosure: false
 faqs:

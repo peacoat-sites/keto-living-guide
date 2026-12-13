@@ -7,7 +7,7 @@ draft: false
 description: "Learn how to build lean muscle while following a ketogenic diet. Strategies for protein, training, and recovery on keto."
 image: "/img/heroes/5327539.jpg"
 categories: ["health"]
-tags: ["keto", "muscle", "building"]
+tags: ["protein", "ketosis", "weight loss"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

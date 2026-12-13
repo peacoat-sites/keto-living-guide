@@ -7,7 +7,7 @@ draft: false
 description: "Discover how one meal a day on keto works, real results from people following OMAD, and whether this approach fits your goals."
 image: "/img/heroes/1065030.jpg"
 categories: ["health"]
-tags: ["keto", "meal"]
+tags: ["fasting", "weight loss", "meal plans"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"

@@ -6,7 +6,7 @@ draft: true
 description: "Start your keto journey with confidence. Learn the basics of the ketogenic diet, what to eat, what to avoid, and simple tips to help beginners achieve fast resu"
 image: "/img/heroes/3760259.jpg"
 categories: ["basics"]
-tags: ["keto", "diet", "beginners"]
+tags: ["ketosis", "meal plans", "weight loss"]
 slug: "keto-diet-for-beginners"
 affiliate_disclosure: false
 faqs:

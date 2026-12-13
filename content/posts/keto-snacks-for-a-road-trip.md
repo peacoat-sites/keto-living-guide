@@ -7,7 +7,7 @@ draft: false
 description: "Stay in ketosis on long drives with affordable, portable keto snacks. Find low-carb options that keep you satisfied for 1,200+ miles."
 image: "/img/heroes/36378946.jpg"
 categories: ["recipes"]
-tags: ["keto", "snacks", "road", "trip"]
+tags: ["snacks", "budget", "ketosis"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

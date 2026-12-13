@@ -7,7 +7,7 @@ draft: true
 description: "Learn how the ketogenic diet affects thyroid function, including potential risks and how to maintain thyroid health while in ketosis."
 image: "/img/heroes/5975998.jpg"
 categories: ["health"]
-tags: ["keto", "thyroid"]
+tags: ["hormones", "health conditions"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

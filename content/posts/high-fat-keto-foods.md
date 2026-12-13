@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best high fat keto foods to fuel your low carb lifestyle. From avocados to fatty meats, boost ketosis with these delicious nutrient-rich options."
 image: "/img/heroes/5092568.jpg"
 categories: ["basics"]
-tags: ["high", "keto", "foods"]
+tags: ["fats", "protein"]
 author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"

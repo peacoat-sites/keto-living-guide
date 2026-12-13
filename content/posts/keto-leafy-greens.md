@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best keto leafy greens to boost nutrition, stay in ketosis, and add flavor to your low-carb meals. Learn which greens fit your macros."
 image: "/img/heroes/7456546.jpg"
 categories: ["basics"]
-tags: ["keto", "leafy", "greens"]
+tags: ["vegetables", "ketosis", "net carbs"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"

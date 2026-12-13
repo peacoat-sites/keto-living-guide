@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to make delicious keto pancakes with simple ingredients. Our easy recipe delivers fluffy, low-carb pancakes perfect for a ketogenic breakfast."
 image: "/img/heroes/600618.jpg"
 categories: ["recipes"]
-tags: ["keto", "pancakes", "recipe"]
+tags: ["recipes", "breakfast", "baking"]
 author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"

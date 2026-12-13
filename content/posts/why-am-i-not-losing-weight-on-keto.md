@@ -7,7 +7,7 @@ draft: true
 description: "Stuck on keto with no results? Discover the most common reasons your weight loss has stalled and exactly how to fix each one."
 image: "/img/heroes/14537684.jpg"
 categories: ["basics"]
-tags: ["losing", "weight", "keto"]
+tags: ["weight loss", "ketosis", "net carbs"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

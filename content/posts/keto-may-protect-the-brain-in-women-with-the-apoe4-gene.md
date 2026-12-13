@@ -7,7 +7,7 @@ draft: true
 description: "Discover how a ketogenic diet may help protect brain health in women carrying the APOE4 gene, a key risk factor for Alzheimer's disease and cognitive decline."
 image: "/img/heroes/5714319.jpg"
 categories: ["trending"]
-tags: ["keto", "protect", "brain", "women", "with"]
+tags: ["brain health", "health conditions", "fats"]
 author: "Emma Lawson"
 author_slug: "emma-lawson"
 author_title: "Keto Habits"

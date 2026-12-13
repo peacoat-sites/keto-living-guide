@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best keto coffee drinks to boost energy and support fat burning. From bulletproof to iced lattes, find delicious low-carb recipes you'll love."
 image: "/img/heroes/11348524.jpg"
 categories: ["basics"]
-tags: ["keto", "coffee", "drinks"]
+tags: ["beverages", "ketosis", "recipes"]
 slug: "keto-coffee-drinks"
 affiliate_disclosure: false
 faqs:

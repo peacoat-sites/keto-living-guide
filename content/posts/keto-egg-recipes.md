@@ -6,7 +6,7 @@ draft: true
 description: "Discover delicious keto egg recipes perfect for low-carb living. From fluffy omelets to baked dishes, these easy high-protein meals keep you full and in ketosis"
 image: "/img/heroes/162712.jpg"
 categories: ["recipes"]
-tags: ["keto", "recipes"]
+tags: ["recipes", "protein", "breakfast"]
 slug: "keto-egg-recipes"
 affiliate_disclosure: false
 faqs:

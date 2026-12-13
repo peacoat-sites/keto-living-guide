@@ -7,7 +7,7 @@ draft: false
 description: "Discover which berries fit a ketogenic diet. Learn carb counts and serving sizes for keto-friendly berry options."
 image: "/img/heroes/38078923.jpg"
 categories: ["basics"]
-tags: ["keto", "berries", "allowed"]
+tags: ["fruits", "net carbs"]
 author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"

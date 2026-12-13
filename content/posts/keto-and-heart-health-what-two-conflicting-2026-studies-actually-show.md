@@ -6,7 +6,7 @@ draft: true
 description: "Two major 2026 studies reach opposite conclusions on keto and heart health. We break down the methods, limitations, and what the findings actually mean for your"
 image: "/img/heroes/5340270.jpg"
 categories: ["trending"]
-tags: ["keto", "heart", "health:", "what", "conflicting"]
+tags: ["heart health", "health conditions"]
 author: "Emma Lawson"
 author_slug: "emma-lawson"
 author_title: "Keto Habits"

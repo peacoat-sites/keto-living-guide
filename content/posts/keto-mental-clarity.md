@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the keto diet can boost mental clarity, sharpen focus, and enhance brain function by fueling your mind with ketones instead of glucose."
 image: "/img/heroes/19825318.jpg"
 categories: ["health"]
-tags: ["keto", "mental", "clarity"]
+tags: ["brain health", "ketosis", "fats"]
 slug: "keto-mental-clarity"
 affiliate_disclosure: false
 faqs:

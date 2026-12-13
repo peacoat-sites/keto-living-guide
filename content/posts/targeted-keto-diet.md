@@ -6,7 +6,7 @@ draft: true
 description: "Discover how a targeted keto diet can boost your performance and energy. Learn when to eat carbs strategically while staying in ketosis and burning fat effectiv"
 image: "/img/heroes/17898140.jpg"
 categories: ["basics"]
-tags: ["targeted", "keto", "diet"]
+tags: ["ketosis", "meal plans", "weight loss"]
 slug: "targeted-keto-diet"
 affiliate_disclosure: false
 faqs:

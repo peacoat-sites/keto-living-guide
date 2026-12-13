@@ -6,7 +6,7 @@ draft: true
 description: "Compare keto vs carnivore diet to find which fits your goals. Explore differences in food choices, benefits, and results for weight loss and health."
 image: "/img/heroes/7936728.jpg"
 categories: ["basics"]
-tags: ["keto", "carnivore", "diet"]
+tags: ["weight loss", "plant-based", "ketosis"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"

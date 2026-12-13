@@ -6,7 +6,7 @@ draft: true
 description: "Discover what the latest research reveals about the ketogenic diet as a potential mental health treatment for depression, anxiety, bipolar disorder, and schizop"
 image: "/img/heroes/17072292.jpg"
 categories: ["trending"]
-tags: ["keto", "mental", "health", "treatment:", "what"]
+tags: ["mental health", "brain health"]
 author: "Mark Chen"
 author_slug: "mark-chen"
 author_title: "Keto Research"

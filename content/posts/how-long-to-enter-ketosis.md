@@ -6,7 +6,7 @@ draft: false
 description: "Find out exactly how long it takes to enter ketosis, what factors affect the timeline, and tips to get into ketosis faster with a ketogenic diet."
 image: "/img/heroes/6941102.jpg"
 categories: ["basics"]
-tags: ["long", "enter", "ketosis"]
+tags: ["ketosis", "fasting"]
 slug: "how-long-to-enter-ketosis"
 affiliate_disclosure: false
 faqs:

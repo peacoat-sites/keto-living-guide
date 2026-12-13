@@ -6,7 +6,7 @@ draft: true
 description: "Learn if popcorn fits your keto diet. Find out carb counts, portion sizes, and keto-friendly popcorn alternatives for low-carb snacking."
 image: "/img/heroes/34191655.jpg"
 categories: ["Is It Keto"]
-tags: ["popcorn", "keto", "friendly"]
+tags: ["snacks", "net carbs"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"

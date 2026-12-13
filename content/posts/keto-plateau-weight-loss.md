@@ -6,7 +6,7 @@ draft: true
 description: "Stuck on a keto plateau? Discover proven strategies to break through stalled weight loss, reignite fat burning, and get back on track with your ketogenic goals."
 image: "/img/heroes/6975476.jpg"
 categories: ["weight loss"]
-tags: ["keto", "plateau", "weight", "loss"]
+tags: ["weight loss", "ketosis", "fats"]
 slug: "keto-plateau-weight-loss"
 affiliate_disclosure: false
 faqs:

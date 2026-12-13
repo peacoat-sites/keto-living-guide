@@ -6,7 +6,7 @@ draft: true
 description: "Discover delicious keto ground beef recipes for quick, low-carb meals. Easy ground beef dishes perfect for weight loss and ketogenic diets."
 image: "/img/heroes/128401.jpg"
 categories: ["recipes"]
-tags: ["keto", "ground", "beef", "recipes"]
+tags: ["recipes", "protein", "weight loss"]
 slug: "keto-ground-beef-recipes"
 affiliate_disclosure: false
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Discover which foods to avoid on keto to stay in ketosis. Cut out sugar, grains, fruit, and starchy carbs to maximize fat burning and reach your health goals."
 image: "/img/heroes/8791797.jpg"
 categories: ["basics"]
-tags: ["foods", "avoid", "keto"]
+tags: ["fruits", "net carbs"]
 slug: "foods-to-avoid-on-keto"
 affiliate_disclosure: false
 faqs:

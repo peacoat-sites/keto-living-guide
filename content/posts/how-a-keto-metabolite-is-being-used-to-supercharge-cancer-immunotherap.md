@@ -6,7 +6,7 @@ draft: true
 description: "Discover how a key keto metabolite is revolutionizing cancer immunotherapy, boosting immune responses and opening exciting new doors in cutting-edge oncology tr"
 image: "/img/heroes/8851727.jpg"
 categories: ["trending"]
-tags: ["keto", "metabolite", "being", "used", "supercharge"]
+tags: ["health conditions", "ketosis"]
 author: "Mark Chen"
 author_slug: "mark-chen"
 author_title: "Keto Research"

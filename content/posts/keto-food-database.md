@@ -5,7 +5,7 @@ description: "Compare net carbs, protein, fat, and calories for common keto food
 slug: "keto-food-database"
 date: 2026-05-29T09:00:00+00:00
 categories: ["basics"]
-tags: ["keto", "net carbs", "food database", "macros"]
+tags: ["net carbs", "grocery", "fats"]
 author: "Emma Lawson"
 author_slug: "emma-lawson"
 author_title: "Keto Habits"

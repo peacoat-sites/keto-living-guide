@@ -7,7 +7,7 @@ draft: false
 description: "Compare top keto-friendly sweeteners for baking with zero aftertaste, glycemic impact data, and recipes that actually taste great."
 image: "/img/heroes/6944061.jpg"
 categories: ["Recipes"]
-tags: ["best", "keto", "friendly", "sweeteners", "baking"]
+tags: ["baking", "sweeteners", "blood sugar"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

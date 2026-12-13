@@ -6,7 +6,7 @@ draft: true
 description: "Discover a delicious keto salmon recipe packed with healthy fats and bold flavors. Easy to make, low carb, and perfect for a satisfying weeknight dinner."
 image: "/img/heroes/8951035.jpg"
 categories: ["recipes"]
-tags: ["keto", "salmon", "recipe"]
+tags: ["recipes", "fats", "protein"]
 slug: "keto-salmon-recipe"
 affiliate_disclosure: false
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Learn if cream cheese fits your keto diet, how many carbs it contains, and the best ways to use it in low-carb recipes."
 image: "/img/heroes/34398760.jpg"
 categories: ["Is It Keto"]
-tags: ["have", "cream", "cheese", "keto"]
+tags: ["dairy", "recipes"]
 author: "Mark Chen"
 author_slug: "mark-chen"
 author_title: "Keto Research"

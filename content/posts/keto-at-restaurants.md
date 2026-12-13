@@ -7,7 +7,7 @@ draft: false
 description: "Learn how to order keto-friendly meals at any restaurant, from fast food to fine dining, without breaking your diet."
 image: "/img/heroes/17299745.jpg"
 categories: ["meal planning"]
-tags: ["keto", "restaurants"]
+tags: ["restaurants", "fast food"]
 author: "Mark Chen"
 author_slug: "mark-chen"
 author_title: "Keto Research"

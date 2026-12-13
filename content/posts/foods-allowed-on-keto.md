@@ -6,7 +6,7 @@ draft: false
 description: "Discover which foods are allowed on keto. From healthy fats and proteins to low-carb veggies, learn what to eat to stay in ketosis and reach your goals."
 image: "/img/heroes/19808822.jpg"
 categories: ["basics"]
-tags: ["foods", "allowed", "keto"]
+tags: ["fats", "protein", "vegetables"]
 slug: "foods-allowed-on-keto"
 affiliate_disclosure: false
 faqs:

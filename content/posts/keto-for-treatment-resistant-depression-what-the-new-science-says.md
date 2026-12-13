@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the ketogenic diet may help treatment-resistant depression. Explore the latest science on keto's impact on brain health, mood, and mental wellness."
 image: "/img/heroes/106877.jpg"
 categories: ["trending"]
-tags: ["keto", "treatment-resistant", "depression:", "what", "science"]
+tags: ["mental health", "health conditions", "brain health"]
 author: "Mark Chen"
 author_slug: "mark-chen"
 author_title: "Keto Research"

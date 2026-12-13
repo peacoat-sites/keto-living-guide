@@ -6,7 +6,7 @@ draft: false
 description: "Learn how accurate urine ketone strips really are, what affects their readings, and when to rely on them for tracking ketosis or managing diabetes."
 image: "/img/heroes/30367056.jpg"
 categories: ["tools"]
-tags: ["urine", "ketone", "strips", "accuracy"]
+tags: ["ketone testing", "ketosis", "blood sugar"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

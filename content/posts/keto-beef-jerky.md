@@ -6,7 +6,7 @@ draft: true
 description: "Make delicious keto beef jerky at home with simple ingredients and bold flavors. Low carb, high protein snack perfect for your ketogenic lifestyle."
 image: "/img/heroes/16148045.jpg"
 categories: ["recipes"]
-tags: ["keto", "beef", "jerky"]
+tags: ["snacks", "protein", "recipes"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

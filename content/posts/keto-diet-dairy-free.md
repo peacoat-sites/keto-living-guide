@@ -6,7 +6,7 @@ draft: true
 description: "Discover delicious keto diet dairy free meals and snacks. Learn what to eat, what to avoid, and how to thrive on a dairy free ketogenic lifestyle."
 image: "/img/heroes/15913500.jpg"
 categories: ["basics"]
-tags: ["keto", "diet", "dairy", "free"]
+tags: ["dairy", "recipes", "meal plans"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

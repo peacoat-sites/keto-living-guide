@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the keto diet may help improve insulin resistance, stabilize blood sugar levels, and support metabolic health through low-carb, high-fat eating str"
 image: "/img/heroes/15754963.jpg"
 categories: ["health"]
-tags: ["keto", "insulin", "resistance"]
+tags: ["blood sugar", "health conditions"]
 slug: "keto-and-insulin-resistance"
 affiliate_disclosure: false
 faqs:

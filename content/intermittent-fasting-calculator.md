@@ -7,7 +7,7 @@ description: "Calculate your exact intermittent fasting eating window and fastin
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 categories: ["Keto Lifestyle"]
-tags: ["intermittent fasting", "16:8", "OMAD", "eating window", "fasting timer", "keto lifestyle"]
+tags: ["fasting", "weight loss"]
 faqs:
   - question: "Does intermittent fasting break ketosis?"
     answer: "No, intermittent fasting supports ketosis. When you extend the fasting window, your body depletes glycogen stores and accelerates the shift to fat-burning and ketone production. Many keto practitioners find that combining IF with low-carb eating deepens ketosis."

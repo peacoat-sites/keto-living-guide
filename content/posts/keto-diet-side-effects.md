@@ -6,7 +6,7 @@ draft: true
 description: "Discover the most common keto diet side effects, from keto flu to nutrient deficiencies, and learn how to manage them safely for a healthier low-carb journey."
 image: "/img/heroes/3808819.jpg"
 categories: ["health"]
-tags: ["keto", "diet", "side", "effects"]
+tags: ["side effects", "keto flu", "health conditions"]
 slug: "keto-diet-side-effects"
 affiliate_disclosure: false
 faqs:

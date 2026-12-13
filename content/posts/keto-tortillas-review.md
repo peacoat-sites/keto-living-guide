@@ -7,7 +7,7 @@ draft: true
 description: "Find the best keto tortillas for your low-carb diet. We review top brands, compare nutrition facts, and help you choose the right option."
 image: "/img/heroes/8064384.jpg"
 categories: ["products"]
-tags: ["keto", "tortillas", "review"]
+tags: ["baking", "grocery", "net carbs"]
 author: "Emma Lawson"
 author_slug: "emma-lawson"
 author_title: "Keto Habits"

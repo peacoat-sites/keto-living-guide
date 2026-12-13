@@ -6,7 +6,7 @@ draft: false
 description: "Discover the most common keto flu symptoms, why they happen, and how to ease discomfort when starting a ketogenic diet. Feel better faster with these tips."
 image: "/img/heroes/6285326.jpg"
 categories: ["basics"]
-tags: ["keto", "symptoms"]
+tags: ["keto flu", "side effects", "ketosis"]
 slug: "keto-flu-symptoms"
 affiliate_disclosure: false
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best keto protein bars to fuel your low-carb lifestyle. Compare top picks, nutrition facts, and find bars that keep you in ketosis effortlessly."
 image: "/img/heroes/25884967.jpg"
 categories: ["products"]
-tags: ["keto", "protein", "bars"]
+tags: ["snacks", "protein", "ketosis"]
 slug: "keto-protein-bars"
 affiliate_disclosure: false
 author: "Emma Lawson"

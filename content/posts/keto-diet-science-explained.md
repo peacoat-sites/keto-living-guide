@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the keto diet shifts your body into ketosis, burns fat for fuel, and impacts metabolism, hormones, and brain function backed by science."
 image: "/img/heroes/19302562.jpg"
 categories: ["basics"]
-tags: ["keto", "diet", "science", "explained"]
+tags: ["ketosis", "hormones", "brain health"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

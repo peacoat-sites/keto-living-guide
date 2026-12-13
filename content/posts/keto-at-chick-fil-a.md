@@ -7,7 +7,7 @@ draft: true
 description: "Find the best low-carb Chick-fil-A orders for keto diets. Discover 10 menu items with under 10g net carbs to stay in ketosis."
 image: "/img/heroes/12261078.jpg"
 categories: ["meal planning"]
-tags: ["keto", "chick-fil-a"]
+tags: ["restaurants", "net carbs"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

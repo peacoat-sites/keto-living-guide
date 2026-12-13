@@ -7,7 +7,7 @@ draft: true
 description: "Discover the truth about ketogenic diets. We debunk common keto myths with real science and help you understand what actually works."
 image: "/img/heroes/18535642.jpg"
 categories: ["basics"]
-tags: ["keto", "diet", "myths", "debunked"]
+tags: ["ketosis", "weight loss", "side effects"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

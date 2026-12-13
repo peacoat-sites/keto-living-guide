@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best keto-friendly drinks to keep you in ketosis. From water and coffee to low-carb smoothies, learn what you can sip guilt-free on the keto diet."
 image: "/img/heroes/31336111.jpg"
 categories: ["basics"]
-tags: ["keto", "drinks", "allowed"]
+tags: ["beverages", "ketosis", "recipes"]
 slug: "keto-drinks-allowed"
 affiliate_disclosure: false
 faqs:

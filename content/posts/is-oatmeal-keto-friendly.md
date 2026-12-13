@@ -7,7 +7,7 @@ draft: true
 description: "Learn why oatmeal doesn't fit most keto diets, plus low-carb swaps that work for your macros."
 image: "/img/heroes/4725762.jpg"
 categories: ["Is It Keto"]
-tags: ["oatmeal", "keto", "friendly"]
+tags: ["breakfast", "net carbs"]
 author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"

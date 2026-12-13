@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the ketogenic diet can help you lose weight fast. Learn the science behind keto, what to eat, and tips to start your fat-burning journey today."
 image: "/img/heroes/7991940.jpg"
 categories: ["weight loss"]
-tags: ["keto", "weight", "loss"]
+tags: ["weight loss", "ketosis", "fats"]
 slug: "keto-for-weight-loss"
 affiliate_disclosure: false
 faqs:

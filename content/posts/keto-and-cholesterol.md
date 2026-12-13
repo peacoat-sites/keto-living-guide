@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the keto diet affects cholesterol levels, including HDL, LDL, and triglycerides, and what the latest research says about heart health on keto."
 image: "/img/heroes/17071579.jpg"
 categories: ["health"]
-tags: ["keto", "cholesterol"]
+tags: ["heart health", "fats"]
 slug: "keto-and-cholesterol"
 affiliate_disclosure: false
 faqs:

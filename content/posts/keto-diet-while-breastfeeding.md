@@ -6,7 +6,7 @@ draft: false
 description: "Discover what you need to know about following a keto diet while breastfeeding, including safety tips, risks, and how to meet your nutritional needs."
 image: "/img/heroes/21073558.jpg"
 categories: ["health"]
-tags: ["keto", "diet", "while", "breastfeeding"]
+tags: ["health conditions", "side effects", "ketosis"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

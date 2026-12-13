@@ -6,7 +6,7 @@ draft: true
 description: "Indulge in a rich, moist keto chocolate cake that satisfies your sweet cravings without the carbs. Easy low-carb recipe perfect for any occasion!"
 image: "/img/heroes/10249461.jpg"
 categories: ["recipes"]
-tags: ["keto", "chocolate", "cake"]
+tags: ["desserts", "baking", "sweeteners"]
 slug: "keto-chocolate-cake"
 affiliate_disclosure: false
 faqs:

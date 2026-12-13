@@ -6,7 +6,7 @@ draft: false
 description: "Learn the difference between net carbs and total carbs, how to calculate them, and which method best supports your health and low-carb diet goals."
 image: "/img/heroes/17236199.jpg"
 categories: ["basics"]
-tags: ["carbs", "total", "carbs"]
+tags: ["net carbs", "ketosis", "weight loss"]
 slug: "net-carbs-vs-total-carbs"
 affiliate_disclosure: false
 faqs:

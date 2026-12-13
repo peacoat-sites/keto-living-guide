@@ -6,7 +6,7 @@ draft: true
 description: "Discover delicious keto chicken recipes perfect for low-carb diets. Easy, healthy meals with simple ingredients that help you stay in ketosis while enjoying fla"
 image: "/img/heroes/36202022.jpg"
 categories: ["recipes"]
-tags: ["keto", "chicken", "recipes"]
+tags: ["recipes", "protein"]
 slug: "keto-chicken-recipes"
 affiliate_disclosure: false
 faqs:

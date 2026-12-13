@@ -6,7 +6,7 @@ draft: true
 description: "Struggling with keto brain fog? Discover why it happens, how long it lasts, and proven tips to clear mental cloudiness fast on your ketogenic diet journey."
 image: "/img/heroes/8560845.jpg"
 categories: ["health"]
-tags: ["keto", "brain"]
+tags: ["brain health", "keto flu"]
 slug: "keto-brain-fog"
 affiliate_disclosure: false
 faqs:

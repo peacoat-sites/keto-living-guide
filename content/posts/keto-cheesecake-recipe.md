@@ -6,7 +6,7 @@ draft: false
 description: "Make the perfect keto cheesecake with this easy low-carb recipe. Creamy, rich, and sugar-free with an almond flour crust. Only 4g net carbs per slice!"
 image: "/img/heroes/37766352.jpg"
 categories: ["recipes"]
-tags: ["keto", "cheesecake", "recipe"]
+tags: ["desserts", "baking", "sweeteners"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

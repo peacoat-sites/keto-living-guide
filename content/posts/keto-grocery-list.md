@@ -6,7 +6,7 @@ draft: false
 description: "Stock your kitchen for keto success with this complete grocery list covering proteins, healthy fats, low-carb veggies, dairy, and pantry staples to keep you in "
 image: "/img/heroes/3962283.jpg"
 categories: ["meal planning"]
-tags: ["keto", "grocery", "list"]
+tags: ["grocery", "fats", "dairy"]
 slug: "keto-grocery-list"
 affiliate_disclosure: false
 faqs:

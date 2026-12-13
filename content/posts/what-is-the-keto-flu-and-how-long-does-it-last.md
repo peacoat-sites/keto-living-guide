@@ -6,7 +6,7 @@ draft: false
 description: "Discover what keto flu is, why it happens when starting a ketogenic diet, and how long symptoms typically last, plus tips to reduce discomfort fast."
 image: "/img/heroes/7641422.jpg"
 categories: ["basics"]
-tags: ["what", "keto", "long", "does", "last"]
+tags: ["keto flu", "side effects", "electrolytes"]
 slug: "what-is-the-keto-flu-and-how-long-does-it-last"
 affiliate_disclosure: false
 faqs:

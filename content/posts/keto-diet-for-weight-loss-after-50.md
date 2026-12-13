@@ -7,7 +7,7 @@ draft: true
 description: "Learn how the ketogenic diet helps women and men over 50 lose weight effectively with proven strategies and realistic expectations."
 image: "/img/heroes/8507670.jpg"
 categories: ["Weight Loss"]
-tags: ["keto", "diet", "weight", "loss", "after"]
+tags: ["weight loss", "ketosis", "health conditions"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"

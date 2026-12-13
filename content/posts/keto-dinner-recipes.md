@@ -6,7 +6,7 @@ draft: true
 description: "Discover easy and delicious keto dinner recipes perfect for low-carb living. From hearty meats to creamy sauces, enjoy satisfying meals that keep you in ketosis"
 image: "/img/heroes/1309595.jpg"
 categories: ["recipes"]
-tags: ["keto", "dinner", "recipes"]
+tags: ["recipes", "meal plans", "protein"]
 slug: "keto-dinner-recipes"
 affiliate_disclosure: false
 faqs:

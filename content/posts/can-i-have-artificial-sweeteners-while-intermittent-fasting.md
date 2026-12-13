@@ -5,7 +5,7 @@ draft: false
 description: "Learn which artificial sweeteners won't break your fast and how they affect your intermittent fasting results and metabolic goals."
 image: "/img/heroes/1189927.jpg"
 categories: ["health"]
-tags: ["have", "artificial", "sweeteners", "while", "intermittent"]
+tags: ["sweeteners", "fasting"]
 author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"

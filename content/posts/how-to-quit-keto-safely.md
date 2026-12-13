@@ -7,7 +7,7 @@ draft: true
 description: "Learn the safest way to transition off keto diet, reintroduce carbs gradually, and maintain your results while avoiding common mistakes."
 image: "/img/heroes/5714306.jpg"
 categories: ["health"]
-tags: ["quit", "keto", "safely"]
+tags: ["weight loss", "meal plans"]
 author: "Mark Chen"
 author_slug: "mark-chen"
 author_title: "Keto Research"

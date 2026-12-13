@@ -6,7 +6,7 @@ draft: true
 description: "Discover the most common ketosis symptoms, from increased energy and mental clarity to bad breath and frequent urination, and learn what they mean for your heal"
 image: "/img/heroes/7776348.jpg"
 categories: ["basics"]
-tags: ["ketosis", "symptoms"]
+tags: ["ketosis", "keto flu", "side effects"]
 slug: "ketosis-symptoms"
 affiliate_disclosure: false
 faqs:

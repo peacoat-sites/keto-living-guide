@@ -6,7 +6,7 @@ draft: true
 description: "Discover easy keto fat bombs recipes packed with healthy fats to keep you full, boost energy, and stay in ketosis. Perfect for low-carb snacking on the go!"
 image: "/img/heroes/5846193.jpg"
 categories: ["recipes"]
-tags: ["keto", "bombs", "recipe"]
+tags: ["fats", "snacks", "recipes"]
 slug: "keto-fat-bombs-recipe"
 affiliate_disclosure: false
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best keto nuts and seeds to snack on, boost healthy fats, and stay in ketosis. Low carb, nutrient-dense options for your keto diet."
 image: "/img/heroes/4753637.jpg"
 categories: ["basics"]
-tags: ["keto", "nuts", "seeds"]
+tags: ["snacks", "fats", "weight loss"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

@@ -7,7 +7,7 @@ draft: true
 description: "Struggling with constipation on keto? Discover 7 proven remedies to get relief fast and keep your digestive system running smoothly on a low-carb diet."
 image: "/img/heroes/3038242.jpg"
 categories: ["health"]
-tags: ["constipation", "keto", "remedies"]
+tags: ["side effects", "health conditions"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

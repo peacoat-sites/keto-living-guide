@@ -6,7 +6,7 @@ draft: false
 description: "Understand blood ketone levels with our easy-to-read chart. Learn what normal, optimal, and high ketone ranges mean for ketosis, fasting, and metabolic health."
 image: "/img/heroes/5469040.jpg"
 categories: ["basics"]
-tags: ["blood", "ketone", "levels", "chart"]
+tags: ["ketone testing", "ketosis"]
 author: "Sarah Mitchell"
 author_slug: "sarah-mitchell"
 author_title: "Metabolic Health"

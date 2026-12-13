@@ -6,7 +6,7 @@ draft: true
 description: "Discover how ketogenic diets may enhance exercise performance by improving blood sugar control and unlocking fitness benefits previously limited by high glucose"
 image: "/img/heroes/13896071.jpg"
 categories: ["trending"]
-tags: ["keto", "could", "unlock", "exercise", "benefits"]
+tags: ["blood sugar", "exogenous ketones", "ketosis"]
 author: "Mark Chen"
 author_slug: "mark-chen"
 author_title: "Keto Research"

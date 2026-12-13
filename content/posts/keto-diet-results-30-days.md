@@ -7,7 +7,7 @@ draft: true
 description: "See actual keto diet results after 30 days. Real weight loss numbers, body changes, and what to expect from ketogenic eating."
 image: "/img/heroes/4020143.jpg"
 categories: ["trending"]
-tags: ["keto", "diet", "results", "days"]
+tags: ["weight loss", "ketosis", "side effects"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"

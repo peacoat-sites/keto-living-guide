@@ -5,7 +5,7 @@ draft: false
 description: "Discover monk fruit sweetener for keto diets. Zero carbs, natural sweetness, no aftertaste. Learn how it compares to other keto sweeteners."
 image: "/img/heroes/7332939.jpg"
 categories: ["basics"]
-tags: ["monk", "fruit", "sweetener", "keto"]
+tags: ["sweeteners", "net carbs", "ketosis"]
 author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"

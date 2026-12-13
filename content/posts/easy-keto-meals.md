@@ -6,7 +6,7 @@ draft: true
 description: "Easy keto meals that fit your busy lifestyle. Discover simple, delicious low-carb recipes, quick dinner ideas, and meal prep tips to stay in ketosis."
 image: "/img/heroes/3298057.jpg"
 categories: ["recipes"]
-tags: ["easy", "keto", "meals"]
+tags: ["recipes", "meal prep"]
 slug: "easy-keto-meals"
 affiliate_disclosure: false
 faqs:

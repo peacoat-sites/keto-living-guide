@@ -6,7 +6,7 @@ draft: true
 description: "Learn whether hummus fits a keto diet, how many carbs it contains, and which alternatives work better for low-carb eating."
 image: "/img/heroes/34227785.jpg"
 categories: ["Is It Keto"]
-tags: ["hummus", "keto", "friendly"]
+tags: ["net carbs", "snacks", "plant-based"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

@@ -5,7 +5,7 @@ draft: false
 description: "Coconut oil is a source of MCTs that the liver converts to ketones readily. See how it fits a keto diet, how to add it, and the cholesterol question."
 image: "/img/heroes/13821842.jpg"
 categories: ["basics"]
-tags: ["coconut", "keto", "diet"]
+tags: ["fats", "heart health"]
 author: "Mark Chen"
 author_slug: "mark-chen"
 author_title: "Keto Research"

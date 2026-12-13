@@ -6,7 +6,7 @@ draft: false
 description: "Discover the best keto vegetables to eat on a low carb diet. Our complete list helps you stay in ketosis while enjoying nutritious, delicious veggies every day."
 image: "/img/heroes/3159251.jpg"
 categories: ["basics"]
-tags: ["keto", "vegetables", "list"]
+tags: ["vegetables", "ketosis", "net carbs"]
 slug: "keto-vegetables-list"
 affiliate_disclosure: false
 faqs:

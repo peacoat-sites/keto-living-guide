@@ -5,7 +5,7 @@ draft: false
 description: "Make fudgy keto brownies with almond flour and sugar-free chocolate. Low carb, gluten-free, and ready in 30 minutes for a guilt-free dessert."
 image: "/img/heroes/17488681.jpg"
 categories: ["recipes"]
-tags: ["keto", "brownies", "recipe"]
+tags: ["baking", "desserts", "sweeteners"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"

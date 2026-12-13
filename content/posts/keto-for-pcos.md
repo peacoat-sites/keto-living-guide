@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the keto diet may help manage PCOS symptoms by balancing hormones, reducing insulin resistance, and supporting weight loss for better overall healt"
 image: "/img/heroes/1640775.jpg"
 categories: ["health"]
-tags: ["keto", "PCOS"]
+tags: ["health conditions", "hormones", "weight loss"]
 slug: "keto-for-pcos"
 affiliate_disclosure: false
 faqs:

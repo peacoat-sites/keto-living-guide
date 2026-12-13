@@ -6,7 +6,7 @@ draft: true
 description: "Follow this keto meal plan for 1500 calories a day to lose weight, stay in ketosis, and enjoy delicious low-carb meals for breakfast, lunch, and dinner."
 image: "/img/heroes/6995260.jpg"
 categories: ["meal planning"]
-tags: ["keto", "meal", "plan", "1500", "calories"]
+tags: ["meal plans", "weight loss", "ketosis"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"

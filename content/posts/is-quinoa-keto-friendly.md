@@ -7,7 +7,7 @@ draft: true
 description: "Learn whether quinoa fits into a keto diet, its carb content per serving, and what low-carb substitutes work best for keto meals."
 image: "/img/heroes/9893173.jpg"
 categories: ["Is It Keto"]
-tags: ["quinoa", "keto", "friendly"]
+tags: ["net carbs", "plant-based"]
 author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"

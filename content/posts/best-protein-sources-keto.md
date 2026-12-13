@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best protein sources for a keto diet. From meat and fish to eggs and dairy, fuel your body while staying in ketosis with these top picks."
 image: "/img/heroes/5507634.jpg"
 categories: ["basics"]
-tags: ["best", "protein", "sources", "keto"]
+tags: ["protein", "dairy"]
 slug: "best-protein-sources-keto"
 affiliate_disclosure: false
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Wondering if a keto diet cheat day will ruin your progress? Learn what really happens to your body, how to recover fast, and tips to stay on track."
 image: "/img/heroes/4628466.jpg"
 categories: ["basics"]
-tags: ["keto", "diet", "cheat"]
+tags: ["side effects", "ketosis", "weight loss"]
 slug: "keto-diet-cheat-day"
 affiliate_disclosure: false
 faqs:

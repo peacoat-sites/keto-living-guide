@@ -6,7 +6,7 @@ draft: false
 description: "Discover the key differences between keto and Atkins diets, including carb limits, phases, flexibility, and which low-carb plan best fits your health goals."
 image: "/img/heroes/6025677.jpg"
 categories: ["basics"]
-tags: ["keto", "atkins", "difference"]
+tags: ["ketosis", "weight loss", "meal plans"]
 author: "Ryan Park"
 author_slug: "ryan-park"
 author_title: "Keto and Training"
