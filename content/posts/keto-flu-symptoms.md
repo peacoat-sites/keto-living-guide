@@ -1,9 +1,9 @@
 ---
-title: "Keto Flu Symptoms and How to Treat Them"
+title: "Keto Flu Symptoms List, Causes, and How to Ease Them"
 date: 2026-05-26T06:18:33.492742+00:00
 googlebot_noindex: true
 draft: false
-description: "Discover the most common keto flu symptoms, why they happen, and how to ease discomfort when starting a ketogenic diet. Feel better faster with these tips."
+description: "Keto flu symptoms include headache, fatigue, brain fog, cramps, nausea, caused by lost water and electrolytes. Learn how long it lasts and how to ease it."
 image: "/img/heroes/6285326.jpg"
 categories: ["basics"]
 tags: ["keto flu", "side effects", "ketosis"]
@@ -24,9 +24,11 @@ author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"
 author_bio: "Jake Torres is the byline used at Keto Living Guide for articles on keto cooking and recipes, including ingredient swaps and how cooking methods change macros. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-Three days into keto. Eggs, bacon, salad, nothing else. Your head is pounding, your legs feel like wet cement, and you just snapped at your coworker over something you can't even remember. You probably have keto flu, and as miserable as it feels, it's actually a sign that something real is happening inside your body.
+**Keto flu symptoms include headache, fatigue, brain fog, irritability, muscle cramps, nausea, and dizziness, caused by the body losing water and electrolytes (sodium, potassium, magnesium) as it switches from burning glucose to burning fat.** It is not a contagious illness, and it lasts 3 to 10 days. A fever is not keto flu, and anyone with a heart condition or severe heart palpitations should talk to a doctor before continuing.
+
+This article covers the common and less obvious symptoms, how long they last, and how to ease them with electrolytes, enough fat, hydration, and rest. It also compares keto flu with carb withdrawal and actual illness, and lists common mistakes to avoid.
 
 ## What the Keto Flu Actually Is (and Why It Happens)
 

@@ -1,9 +1,9 @@
 ---
-title: "Are Carrots Keto Friendly? 11.4g Net Carbs Per Cup"
+title: "Are Carrots Keto Friendly? What Portions Actually Fit"
 date: 2026-08-08T13:29:28.530312+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Carrots contain 11.4g net carbs per cup, making them questionable for strict keto. Learn which vegetables work better for ketogenic diets."
+description: "Carrots can be keto friendly in small portions, but a full cup can use over half a strict 20g net carb day. See portions, cooking effects and comparisons."
 image: "/img/heroes/33293165.jpg"
 categories: ["Is It Keto"]
 tags: ["vegetables", "net carbs"]
@@ -26,11 +26,9 @@ faqs:
     a: "Baby carrots are just smaller, not botanically different. The carb density per gram is essentially the same. The advantage is portion control: it's much easier to eat two baby carrots (1.4g net carbs) and stop than to eat a precise fraction of a large carrot."
 ---
 
-11.4 grams of net carbs per cup. That one number gets carrots kicked off more keto meal plans than almost any other vegetable, and honestly, it's worth taking seriously before you decide either way.
+**Carrots can fit on keto, but only in small, planned portions.** A medium raw carrot has about 4.3g net carbs, while a cup of cooked carrots has about 11.4g, which is more than half the daily budget for someone eating 20g net carbs. Carrot juice is the form to avoid.
 
-You might be wondering whether carrots are just one of those foods that sounds borderline but is actually fine, or whether the keto community is right to treat them like contraband. The answer isn't "eat all you want" and it isn't "never touch them." It's more specific than that, and it depends on how you're eating keto and what your actual carb target looks like.
-
-Portion size with carrots is everything. A single baby carrot has about 0.7 grams of net carbs. Eight of them is roughly 5.5 grams. That's a snackable amount for most keto eaters. But a generous cup of chopped carrots puts you at 11+ grams, which for someone targeting 20 grams of net [carbs per day](/keto-carbs-per-day-limit/), is more than half their budget in one side dish. The math shifts fast.
+The rest of this article compares carrot carbs with other vegetables, explains how cooking changes glycemic index, and walks through three portion scenarios. It also covers the nutrition carrots offer. Whether they fit depends on your daily carb target and your health needs.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">One cup of raw carrots has ~11.4g net carbs, making large portions risky on strict keto.</li><li style="margin:5px 0">A serving of 4-5 baby carrots (~3g net carbs) fits most moderate low-carb plans.</li><li style="margin:5px 0">Cooking carrots raises their glycemic index but doesn't significantly change net carb count.</li><li style="margin:5px 0">People targeting 20g net carbs daily should treat carrots as a "budget" food, not a free vegetable.</li><li style="margin:5px 0">Those on a more relaxed 50g net carb threshold can include carrots without much concern.</li></ul></div>
 

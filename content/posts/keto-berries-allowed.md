@@ -1,10 +1,10 @@
 ---
-title: "Keto Berries Allowed: Best Low-Carb Fruit Choices"
+title: "Are Berries on a Keto Diet Okay? Best Picks and Portions"
 date: 2026-07-31T15:02:26.145354+00:00
 googlebot_noindex: true
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Discover which berries fit a ketogenic diet. Learn carb counts and serving sizes for keto-friendly berry options."
+description: "Yes, berries fit on a keto diet. Raspberries and blackberries are lowest in net carbs, blueberries need portion control, and frozen works as well as fresh."
 image: "/img/heroes/38078923.jpg"
 categories: ["basics"]
 tags: ["fruits", "net carbs"]
@@ -27,11 +27,9 @@ faqs:
     a: "In a serving size of around 60-80g, most people see little to no impact on measured ketone levels when eating low-carb berries like raspberries or blackberries. Blueberries in larger portions can suppress ketones transiently in people who are more sensitive. If you're using a ketone meter, test two hours after eating berries to see your personal response."
 ---
 
-Strawberries get a lot of grief on keto. A common misconception is that all fruit is off-limits on keto, and that even a handful of raspberries would spike blood sugar and knock you out of ketosis for a week. That's not how it works, and I want to clear this up once and for all.
+**Yes, berries fit on keto, but the type and portion decide how well.** Raspberries and blackberries are the best choices at under 6g net carbs per 100g, thanks to their fiber, while blueberries run about 12g net carbs per 100g and are easy to overdo. Frozen berries are nutritionally essentially identical to fresh, but dried berries concentrate sugar and are best skipped.
 
-The truth is that some berries fit into a well-formulated ketogenic diet just fine. Not all of them, and not in unlimited quantities, but the idea that berries are categorically forbidden is one of those keto myths that won't die despite the evidence. You might be wondering which ones are actually safe, how much you can eat without derailing yourself, and whether the carb counts you've seen online are net or total. Good questions. Let's work through all of it.
-
-Berries are a constant point of confusion on keto, partly because "berries" covers a huge range. Blueberries and strawberries have very different carb profiles. Raspberries and blackberries behave differently again, largely because of fiber content. The chart below shows you exactly where each one stands.
+The rest of the article covers a net carb comparison by berry, how much fits into a daily carb budget, frozen versus dried options, whether timing matters, and what berries add nutritionally. Individual carb targets vary, so anyone with a medical condition should check with a healthcare provider.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Raspberries and blackberries are the most keto-friendly berries, with about 5-6g net carbs per 100g.</li><li style="margin:5px 0">Blueberries have roughly 12g net carbs per 100g, fine occasionally, but easy to overdo.</li><li style="margin:5px 0">A standard serving (about 60-80g) of raspberries or blackberries fits most keto macros without issue.</li><li style="margin:5px 0">Total carbs vs. net carbs matters more with berries than almost any other food because of their high fiber.</li><li style="margin:5px 0">Fresh or frozen berries are equivalent nutritionally; skip the "no-sugar-added" dried versions entirely.</li></ul></div>
 

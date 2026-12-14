@@ -1,9 +1,9 @@
 ---
-title: "Keto Flu: Why It Happens and When It Ends"
+title: "What Is Keto Flu? Causes, Symptoms, and How Long It Lasts"
 date: 2026-06-01T15:34:56.142176+00:00
 googlebot_noindex: true
 draft: false
-description: "Discover what keto flu is, why it happens when starting a ketogenic diet, and how long symptoms typically last, plus tips to reduce discomfort fast."
+description: "Keto flu is a temporary set of symptoms after cutting carbs, driven mainly by electrolyte loss. Learn the symptoms, timeline, and how to ease them."
 image: "/img/heroes/7641422.jpg"
 categories: ["basics"]
 tags: ["keto flu", "side effects", "electrolytes"]
@@ -24,11 +24,11 @@ author: "Jake Torres"
 author_slug: "jake-torres"
 author_title: "Keto Recipes"
 author_bio: "Jake Torres is the byline used at Keto Living Guide for articles on keto cooking and recipes, including ingredient swaps and how cooking methods change macros. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-You cut carbs four days ago. Your head's pounding. Your legs feel like concrete. You're snapping at someone for breathing too loud. You're starting to wonder if keto is brilliant or actively trying to kill you.
+**Keto flu is a temporary cluster of symptoms, such as headache, fatigue, brain fog and irritability, that can appear after cutting carbs, largely driven by lost sodium, potassium and magnesium plus the brain switching fuel sources.** Symptoms typically peak around days 3 through 5, and the acute ones often lift by days 6 through 10, though broader adaptation can take 4 to 6 weeks. Replacing electrolytes directly can ease symptoms within 24 to 48 hours, but severity and duration vary from person to person.
 
-It's working. Here's what's actually happening.
+The rest of this article covers the full symptom list, a day-by-day timeline, a practical electrolyte plan, what makes symptoms worse, and when to talk to a doctor, including for people with diabetes or kidney disease.
 
 ## What Keto Flu Actually Is (And What It Isn't)
 
