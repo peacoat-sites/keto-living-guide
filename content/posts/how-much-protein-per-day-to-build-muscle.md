@@ -5,7 +5,7 @@ draft: false
 description: "Learn how much protein you need daily to build muscle effectively, based on your weight and training routine."
 image: ""
 categories: ["health"]
-tags: []
+tags: ["protein", "meal plans"]
 author: "Diana Walsh"
 author_slug: "diana-walsh"
 author_title: "Keto Meal Planning"
