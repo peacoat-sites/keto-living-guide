@@ -1,0 +1,22 @@
+{
+ "steps": {
+  "title": "Plan your daily protein",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Divide by your meals",
+   "Build meals around protein",
+   "Check your weekly average"
+  ],
+  "watch": {
+   "1": "Use goal body weight if you carry a lot of fat, not your current weight.",
+   "4": "A target you hit 90% of the time beats a perfect one you abandon."
+  }
+ },
+ "ranges": {
+  "title": "Suggested protein ranges differ by situation, with cutting and plant-based diets needing the most",
+  "cols": [
+   1
+  ]
+ }
+}
