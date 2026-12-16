@@ -175,3 +175,6 @@
 # 2026-12-15: old URLs still requested (GA4 404 report)
 /tags/keto/page/3/ / 301
 /tags/keto/page/3 / 301
+# 2026-12-16: old URLs still requested (GA4 404 report)
+/keto-cauliflower-recipes/ / 301
+/keto-cauliflower-recipes / 301
