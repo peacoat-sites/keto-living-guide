@@ -3,8 +3,8 @@ title: "Keto Glossary: 36 Terms Explained in Plain English"
 date: 2026-07-15
 slug: "glossary"
 description: "Every keto term you keep running into, defined in plain English. 36 definitions, alphabetical, written for beginners."
-author: "Jake Torres"
-author_slug: "jake-torres"
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
 lastmod: 2026-07-16
 ---
 

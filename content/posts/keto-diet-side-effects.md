@@ -20,10 +20,10 @@ faqs:
     a: "Some people report feeling colder than usual, especially in the first month. A few things may be happening: lower caloric intake reduces thermogenesis, and mild thyroid T3 downregulation (the conversion of T4 to active T3 can dip temporarily with very low carbohydrate intake) affects body temperature regulation. If persistent coldness is accompanied by hair loss, constipation not explained by low fiber, and fatigue beyond the keto flu window, get your thyroid panel checked."
   - q: "Do these side effects mean keto isn't working?"
     a: "No. The keto flu specifically is almost a sign that you've cut carbs enough to trigger the metabolic shift. Think of it as your body complaining about change, not about harm. Manage your electrolytes, don't restrict calories aggressively in week one, and give yourself the two-week grace period before making a verdict."
-author: "Diana Walsh"
-author_slug: "diana-walsh"
-author_title: "Keto Meal Planning"
-author_bio: "Diana Walsh is the byline used at Keto Living Guide for articles on practical meal planning, pantry staples and family-friendly low-carb cooking. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You started keto on Monday. By Wednesday you feel like you got hit by a bus. Your head's pounding, your legs are heavy, and you're so foggy you had to read the same email three times. You're ready to quit.

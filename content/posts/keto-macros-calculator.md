@@ -20,10 +20,10 @@ faqs:
     a: "Yes. Intermittent fasting and keto are separate tools that many people combine. The calculator gives you daily macro targets, and intermittent fasting affects the window in which you eat them. Your gram targets don't change based on your eating window, you just fit them into fewer meals."
   - q: "My protein target seems really high. Won't that kick me out of ketosis?"
     a: "Probably not. The gluconeogenesis concern is largely overstated in the research for most people at typical protein intakes. Eating 0.7 to 1.0 grams of protein per pound of lean mass won't flood your system with glucose. What it will do is preserve your muscle mass, keep you fuller between meals, and support better body composition long-term. Blood ketone levels may sit slightly lower on higher-protein keto compared to a strict therapeutic protocol, but for most people pursuing fat loss or general health, that's a worthwhile trade."
-author: "Sarah Mitchell"
-author_slug: "sarah-mitchell"
-author_title: "Metabolic Health"
-author_bio: "Sarah Mitchell is the byline used at Keto Living Guide for articles on the metabolic side of keto: insulin resistance, blood sugar, cholesterol changes and medication questions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've been eating keto for three weeks, you feel pretty good, but the scale hasn't budged. You tweak your carbs, you cut out that nightly handful of nuts, and still nothing. Sound familiar? Nine times out of ten, when I dig into what a stalled client is actually eating, the problem isn't willpower or hidden carbs. It's macros that were never dialed in correctly to begin with. A keto macros calculator is the starting point most people skip, or rush through in two minutes without understanding what the numbers actually mean. Let's fix that.

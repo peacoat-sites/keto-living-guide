@@ -20,10 +20,10 @@ faqs:
    a: "Yes, but be more careful about total carbs from all sources during the first 2-4 weeks. Your body is adjusting its metabolic machinery and any consistent carb creep, even from small amounts in shakes, can slow the transition. Stick to a very clean isolate during this period."
  - q: "Why do I feel bloated after protein shakes on keto?"
    a: "Usually it's a dairy sensitivity (whey is dairy-derived), the specific sweetener used, or consuming the shake too fast. Try egg white protein or a pea/rice blend to see if the issue follows. If bloating goes away, you've found your culprit."
-author: "Ryan Park"
-author_slug: "ryan-park"
-author_title: "Keto and Training"
-author_bio: "Ryan Park is the byline used at Keto Living Guide for articles on low-carb eating alongside strength training and endurance exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most keto protein powder advice stops at "check the carbs on the label." That's table stakes. The harder questions, the ones almost nobody addresses clearly, are about what the protein actually does to your ketosis, whether the product is worth the premium price, and why so many people feel worse after adding a protein shake to a keto diet, not better.

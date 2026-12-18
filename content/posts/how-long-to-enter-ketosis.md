@@ -20,10 +20,10 @@ faqs:
    a: "Moderate exercise helps. Intense exercise is more complicated. Very high-intensity work (heavy weightlifting, sprinting, HIIT) uses glycogen almost exclusively and can temporarily raise blood glucose through cortisol release. This may actually slow your transition slightly. A 30 to 45 minute walk, a light bike ride, or moderate-intensity resistance training is the sweet spot for glycogen depletion without hormonal interference."
  - q: "Can I accidentally kick myself out of ketosis once I'm in it?"
    a: "Absolutely. Eating 50 or more grams of net carbs in a sitting, a large amount of fruit, a regular-size burger bun, rice at dinner, or even a few glasses of wine can raise insulin and interrupt ketone production for 12 to 48 hours. The good news is that re-entering ketosis after a slip is usually faster than the initial transition because your body has already adapted enzymatically. Many experienced keto dieters are back in ketosis within 24 hours after a cheat meal."
-author: "Sarah Mitchell"
-author_slug: "sarah-mitchell"
-author_title: "Metabolic Health"
-author_bio: "Sarah Mitchell is the byline used at Keto Living Guide for articles on the metabolic side of keto: insulin resistance, blood sugar, cholesterol changes and medication questions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Entering ketosis usually takes about 3 to 5 days of eating 20 grams of net carbs or fewer, but the full range runs from 2 days to 2 weeks.** The body has to use up its stored glycogen first, and blood ketones then need to pass 0.5 mmol/L. Starting carb intake, activity level, calorie intake, protein intake and metabolic health all shift the timing. People with insulin resistance, prediabetes or type 2 diabetes may need closer to 10 to 14 days.

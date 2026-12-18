@@ -7,10 +7,10 @@ description: "Learn how accurate urine ketone strips really are, what affects th
 image: "/img/heroes/30367056.jpg"
 categories: ["tools"]
 tags: ["ketone testing", "ketosis", "blood sugar"]
-author: "Diana Walsh"
-author_slug: "diana-walsh"
-author_title: "Keto Meal Planning"
-author_bio: "Diana Walsh is the byline used at Keto Living Guide for articles on practical meal planning, pantry staples and family-friendly low-carb cooking. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "urine-ketone-strips-accuracy"
 affiliate_disclosure: false
 faqs:

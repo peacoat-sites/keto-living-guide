@@ -20,10 +20,10 @@ faqs:
    a: "White rice, dextrose powder, glucose tablets, and watermelon are popular choices. You want fast absorption and minimal fiber. Avoid protein bars marketed as 'keto-friendly carbs' for this purpose: they're usually slow-digesting and loaded with fiber or sugar alcohols that won't serve you here. Keep it simple. A small serving of white rice 45 minutes before training is genuinely one of the better options."
  - q: "Does TKD work for women differently than men?"
    a: "Hormonal differences mean women often have a somewhat different response to carbohydrate timing and fat adaptation. Some research suggests women oxidize fat more readily than men during moderate exercise, which may mean carbohydrate supplementation matters less for women at lower training intensities. However, the underlying physiology of glycogen use during high-intensity exercise applies across sexes. If you're a woman doing intense training and experiencing the performance issues described above, TKD is worth testing under the same principles. Tracking your response over 3 to 4 weeks will t"
-author: "Diana Walsh"
-author_slug: "diana-walsh"
-author_title: "Keto Meal Planning"
-author_bio: "Diana Walsh is the byline used at Keto Living Guide for articles on practical meal planning, pantry staples and family-friendly low-carb cooking. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've been doing keto for a few months. Fat loss is going well, you feel good most of the time, but your gym sessions feel flat. You're losing strength, your legs feel heavy, and that last set just isn't happening. You've read that carbs are the enemy, so you gut it out. For people who train hard, standard keto might actually be working against you, not for you. The targeted ketogenic diet can help: it's a practical approach many people miss despite doing 90% of their diet right.

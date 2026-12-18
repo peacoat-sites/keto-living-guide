@@ -20,10 +20,10 @@ faqs:
    a: "Some people find a short fast (skipping breakfast and eating their first meal at noon, for instance) helps them feel back on track faster. The evidence that it meaningfully speeds ketosis re-entry is thin, but if you're not hungry and it feels right, there's no real harm. Don't force it if you wake up ravenous."
  - q: "Can I do keto five days a week and eat normally on weekends?"
    a: "Technically this is called cyclical keto, and some people do it intentionally. But 'normally' covers a huge range. If your weekend eating involves 300+ grams of carbs a day, you're spending a significant chunk of every week outside of ketosis. For some goals, that's fine. For others, it'll stall your progress more than you expect."
-author: "Diana Walsh"
-author_slug: "diana-walsh"
-author_title: "Keto Meal Planning"
-author_bio: "Diana Walsh is the byline used at Keto Living Guide for articles on practical meal planning, pantry staples and family-friendly low-carb cooking. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've been strict for three weeks. Maybe four. The scale's been moving, your pants fit different, and then Saturday arrives with a birthday dinner, cake, and that voice in your head: *one day won't kill me.*

@@ -20,10 +20,10 @@ faqs:
    a: "This is a real gap in the delivery model. For travel, the most practical approach is a combination of strategic restaurant ordering (steak, eggs, salads with olive oil, grilled fish) and shelf-stable backups. Individually packaged nuts, jerky with minimal additives, and single-serve nut butters travel well. Some people also use keto-friendly protein bars as insurance. None of these are perfect, but they're far better than arriving somewhere hungry with no plan."
  - q: "Do I need to use a keto meal delivery service to be successful on keto?"
    a: "No, and I want to be direct about this. Plenty of people do keto successfully through home cooking, meal prepping, and thoughtful restaurant choices. Delivery services are a tool, not a requirement. If you enjoy cooking and can batch prep on Sundays, a good cookbook like Practical Keto Meal Plans and some solid containers might serve you better than a subscription. Use delivery where it actually helps your life. Don't use it out of obligation."
-author: "Jake Torres"
-author_slug: "jake-torres"
-author_title: "Keto Recipes"
-author_bio: "Jake Torres is the byline used at Keto Living Guide for articles on keto cooking and recipes, including ingredient swaps and how cooking methods change macros. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've been eating keto for three weeks. The first week felt manageable. You batch-cooked on Sunday, portioned out your meals, and actually felt good about it. Then Wednesday of week two hit, long day, no prep done, and you found yourself staring into the fridge at 7pm eating string cheese and deli turkey slices standing over the sink. By week three, you're Googling whether keto meal delivery is actually worth it or just an expensive shortcut for people who can't get their act together. It's neither of those.

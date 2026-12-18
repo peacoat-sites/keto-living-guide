@@ -20,10 +20,10 @@ faqs:
    a: "For most healthy adults, yes. The main interaction worth knowing: very high magnesium intake can have a mild effect on calcium absorption, and high-dose potassium supplementation (far above 99 mg per dose) carries cardiac risk, which is why standalone potassium supplements are dose-limited. If you have kidney disease, heart disease, or are on medications that affect electrolytes (like ACE inhibitors or diuretics), talk to your doctor before adjusting supplementation significantly."
  - q: "What's the single most impactful supplement for keto beginners?"
    a: "Magnesium, without much competition. Sodium is technically the biggest driver of keto flu, but most people can get adequate sodium from salting their food and drinking broth. Magnesium is harder to replace through diet alone, deficiency is already widespread before keto, and the symptoms of low magnesium (muscle cramps, poor sleep, anxiety, headaches) are exactly the symptoms that make people quit keto in week one. A $15 bottle of magnesium glycinate has kept more people on track than any expensive ketone supplement ever has."
-author: "Sarah Mitchell"
-author_slug: "sarah-mitchell"
-author_title: "Metabolic Health"
-author_bio: "Sarah Mitchell is the byline used at Keto Living Guide for articles on the metabolic side of keto: insulin resistance, blood sugar, cholesterol changes and medication questions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're three days into keto, you feel like you got hit by a truck, and someone in a Facebook group just told you to "take some electrolytes." Great advice, but which ones? How much? And while you're at it, what about all those other supplements people keep mentioning: MCT oil, exogenous ketones, magnesium glycinate, digestive enzymes? The supplement aisle (and the internet) can feel overwhelming fast. Let me cut through the noise.

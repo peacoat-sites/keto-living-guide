@@ -2,9 +2,9 @@
 title: "Keto Grocery Prices: Monthly Cost of a Keto Shopping List"
 slug: "keto-grocery-prices"
 date: 2026-11-30
-author: "Diana Walsh"
-author_slug: "diana-walsh"
-author_title: "Keto Meal Planning"
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 description: "What a weekly keto shopping list costs at average U.S. prices, updated monthly from BLS data, with each item's price change compared with overall grocery inflation."
 categories: ["basics"]
 featured_depth: true

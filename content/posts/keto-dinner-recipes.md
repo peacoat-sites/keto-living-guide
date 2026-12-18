@@ -20,10 +20,10 @@ faqs:
    a: "You don't need it, but it has legitimate uses. MCT oil (medium-chain triglycerides, derived from coconut oil) is absorbed differently than most fats and converted to ketones quickly, which can help people transitioning into ketosis. Some clients add a tablespoon to a fat-based sauce or drizzle it over a salad. It has a neutral flavor in most forms. It's not magic, and it's not necessary, but it's a reasonable tool."
  - q: "Will keto dinners leave me hungry later at night?"
    a: "If you're eating enough fat and enough total calories, no. Hunger at night usually means one of three things: the dinner was too low in fat, total calories were too restricted, or electrolytes are low (which mimics hunger). A fat-forward dinner like crispy chicken thighs with creamed spinach or a ribeye with buttered asparagus should carry most people comfortably to the next morning. If it doesn't, a small snack of cheese, a hard-boiled egg, or a handful of macadamia nuts is entirely keto-compatible."
-author: "Jake Torres"
-author_slug: "jake-torres"
-author_title: "Keto Recipes"
-author_bio: "Jake Torres is the byline used at Keto Living Guide for articles on keto cooking and recipes, including ingredient swaps and how cooking methods change macros. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people quit keto at dinner. Not breakfast, when eggs are easy. Not lunch, when a salad feels virtuous. It's 6pm, the family wants pasta, you're staring at a block of cheese, and something breaks. The plan doesn't fail because keto is hard. It fails because nobody gave them real dinners that actually taste like dinner.

@@ -8,10 +8,10 @@ description: "Learn the safest way to transition off keto diet, reintroduce carb
 image: "/img/heroes/5714306.jpg"
 categories: ["health"]
 tags: ["weight loss", "meal plans"]
-author: "Mark Chen"
-author_slug: "mark-chen"
-author_title: "Keto Research"
-author_bio: "Mark Chen is the byline used at Keto Living Guide for articles on what published research on ketogenic diets does and does not show. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-to-quit-keto-safely"
 affiliate_disclosure: false
 faqs:

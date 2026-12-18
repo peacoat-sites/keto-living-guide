@@ -20,10 +20,10 @@ faqs:
    a: "It depends on how far over and what your current metabolic state is. If you're well-adapted and eat 5 to 10 grams over your usual intake, you may not notice any difference. If you're a beginner and eat 60 grams in one day when you've been targeting 20, you'll likely drop out of ketosis temporarily. The longer you've been keto-adapted, the more buffer you have. Don't treat a single over-budget day as a reason to abandon the approach. Get back to baseline the next day and move on."
  - q: "Should I count carbs in coffee additives or cooking oils?"
    a: "Cooking oils and plain fats have zero carbs, so no. Black coffee has trace carbs (under 1 gram per cup) that you can reasonably ignore. Where it gets important is with cream, flavored creamers, and any sweeteners. Heavy cream has about 0.4 grams of carbs per tablespoon, which is minimal but adds up if you're using several tablespoons daily. Flavored coffee creamers, even 'sugar-free' versions, can have 1 to 2 grams per tablespoon from thickeners and fillers. If you're drinking three or four cups of coffee a day with seasoned cream, it's worth logging."
-author: "Ryan Park"
-author_slug: "ryan-park"
-author_title: "Keto and Training"
-author_bio: "Ryan Park is the byline used at Keto Living Guide for articles on low-carb eating alongside strength training and endurance exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **The carb limit for ketosis depends on the person, but 20 grams of total carbs per day is the conservative level at which nearly everyone reaches ketosis.** Most people doing keto for weight loss land between 20 and 50 grams of net carbs daily, while very active people can sometimes stay in light ketosis at 50 to 100 grams of total carbs. Insulin sensitivity, muscle mass, exercise and time spent eating low-carb all shift the personal cutoff, and medications or health conditions can matter too, so a doctor or registered dietitian should guide anyone managing one.

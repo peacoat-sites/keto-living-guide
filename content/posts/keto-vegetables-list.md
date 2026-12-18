@@ -20,10 +20,10 @@ faqs:
    a: "Technically, yes, but I don't recommend it long-term. People who go very low on vegetables often struggle with constipation, micronutrient deficiencies, and the kind of fatigue that's blamed on 'keto' when it's actually a nutrition gap. Vegetables make keto sustainable and healthier over time. If you're not a fan of vegetables, start with ones that are easy to hide in eggs, soups, or smoothies and work from there."
  - q: "Why does my keto app show different carb counts than what you've listed?"
    a: "Carb counts vary based on the specific variety of a vegetable, whether it's raw or cooked (cooking concentrates sugars slightly and shrinks volume), and the database your app is pulling from. The numbers in this article are reasonable averages, not laboratory-precise figures. Use them as a guide, and when in doubt, default to the database entry that shows the preparation method closest to how you're actually eating the food."
-author: "Emma Lawson"
-author_slug: "emma-lawson"
-author_title: "Keto Habits"
-author_bio: "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've just committed to keto, you're standing in the produce section of the grocery store, and suddenly every vegetable you've ever eaten feels like a potential trap. Is that zucchini fine? What about carrots? And corn counts as a vegetable, right? This produce-aisle paralysis is extremely common among people starting a ketogenic diet. Most vegetables are not the enemy. The tricky part is knowing which ones are working with your goals and which ones are quietly blowing your carb budget before dinner even hits the table.

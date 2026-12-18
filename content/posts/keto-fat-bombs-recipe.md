@@ -20,10 +20,10 @@ faqs:
    a: "Yes. Any food with calories breaks a fast. Whether that matters depends on your goals. If you're doing time-restricted eating primarily for metabolic benefits and your fat bombs are kept to under 50 calories, the impact is minimal for most people. For strict extended fasts, skip them until your eating window."
  - q: "Are store-bought fat bombs worth buying?"
    a: "A few are decent, but most are overpriced for what they deliver and contain ingredient compromises you wouldn't make at home. If convenience matters, keto-friendly snack bars are worth comparing against homemade cost and quality. Make your own when you can. The cost per piece is a fraction of retail, and you control every ingredient. Making fat bombs well is a small skill that pays off consistently, not because they're keto magic, but because having something genuinely satisfying on hand reduces the decisions that derail diets. One good batch on Sunday means a week of not raiding the office sn"
-author: "Sarah Mitchell"
-author_slug: "sarah-mitchell"
-author_title: "Metabolic Health"
-author_bio: "Sarah Mitchell is the byline used at Keto Living Guide for articles on the metabolic side of keto: insulin resistance, blood sugar, cholesterol changes and medication questions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most fat bomb recipes floating around keto blogs are essentially candy with a press release. Heavy cream, peanut butter, chocolate chips, a drizzle of something photogenic, and a macro count that's been optimistically rounded. If you've made a batch and found them either too sweet to feel like real food or not satisfying enough to justify the calories, you're not imagining things. The recipe wasn't designed around your hunger signals. It was designed around clicks.

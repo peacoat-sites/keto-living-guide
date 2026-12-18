@@ -20,10 +20,10 @@ faqs:
    a: "Mostly yes, with one caveat. Plain rotisserie chicken is perfectly fine. Some store-bought rotisserie birds are injected with a brine that includes dextrose or modified starch, and the seasoning blends occasionally contain sugar. Check the ingredients list at the store. Costco's rotisserie chicken, for example, contains less than 1 gram of carbs per serving and is a legitimate keto staple for millions of people."
  - q: "What's the best fat to cook keto chicken in?"
    a: "For high-heat cooking like searing or roasting, avocado oil is excellent because its smoke point sits around 500°F. Butter adds rich flavor and pairs naturally with the savory notes of chicken but burns more easily, so it's better for finishing or medium-heat cooking. Ghee combines the best of both worlds with a higher smoke point than butter and the same rich flavor. Olive oil works well for lower-heat methods or as a finishing drizzle. What you want to avoid is cooking spray with additives or low-fat options that strip out the dietary fat you actually need."
-author: "Diana Walsh"
-author_slug: "diana-walsh"
-author_title: "Keto Meal Planning"
-author_bio: "Diana Walsh is the byline used at Keto Living Guide for articles on practical meal planning, pantry staples and family-friendly low-carb cooking. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Chicken is the most purchased protein in the United States, with Americans eating roughly 100 pounds of it per year per person. Yet somehow, it's also the protein that people on keto complain about the most. Common complaints include that chicken is boring, that it turns out dry, or that eating it night after night gets tedious. Chicken and keto are genuinely a perfect match. The problem isn't the protein. It's the approach.

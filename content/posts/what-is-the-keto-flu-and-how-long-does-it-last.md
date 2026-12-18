@@ -20,10 +20,10 @@ faqs:
    a: "Yes, typically. Every time you return to ketosis after a significant carbohydrate load, your body runs through the glycogen depletion and electrolyte shift again. The second or third time is often shorter and less severe since you know exactly what to do, but it's not free. This is one reason that planned carb cycling, rather than accidental cheating, makes the reentry less disruptive."
  - q: "Can keto flu affect your sleep?"
    a: "It can, and the mechanism is interesting. Carbohydrates support serotonin and melatonin synthesis, so people sometimes sleep worse in the first week or two on keto. Magnesium supplementation helps. So does keeping carb restriction to earlier in the day if you're doing carb cycling, or ensuring adequate calorie intake overall. Sleep disruption typically normalizes by weeks 2-3."
-author: "Jake Torres"
-author_slug: "jake-torres"
-author_title: "Keto Recipes"
-author_bio: "Jake Torres is the byline used at Keto Living Guide for articles on keto cooking and recipes, including ingredient swaps and how cooking methods change macros. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Keto flu is a temporary cluster of symptoms, such as headache, fatigue, brain fog and irritability, that can appear after cutting carbs, largely driven by lost sodium, potassium and magnesium plus the brain switching fuel sources.** Symptoms typically peak around days 3 through 5, and the acute ones often lift by days 6 through 10, though broader adaptation can take 4 to 6 weeks. Replacing electrolytes directly can ease symptoms within 24 to 48 hours, but severity and duration vary from person to person.

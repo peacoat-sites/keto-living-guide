@@ -20,10 +20,10 @@ faqs:
    a: "Short-term, possibly. The first 2-4 weeks can see a drop in high-intensity performance as your muscles adapt to burning fat instead of glycogen. After that adaptation period, most endurance athletes report returning to baseline or improving. High-intensity power sports (sprinting, heavy lifting at max effort) rely heavily on glycogen and tend to see more persistent performance effects. Many strength athletes use a targeted ketogenic approach, adding 20-30g fast carbs right before training to address this."
  - q: "What's the difference between keto and just 'low carb'?"
    a: "It's a matter of degree. A general low-carb diet might cap carbs at 100-150g per day, which reduces blood sugar swings and improves insulin sensitivity but doesn't reliably produce ketosis. Keto requires staying under 50g net carbs per day (often under 20-25g to be reliable), which is specific enough to trigger significant ketone production. Some people do better with standard low carb and never feel the need to go all the way to ketosis, and that's a completely valid approach."
-author: "Ryan Park"
-author_slug: "ryan-park"
-author_title: "Keto and Training"
-author_bio: "Ryan Park is the byline used at Keto Living Guide for articles on low-carb eating alongside strength training and endurance exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who end up going keto don't do it because they read a study. They do it because something stopped working. The scale hasn't moved in six weeks. They're tired after lunch every single day. Their doctor mentioned their fasting glucose is "trending up." The keto diet gets a lot of hype and a fair amount of eye-rolls, but underneath both reactions there's a real body of evidence worth understanding before you decide whether this way of eating makes sense for you.

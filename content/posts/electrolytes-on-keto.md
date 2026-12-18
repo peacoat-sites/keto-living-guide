@@ -20,10 +20,10 @@ faqs:
    a: "No. A lot of popular sports drinks and electrolyte mixes contain 10-20 grams of sugar or more per serving, which will knock you out of ketosis or at minimum spike your insulin enough to interfere with fat burning. Look at the label and check total carbohydrates. You want products with less than 2 grams of net carbs per serving, and ideally zero. LMNT, Ultima Replenisher, and Nuun Sport (not Nuun Energy, which has caffeine and more carbs) are the ones I most commonly recommend."
  - q: "Can I get enough electrolytes from keto foods alone without any supplements?"
    a: "Yes, it's possible, but it requires consistent, deliberate meal planning. A day with two cups of leafy greens, a whole avocado, a 6-oz portion of salmon, pumpkin seeds as a snack, and food seasoned generously with salt can cover most of your bases. Where people run into trouble is eating the same three or four keto staples repeatedly without tracking. Chicken breast and cheese every day won't cut it. Variety matters. A good food tracking app like Cronometer, which actually shows micronutrients unlike most trackers, is worth using for at least a few weeks to see where your gaps are."
-author: "Emma Lawson"
-author_slug: "emma-lawson"
-author_title: "Keto Habits"
-author_bio: "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're three days into keto, feeling pretty smug about ditching bread and pasta, and then something hits you: a throbbing headache that won't quit, shaky legs, and fatigue so heavy it feels like someone strapped weights to your eyelids. You Google "keto side effects" and land on "keto flu." Most articles tell you to just push through it. Here's what they leave out: what you're experiencing isn't actually a carb-withdrawal crisis. It's an electrolyte emergency, and you could've prevented almost all of it.

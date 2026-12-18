@@ -20,10 +20,10 @@ faqs:
    a: "Focus on proteins and vegetables that work for everyone, then separate the starch components. Roast a big batch of chicken thighs. The keto eater gets it over cauliflower rice; everyone else gets it over regular rice or pasta. Cook your proteins and vegetables in shared batches, and only diverge at the carb component. It's less complicated than it sounds."
  - q: "What if I hate cooking? Is keto meal prep realistic for me?"
    a: "Yes, but simplify ruthlessly. You don't need elaborate recipes. Hard-boiled eggs, rotisserie chicken (check the label for added sugars, most plain rotisserie chickens are fine), bagged salad greens, sliced cheese, and portioned nuts require almost zero cooking. Buy pre-washed spinach. Use a grocery store rotisserie chicken instead of cooking your own. The goal is having keto-friendly food ready, not winning a cooking competition."
-author: "Mark Chen"
-author_slug: "mark-chen"
-author_title: "Keto Research"
-author_bio: "Mark Chen is the byline used at Keto Living Guide for articles on what published research on ketogenic diets does and does not show. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Picture this: it's 7 p.m. on a Wednesday, you're exhausted, and you open the fridge to find absolutely nothing keto-friendly ready to eat. You're staring down a block of cheese and some lunch meat, desperately improvising. Twenty minutes later you've caved and ordered pizza. Sound familiar? This is the scenario that derails more keto dieters than any craving ever could. The fix isn't willpower. It's preparation.

@@ -20,10 +20,10 @@ faqs:
    a: "That's actually the wrong direction. Keto is the more restrictive of the two. Low carb allows foods that keto generally excludes: moderate amounts of fruit, legumes like lentils or chickpeas, some root vegetables, small servings of whole grains, and more flexibility with dairy. Keto typically limits you to non-starchy vegetables, meat, fish, eggs, full-fat dairy, nuts, seeds, and healthy fats, with very limited exceptions."
  - q: "Will I lose muscle on keto?"
    a: "Not necessarily, but it requires attention. Very low carb diets can be muscle-sparing when protein intake is adequate, typically 1.2 to 1.6 grams per kilogram of body weight daily, and when you're resistance training. The concern about muscle loss on keto often comes from early studies where protein was too low, or from individuals who weren't strength training. If you're eating enough protein and lifting weights, you can preserve lean mass on keto. Some studies actually show favorable outcomes for body composition, with fat loss exceeding muscle retention at a higher ratio than calorie restri"
-author: "Ryan Park"
-author_slug: "ryan-park"
-author_title: "Keto and Training"
-author_bio: "Ryan Park is the byline used at Keto Living Guide for articles on low-carb eating alongside strength training and endurance exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've probably typed some version of "keto vs low carb" into a search bar at least once already, maybe while standing in a grocery store aisle trying to decide if the almond flour tortillas are going to fit your plan. Or maybe you've been doing "low carb" for a few weeks and someone told you it doesn't count unless you're actually in ketosis. Either way, you're here because the line between these two approaches feels blurry, and the internet tends to make it blurrier with confident-sounding contradictions that don't actually help you make a decision.

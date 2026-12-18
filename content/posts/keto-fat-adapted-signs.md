@@ -20,10 +20,10 @@ faqs:
    a: "No. Once adapted, most people can tolerate occasional higher-carb meals without fully losing the adaptation, especially if they return to their normal eating pattern afterward. That said, frequent large carb refeeds will erode it over time. Consistency matters more than perfection."
  - q: "I'm six weeks in and still feel tired. Did I do something wrong?"
    a: "Not necessarily. Check your electrolyte intake first: this resolves more 'still tired' cases than anything else. Also look at total calorie intake, sleep quality, and stress load. If you're genuinely eating under 20-25 grams of net carbs daily, getting enough fat and calories, and managing electrolytes, consider consulting with a dietitian or your doctor to rule out thyroid issues or other factors. Keto isn't a cure-all, and some fatigue has nothing to do with macros."
-author: "Mark Chen"
-author_slug: "mark-chen"
-author_title: "Keto Research"
-author_bio: "Mark Chen is the byline used at Keto Living Guide for articles on what published research on ketogenic diets does and does not show. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You wake up at 6 a.m., and breakfast sounds optional. Not because you're white-knuckling through some fasting protocol, but because you're actually not hungry. Three weeks ago you were ransacking the pantry by 9 a.m. Now something's shifted. If you've been doing keto for a few weeks and noticing patterns like this, your body's probably making the jump to fat adaptation. It feels nothing like what people expect.

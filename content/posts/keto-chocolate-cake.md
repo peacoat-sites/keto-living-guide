@@ -20,10 +20,10 @@ faqs:
    a: "Refrigerated and covered, it keeps well for 4-5 days. The texture is best on day one or two. If your cake dries out faster than that, add a tablespoon of avocado oil to your next batch or swap sour cream in for any non-fat dairy."
  - q: "Does keto chocolate cake actually kick you out of ketosis?"
    a: "Depends entirely on your portion and your individual response. A well-made slice using allulose or erythritol shouldn't cause a significant blood sugar spike for most people, but everyone responds differently. If you're tracking strictly, measure your specific ingredients and use a macro calculator. And if you have any underlying health conditions, talking to a dietitian or your doctor before making significant dietary changes is always a good call."
-author: "Mark Chen"
-author_slug: "mark-chen"
-author_title: "Keto Research"
-author_bio: "Mark Chen is the byline used at Keto Living Guide for articles on what published research on ketogenic diets does and does not show. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most keto chocolate cake recipes will lie to you. Not maliciously, just optimistically. They'll show you a glossy photo of something that looks like it came out of a bakery, and then you'll follow the instructions exactly and end up with a dense, eggy disc that tastes vaguely of almond flour and disappointment. The classic mistakes are worth knowing about, and some recipes genuinely deliver better results than others.

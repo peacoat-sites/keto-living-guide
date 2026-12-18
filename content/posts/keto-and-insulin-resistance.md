@@ -20,10 +20,10 @@ faqs:
    a: "Testing is useful, especially early on. A continuous glucose monitor (CGM) or a basic glucometer gives you real-time feedback on how specific foods affect your blood sugar. Ketone testing via blood (more accurate) or urine strips helps confirm you're in ketosis. The Keto-Mojo meter tests both blood glucose and ketones from one device and is well-regarded in the keto community. (This site may earn a commission.)"
  - q: "Is keto safe if I'm currently on diabetes medication?"
    a: "This is a non-negotiable one to discuss with your doctor before starting. Keto lowers blood glucose significantly and quickly. If you're taking sulfonylureas or insulin, your dose may need to be reduced almost immediately to avoid hypoglycemia. The diet can be powerful precisely because it works, and that effectiveness can interact with medication in ways that need medical supervision."
-author: "Ryan Park"
-author_slug: "ryan-park"
-author_title: "Keto and Training"
-author_bio: "Ryan Park is the byline used at Keto Living Guide for articles on low-carb eating alongside strength training and endurance exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your fasting insulin just came back at 28 µIU/mL. Normal is under 10. Your blood sugar looks fine on paper, but your body's been quietly working overtime for years, pumping out insulin just to keep glucose in check. That gap between normal blood sugar and sky-high insulin is exactly where insulin resistance lives, and a lot of people spend a decade there before anyone gives them a real explanation.

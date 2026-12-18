@@ -1,44 +1,9 @@
 [
   {
-    "slug": "diana-walsh",
-    "name": "Diana Walsh",
-    "title": "Keto Meal Planning",
-    "specialty": "Keto Meal Planning",
-    "bio": "Diana Walsh is the byline used at Keto Living Guide for articles on practical meal planning, pantry staples and family-friendly low-carb cooking. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "emma-lawson",
-    "name": "Emma Lawson",
-    "title": "Keto Habits",
-    "specialty": "Keto Habits",
-    "bio": "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "jake-torres",
-    "name": "Jake Torres",
-    "title": "Keto Recipes",
-    "specialty": "Keto Recipes",
-    "bio": "Jake Torres is the byline used at Keto Living Guide for articles on keto cooking and recipes, including ingredient swaps and how cooking methods change macros. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "mark-chen",
-    "name": "Mark Chen",
-    "title": "Keto Research",
-    "specialty": "Keto Research",
-    "bio": "Mark Chen is the byline used at Keto Living Guide for articles on what published research on ketogenic diets does and does not show. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "ryan-park",
-    "name": "Ryan Park",
-    "title": "Keto and Training",
-    "specialty": "Keto and Training",
-    "bio": "Ryan Park is the byline used at Keto Living Guide for articles on low-carb eating alongside strength training and endurance exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "sarah-mitchell",
-    "name": "Sarah Mitchell",
-    "title": "Metabolic Health",
-    "specialty": "Metabolic Health",
-    "bio": "Sarah Mitchell is the byline used at Keto Living Guide for articles on the metabolic side of keto: insulin resistance, blood sugar, cholesterol changes and medication questions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
+    "slug": "editorial-team",
+    "name": "Keto Living Guide Editorial Team",
+    "title": "Editorial team",
+    "specialty": "Keto Living Guide",
+    "bio": "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
   }
 ]

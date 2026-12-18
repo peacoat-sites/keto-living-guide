@@ -20,10 +20,10 @@ faqs:
    a: "This is less common but real. A second-wave slump around weeks two to four sometimes hits when your body has burned through glycogen stores but hasn't yet fully upregulated the fat-oxidation enzymes needed to run efficiently on ketones. True fat adaptation takes four to twelve weeks for most people. Keep your electrolytes up, eat enough, and stay patient. Adding in some light-to-moderate exercise can actually speed up fat adaptation by increasing demand for alternative fuel."
  - q: "Will I lose more weight if I have more ketosis symptoms?"
    a: "No, and this is an important misconception to clear up. Symptom intensity doesn't correlate with fat loss or ketone levels. Someone who feels miserable during the transition isn't losing more weight than someone who sails through it. What actually drives fat loss on keto is a sustained caloric deficit, maintained over time, with adequate protein to protect muscle mass. Darker urine strips don't mean faster results either. Focus on food quality, consistency, and total intake tracked with a kitchen scale for accuracy, not on how bad you feel."
-author: "Mark Chen"
-author_slug: "mark-chen"
-author_title: "Keto Research"
-author_bio: "Mark Chen is the byline used at Keto Living Guide for articles on what published research on ketogenic diets does and does not show. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You started eating keto three days ago, and something feels off. Your head is pounding, your mouth tastes like you've been chewing on pennies, and you're somehow both exhausted and weirdly energized at the same time. Before you Google your symptoms in a panic and convince yourself you have a rare metabolic disorder, take a breath. What you're experiencing is almost certainly your body crossing the threshold into ketosis, and most of it is completely normal. Some of it is even a good sign.

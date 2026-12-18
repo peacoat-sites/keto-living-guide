@@ -20,10 +20,10 @@ faqs:
    a: "The most reliable visual cue is color change: the flesh should be opaque about two-thirds of the way up from the bottom when cooking skin-side down. For a more precise check, a food thermometer reading 125°F to 130°F at the thickest part gives you a medium, silky texture. 145°F (the FDA-recommended safe temperature) is technically safe but will be noticeably drier."
  - q: "Can I make keto salmon in the oven instead of a pan?"
    a: "Yes. Bake at 400°F for 12 to 15 minutes depending on thickness. You won't get the crispy skin, but it's more hands-off and the texture holds up better if you're planning to refrigerate leftovers. Finishing with browned butter or cream sauce still works after oven cooking."
-author: "Diana Walsh"
-author_slug: "diana-walsh"
-author_title: "Keto Meal Planning"
-author_bio: "Diana Walsh is the byline used at Keto Living Guide for articles on practical meal planning, pantry staples and family-friendly low-carb cooking. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Salmon might be the single most forgiving fish you can cook on keto, and somehow people still manage to ruin it. Spending $18 on a beautiful wild-caught fillet only to turn it into a gray, chalky disappointment by overcooking it two minutes past done is a common mistake. So before we get to any actual recipe, the one thing that separates good keto salmon from great keto salmon is fat timing.

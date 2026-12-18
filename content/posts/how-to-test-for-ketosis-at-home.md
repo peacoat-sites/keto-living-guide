@@ -20,10 +20,10 @@ faqs:
    a: "Yes. Dehydration concentrates urine, which can make urine strips read artificially high. It can also affect blood testing to a lesser degree. Make sure you're adequately hydrated before testing, and if you're using urine strips, testing first morning urine (which is naturally more concentrated) versus midday urine can produce noticeably different readings."
  - q: "Is there a 'best' time of day to test blood ketones?"
    a: "Fasted morning testing gives you the most consistent baseline for tracking over time. That said, your ketones will be at their natural daily low in the morning, so don't panic if the number seems modest. Late afternoon tends to show higher readings for most people. The key is picking one consistent time rather than comparing a 7am reading to a 4pm reading and drawing conclusions."
-author: "Emma Lawson"
-author_slug: "emma-lawson"
-author_title: "Keto Habits"
-author_bio: "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people test for ketosis at home and walk away more confused than they started. Not because they're doing it wrong, necessarily. Because they're using the wrong tool for what they're actually trying to figure out.

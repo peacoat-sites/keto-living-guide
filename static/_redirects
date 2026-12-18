@@ -1,7 +1,7 @@
 
 # 2026-07-18 structural cleanup 301s
 /author/ /about/ 301
-/dr.-sarah-mitchell/ /sarah-mitchell/ 301
+/dr.-sarah-mitchell/ /editorial-team/ 301
 /keto-food-list/ /foods-allowed-on-keto/ 301
 
 # 2026-07-18 duplicate-topic merges
@@ -71,7 +71,7 @@
 /what-is-keto-diet / 301
 # 2026-12-10: trailing-slash variants (Cloudflare matches the slash exactly)
 /author /about/ 301
-/dr.-sarah-mitchell /sarah-mitchell/ 301
+/dr.-sarah-mitchell /editorial-team/ 301
 /keto-food-list /foods-allowed-on-keto/ 301
 /categories/keto-recipes /categories/recipes/ 301
 /categories/keto-side-effects /categories/health/ 301
@@ -183,3 +183,16 @@
 /keto-at-chipotle / 301
 /keto-ground-beef-recipes/ / 301
 /keto-ground-beef-recipes / 301
+# byline consolidation 2026-12-18
+/diana-walsh/ /editorial-team/ 301
+/diana-walsh /editorial-team/ 301
+/emma-lawson/ /editorial-team/ 301
+/emma-lawson /editorial-team/ 301
+/jake-torres/ /editorial-team/ 301
+/jake-torres /editorial-team/ 301
+/mark-chen/ /editorial-team/ 301
+/mark-chen /editorial-team/ 301
+/ryan-park/ /editorial-team/ 301
+/ryan-park /editorial-team/ 301
+/sarah-mitchell/ /editorial-team/ 301
+/sarah-mitchell /editorial-team/ 301

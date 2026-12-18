@@ -20,10 +20,10 @@ faqs:
    a: "Most of the culprits are sugar alcohols, specifically the ones your body absorbs incompletely. When maltitol, sorbitol, or isomalt reach your large intestine unabsorbed, gut bacteria ferment them and produce gas. Erythritol is the exception among sugar alcohols because it's absorbed almost entirely in the small intestine before it can ferment. Stevia and monk fruit don't cause this issue. If you're bloating after keto sweets, maltitol in the ingredient list is suspect number one."
  - q: "Can I use regular brown sugar substitutes for keto baking?"
    a: "There are some good options. Allulose with a small amount of blackstrap molasses (about half a teaspoon per cup of sweetener) mimics brown sugar's flavor reasonably well with minimal carb impact from the molasses. Several commercial brown sugar substitutes use erythritol or allulose with natural flavoring. Check the label for any maltitol, brown rice syrup, or other high-glycemic fillers, which occasionally appear even in products marketed to keto consumers."
-author: "Emma Lawson"
-author_slug: "emma-lawson"
-author_title: "Keto Habits"
-author_bio: "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've been doing keto for three weeks, you're staying under 20 grams of carbs, and you decide to reward yourself with a "keto brownie" made with a popular sweetener blend you grabbed at the grocery store. Two hours later, you're stalled, bloated, and reading ingredient labels with a flashlight. The sweetener was the problem, and the bag never told you why.

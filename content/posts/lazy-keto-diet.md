@@ -20,10 +20,10 @@ faqs:
    a: "They're not required, but they're useful early on. A pack of urine ketone strips is inexpensive and gives you a rough confirmation that your carb ceiling is working. Blood ketone meters are more accurate but overkill for most people doing lazy keto for general health and weight loss. Use strips for a few weeks to calibrate, then stop if you want."
  - q: "What are the most common reasons lazy keto stops working?"
    a: "Three patterns come up repeatedly. One: carb creep, where portion sizes and hidden carbs slowly push you over your daily limit without you noticing. Two: protein displacement, where you're eating enough protein that your fat intake is relatively low and ketosis is inconsistent. Three: caloric surplus, eating more total food than your body needs even if every choice is low-carb. A three-day food log usually identifies which one is happening."
-author: "Sarah Mitchell"
-author_slug: "sarah-mitchell"
-author_title: "Metabolic Health"
-author_bio: "Sarah Mitchell is the byline used at Keto Living Guide for articles on the metabolic side of keto: insulin resistance, blood sugar, cholesterol changes and medication questions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You've been tracking every gram of food for three weeks. Carbs, fat, protein, fiber, net carbs, calories. Your phone is full of barcode scans and your lunch break disappears into MyFitnessPal. You're doing everything right, and you're exhausted by it. If that sounds familiar, lazy keto exists for a reason, and it works better than most strict-keto advocates want to admit.

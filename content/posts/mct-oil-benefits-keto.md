@@ -20,10 +20,10 @@ faqs:
    a: "Morning is most popular and most effective for cognitive benefits. Taking it with your first meal or in coffee helps you start the day with elevated ketone levels. A mid-day dose can help with the afternoon energy dip some people experience. Avoid taking it close to bedtime for some people it can cause restlessness or GI discomfort overnight."
  - q: "Is MCT oil safe long-term?"
    a: "Current research doesn't flag long-term MCT oil use as harmful for healthy adults. It's been studied for decades in the context of medical nutrition therapy for conditions like epilepsy and malabsorption syndromes. The main thing to watch is calorie density. If you're adding it liberally without adjusting elsewhere, it can contribute to a calorie surplus over time. Used mindfully, it's considered safe and beneficial."
-author: "Emma Lawson"
-author_slug: "emma-lawson"
-author_title: "Keto Habits"
-author_bio: "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Picture this: it's 7 a.m., day four of your keto diet, and you're dragging yourself to the kitchen wondering why you don't feel the mental clarity everyone promised. You've been eating the right foods, keeping carbs under 20 grams, but something still feels off. A lot of people in that exact spot get told to "add MCT oil." But nobody explains *why* it works, how much to use, or what it actually does inside your body. That gap is what this article closes.

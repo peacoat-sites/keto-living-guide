@@ -20,10 +20,10 @@ faqs:
    a: "They add up fast. Nuts feel like a 'free' food, which is why they derail so many keto attempts. An ounce of macadamia nuts is genuinely great at about 2g net carbs. But an ounce of almonds is around 3g, cashews are 8g, and nobody stops at an ounce. Say you eat three handfuls of cashews without measuring: at roughly 8g net carbs per ounce, that is 24g, more than a whole day's budget on strict keto. Pre-portioning into small bags before the week starts is probably the single most practical habit for keeping nut snacking under control. A kitchen scale helps here, especially in the first few months. A simple food scale doesn't have to be expensive and makes portion accuracy much easier. (Disclosure: this sit"
  - q: "Is there a keto snack that's good for long days when I can't refrigerate anything?"
    a: "Meat sticks like Chomps, pork rinds, macadamia nuts, and individually wrapped cheese rounds like BabyBel (they hold a few hours unrefrigerated due to the wax coating) are the most practical. Whisps parmesan crisps are also fully shelf-stable and don't crush easily in a bag. A small 'car kit' of these shelf-stable options is a simple way to avoid convenience store disasters on long days. Keep it stocked and replace the cheese if it has been sitting in a hot car."
-author: "Jake Torres"
-author_slug: "jake-torres"
-author_title: "Keto Recipes"
-author_bio: "Jake Torres is the byline used at Keto Living Guide for articles on keto cooking and recipes, including ingredient swaps and how cooking methods change macros. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A common trap on a low-carb diet is grabbing packaged snacks that seem convenient but fail in two ways: they get boring fast, or they contain hidden carbs that knock you out of ketosis by lunch. The snack aisle is confusing on a low-carb diet because food marketing exploits the language. "Low carb," "sugar free," "keto friendly", all can show up on packaging with 18 grams of net carbs per serving.

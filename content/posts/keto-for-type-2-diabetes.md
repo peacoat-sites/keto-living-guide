@@ -20,10 +20,10 @@ faqs:
    a: "Not necessarily. Protein and fat are naturally satiating, and ketones themselves appear to suppress appetite. Most people eat fewer calories without tracking them, which is one reason keto tends to produce weight loss even without calorie counting. That said, if you're not seeing blood sugar improvements or weight loss after four to six weeks, logging food in an app like Cronometer for a week or two can reveal hidden carbs or calorie surplus. It's a useful diagnostic tool, not a permanent chore."
  - q: "What's the best way to handle eating out on keto with diabetes?"
    a: "Stick to protein and fat, ask for substitutions without shame, and watch for hidden carbs in sauces, marinades, and breading. At most restaurants, a bunless burger with a side salad, grilled fish with vegetables, or a steak with no potato swap is achievable. Tex-Mex spots are tricky because beans and rice are everywhere, but a fajita bowl with meat, guacamole, cheese, and sour cream minus the tortillas and rice works perfectly well. Your glucose meter will quickly teach you which restaurants and which dishes are actually safe for you."
-author: "Diana Walsh"
-author_slug: "diana-walsh"
-author_title: "Keto Meal Planning"
-author_bio: "Diana Walsh is the byline used at Keto Living Guide for articles on practical meal planning, pantry staples and family-friendly low-carb cooking. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your doctor calls with your A1C: 8.4 down to 5.9 in six months. Metformin cut in half. No magic involved. Just metabolic reality.

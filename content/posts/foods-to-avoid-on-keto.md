@@ -18,10 +18,10 @@ faqs:
    a: "This is a persistent myth. The idea is that raw oats have a lower glycemic index than cooked oats. While that's partially true, it doesn't change the carb count. Half a cup of dry rolled oats has about 27 grams of net carbs regardless of whether you cook them or soak them overnight. They won't fit a standard keto approach. If you love the texture and ritual of overnight oats, there are keto-friendly versions made with chia seeds, hemp hearts, and unsweetened coconut flakes that give a similar experience with a fraction of the carbs."
  - q: "What's the deal with 'low-carb' labeled products at the grocery store?"
    a: "Read the label, not the front of the package. 'Low-carb' isn't regulated the way 'organic' or 'gluten-free' is, so manufacturers use it loosely. A product labeled low-carb might still have 15 grams of net carbs per serving, which is a lot if your daily limit is 20. Ingredients to watch out for include maltitol (the sugar alcohol that spikes blood sugar most), wheat flour listed as a minor ingredient, and tapioca starch, which is commonly used in 'keto' tortillas and breads but adds more carbs than it appears to. When in doubt, weigh your portion with a kitchen scale and plug it into a tracking"
-author: "Diana Walsh"
-author_slug: "diana-walsh"
-author_title: "Keto Meal Planning"
-author_bio: "Diana Walsh is the byline used at Keto Living Guide for articles on practical meal planning, pantry staples and family-friendly low-carb cooking. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You followed the meal plan perfectly. Skipped the bread, passed on dessert, even turned down your coworker's birthday cake. But the scale hasn't budged in two weeks. So what's going wrong?

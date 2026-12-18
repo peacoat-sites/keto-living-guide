@@ -20,10 +20,10 @@ faqs:
    a: "The research is genuinely complicated here. Saturated fat in isolation, in metabolically healthy people, doesn't appear to be as inflammatory as older dietary guidelines suggested. But context matters: the same amount of saturated fat in someone with high blood sugar or metabolic syndrome behaves differently. The stronger argument for anti-inflammatory keto is to emphasize monounsaturated fats (olive oil, avocados) and omega-3s rather than treating saturated fat as either villain or hero."
  - q: "Do I need to be in deep ketosis for the anti-inflammatory effects?"
    a: "Probably not. Research on BHB's effects on the NLRP3 inflammasome doesn't suggest you need very high ketone levels. Consistent mild ketosis, which most people achieve at under 50g of net carbs per day, appears to be enough to generate meaningful BHB and capture most of the benefit. Chasing ketone readings of 3.0+ is usually unnecessary and, frankly, hard to sustain."
-author: "Emma Lawson"
-author_slug: "emma-lawson"
-author_title: "Keto Habits"
-author_bio: "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most of what you'll read about keto and inflammation falls into one of two camps: breathless claims that it "cures" autoimmune disease, or dismissive warnings that all that saturated fat will inflame your arteries into oblivion. Both miss the actual picture, which is messier and more conditional than either side admits.

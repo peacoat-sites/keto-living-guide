@@ -20,10 +20,10 @@ faqs:
    a: "Your total daily target stays the same. What changes is the window you have to hit it. If you're eating in a 6-8 hour window, you'll need to be more intentional about including substantial protein in each meal rather than spreading it across 12 hours. This is actually a common reason people under-eat protein on combined keto-IF protocols without realizing it."
  - q: "What about electrolytes? Do higher protein intakes affect them?"
    a: "Indirectly, yes. Higher protein intakes can increase urinary calcium excretion slightly, though the clinical significance of this in healthy individuals eating adequate calcium is debated. On keto specifically, electrolyte management matters regardless of protein level, since carb restriction reduces insulin and increases renal excretion of sodium, magnesium, and potassium. A quality electrolyte supplement is worth using especially in the first few months."
-author: "Jake Torres"
-author_slug: "jake-torres"
-author_title: "Keto Recipes"
-author_bio: "Jake Torres is the byline used at Keto Living Guide for articles on keto cooking and recipes, including ingredient swaps and how cooking methods change macros. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most keto content tells you to keep protein "moderate" and stops there. That single vague word has probably cost more people their results than any other piece of dietary advice online. Some eat too little and lose muscle while the scale barely budges. Others eat more, panic about gluconeogenesis turning their steak into glucose, and cut back for no reason. The research on protein and ketosis is messier than either camp admits, and getting this number right is probably the most underrated lever in a keto diet.

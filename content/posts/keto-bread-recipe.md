@@ -20,10 +20,10 @@ faqs:
    a: "Keep it in an airtight container or zip bag. At room temperature it lasts 2 to 3 days. In the refrigerator it's good for up to a week. For longer storage, slice the entire loaf after it cools, place parchment between slices, and freeze in a sealed bag for up to 3 months. Toast from frozen without thawing first."
  - q: "Is store-bought keto bread actually keto?"
    a: "Some of it is, some of it isn't. Always check the nutrition label and specifically look at net carbs (total carbs minus fiber and sugar alcohols). Some commercial keto breads use wheat gluten or oat fiber, which keeps the net carbs low but may cause issues for people who are sensitive to gluten. If strict ketosis is your goal, homemade gives you full control over every ingredient."
-author: "Jake Torres"
-author_slug: "jake-torres"
-author_title: "Keto Recipes"
-author_bio: "Jake Torres is the byline used at Keto Living Guide for articles on keto cooking and recipes, including ingredient swaps and how cooking methods change macros. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people quit keto within the first two weeks. Ask them why, and you'll hear the same answer over and over: they missed bread. Not pasta. Not cake. Bread. That soft, chewy thing that holds a sandwich together, soaks up soup, makes breakfast feel like breakfast. The thing is, you don't actually have to give it up. A decent keto bread recipe gets you shockingly close to the real thing, and once you nail the technique, you'll stop thinking of this diet as deprivation.

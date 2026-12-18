@@ -20,10 +20,10 @@ faqs:
     a: "Plain hard seltzers like White Claw Natural Lime or Truly Hard Seltzer run about 2g of carbs per can and are generally fine in moderation. The 'lemonade' and 'tea' varieties and anything with added juice can be significantly higher, so check the label rather than assuming."
   - q: "Will alcohol stop my weight loss on keto?"
     a: "It can slow it, yes. Alcohol is metabolized before fat, so fat burning takes a back seat while you're drinking. Regular, heavy drinking on keto will likely stall your progress. Occasional moderate drinking, combined with smart choices about what you're drinking and what you're eating afterward, typically has a small and temporary effect for most people."
-author: "Jake Torres"
-author_slug: "jake-torres"
-author_title: "Keto Recipes"
-author_bio: "Jake Torres is the byline used at Keto Living Guide for articles on keto cooking and recipes, including ingredient swaps and how cooking methods change macros. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Ordering a "vodka soda" doesn't guarantee you get one. Some bartenders add a splash of something sweet, and a few drinks in, you may not notice what's in your glass. Hidden sugar is the most common way a keto streak gets derailed at a bar. Before you order, ask what goes into the drink, and say "soda water, no juice, no syrup."

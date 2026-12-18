@@ -8,10 +8,10 @@ description: "Peanut butter has 16g fat but 20g carbs per serving. Find out if i
 image: "/img/heroes/6659693.jpg"
 categories: ["Is It Keto"]
 tags: ["fats", "net carbs", "snacks"]
-author: "Sarah Mitchell"
-author_slug: "sarah-mitchell"
-author_title: "Metabolic Health"
-author_bio: "Sarah Mitchell is the byline used at Keto Living Guide for articles on the metabolic side of keto: insulin resistance, blood sugar, cholesterol changes and medication questions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "is-peanut-butter-keto-friendly"
 affiliate_disclosure: false
 faqs:

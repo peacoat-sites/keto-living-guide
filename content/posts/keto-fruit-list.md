@@ -20,10 +20,10 @@ faqs:
     a: "Fructose is fructose at the molecular level, whether it comes from fruit or a soda. The difference is that whole fruit comes with fiber, water, and micronutrients that slow absorption and provide nutritional value you don't get from refined sugar. That matters for health generally, but it doesn't mean fruit sugar is metabolically invisible on a ketogenic diet. The fiber matters for net carb calculations, but the fructose still affects liver glycogen. Fruit is a better source of sweetness than candy. It's not a free pass."
   - q: "What's the best fruit to add back first when transitioning off strict keto?"
     a: "Berries first, every time. They have the lowest net carbs, the highest fiber ratio, and strong nutritional value. After berries, stone fruits like peaches and plums are reasonable second choices if portions are controlled. Hold off on grapes, mangoes, and bananas until you're clearly in a maintenance or carb-cycling phase and understand how your body responds to higher carb loads."
-author: "Jake Torres"
-author_slug: "jake-torres"
-author_title: "Keto Recipes"
-author_bio: "Jake Torres is the byline used at Keto Living Guide for articles on keto cooking and recipes, including ingredient swaps and how cooking methods change macros. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You pick up a peach at the farmers market, and for a second you think: *it's fruit, it's natural, it can't be that bad.* Then you get home, look it up, and find out one medium peach has 13 grams of net carbs. On a strict keto diet, that's most of your daily carb budget in a single piece of fruit. Natural doesn't mean low-carb, and this is where a lot of people quietly blow their macros without realizing it.

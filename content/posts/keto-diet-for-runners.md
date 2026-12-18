@@ -20,10 +20,10 @@ faqs:
     a: "Not necessarily. One of the benefits of fat adaptation is that fasted morning runs become much more manageable. Many adapted runners do well training fasted for runs up to an hour. For longer or harder sessions, some calories beforehand (even just MCT oil or a small protein source) may help."
   - q: "Should I track ketones as a runner?"
     a: "It's useful early on to confirm you're actually in ketosis, but I wouldn't obsess over it long-term. Blood ketone meters like the Keto-Mojo are more accurate than urine strips, which become unreliable once you're adapted. After a few months, how your training feels and recovers tells you more than a number on a meter."
-author: "Emma Lawson"
-author_slug: "emma-lawson"
-author_title: "Keto Habits"
-author_bio: "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most runners quit keto within three weeks. Not because keto failed them, but because nobody tells them what the first month actually feels like when you're running on fumes.

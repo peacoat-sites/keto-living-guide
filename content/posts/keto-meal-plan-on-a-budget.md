@@ -20,10 +20,10 @@ faqs:
    a: "No. MCT oil is a supplement, not a requirement. It can help some people feel more satiated and may support mental clarity during the adaptation phase, but it's entirely optional. If you're curious, MCT oil is available in various sizes and a small bottle isn't a huge investment if you want to try it. But plenty of people do keto very effectively without it, and it's definitely one of the first things to cut if you're watching costs."
  - q: "How do I know if I'm in ketosis without buying expensive test strips?"
    a: "The most reliable low-cost signal is how you feel after about two to three weeks of consistent eating below 20 to 30 grams of net carbs per day. Reduced hunger, steadier energy, and the absence of blood sugar swings are practical markers. Urine ketone strips are inexpensive and available at most pharmacies, and while they're not perfectly accurate for established keto dieters (your body becomes more efficient at using ketones over time, so excretion drops), they're useful early on as a rough confirmation. Blood ketone meters are more accurate but cost more. For most people, consistent eating a"
-author: "Diana Walsh"
-author_slug: "diana-walsh"
-author_title: "Keto Meal Planning"
-author_bio: "Diana Walsh is the byline used at Keto Living Guide for articles on practical meal planning, pantry staples and family-friendly low-carb cooking. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've probably seen those beautifully photographed keto meal plans: wild-caught salmon, grass-fed ribeyes, organic avocado everything. And for many people, that first reaction isn't inspiration. It's frustration. Because that costs a fortune, and nobody told you keto was supposed to be a luxury diet. It doesn't have to be. Some of the most metabolically effective keto foods are also some of the cheapest foods in any grocery store. The disconnect between how keto gets marketed and how it can actually be lived is real, and it's worth talking about honestly.

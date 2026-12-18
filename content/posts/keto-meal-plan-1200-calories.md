@@ -20,10 +20,10 @@ faqs:
     a: "More than you might think. On very low calorie diets, getting at least 70-80g of protein per day helps preserve muscle mass. Some research, including work by Donald Layman at the University of Illinois, suggests protein needs are actually higher during weight loss than they are at maintenance. Prioritize protein over fat at 1,200 calories; fat will take care of itself."
   - q: "Do I need MCT oil on a 1,200-calorie keto plan?"
     a: "No. MCT oil can help with ketone production and some people find it useful for mental clarity, but at 100 calories per tablespoon, it's a luxury you may not have room for at this intake level. If you find it genuinely helpful, use it in small amounts (half a tablespoon) and count every drop."
-author: "Emma Lawson"
-author_slug: "emma-lawson"
-author_title: "Keto Habits"
-author_bio: "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 1,200 calories is a number that makes most dietitians wince a little. Not because it's always wrong, but because it gets thrown around so casually, applied to so many different bodies, and paired with approaches that make it much harder than it needs to be. Add keto on top of it, and you've got a combination that can either work really well or leave you exhausted, hungry, and frustrated within two weeks.

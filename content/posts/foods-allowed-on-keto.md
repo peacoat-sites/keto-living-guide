@@ -20,10 +20,10 @@ faqs:
    a: "When you're starting out, yes. Tracking for at least the first two to four weeks builds an accurate mental map of where carbs actually hide. Most people are shocked to discover how quickly small amounts add up. After you've built that intuition, many people transition to more casual tracking. Apps like Cronometer or Carb Manager make this easy. A decent set of meal prep containers paired with a food scale turns tracking into a 5-minute daily habit rather than a burden. (This site may earn a commission on qualifying purchases.)"
  - q: "What are electrolytes, and why do people keep mentioning them?"
    a: "When you cut carbs, your kidneys excrete more sodium, which triggers losses of potassium and magnesium as well. This electrolyte depletion is the main cause of 'keto flu,' the fatigue, headaches, and muscle cramps some people experience in the first one to two weeks. Salting your food generously, eating magnesium-rich foods like spinach and pumpkin seeds, and considering a dedicated keto electrolyte supplement can make the transition dramatically more comfortable. (This site may earn a commission on qualifying purchases.)"
-author: "Ryan Park"
-author_slug: "ryan-park"
-author_title: "Keto and Training"
-author_bio: "Ryan Park is the byline used at Keto Living Guide for articles on low-carb eating alongside strength training and endurance exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people think cutting carbs means chicken breast and iceberg lettuce until they're miserable. Then they find out avocado exists, bacon is allowed, and heavy cream goes in coffee. Suddenly the whole thing looks edible. A well-stocked keto kitchen is actually surprisingly abundant. The problem is nobody tells you where the lines are drawn, so you either stall out or quit after eating one banana and deciding the diet's impossible. Let's fix that with a real breakdown of what you can eat, why it works, and how to actually cook it.

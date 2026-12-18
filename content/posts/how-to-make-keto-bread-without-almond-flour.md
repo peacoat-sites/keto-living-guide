@@ -20,10 +20,10 @@ faqs:
    a: "Because there are no preservatives and the fat content is high, keto bread molds faster than commercial bread. Slice it completely, wrap the slices individually, and freeze them. Pull slices out as needed and toast directly from frozen. This keeps quality high for 2-3 months and eliminates the 'it went green on day three' problem entirely."
  - q: "Is keto bread actually good for weight loss?"
    a: "The research here is genuinely mixed. Replacing conventional bread with keto bread removes most of the carbohydrate load, which helps people stay in ketosis. But keto breads are calorie-dense and easy to overeat, especially when they're good. A slice of coconut flour bread might have 120-150 calories. Track it. It counts."
-author: "Mark Chen"
-author_slug: "mark-chen"
-author_title: "Keto Research"
-author_bio: "Mark Chen is the byline used at Keto Living Guide for articles on what published research on ketogenic diets does and does not show. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Almond flour is not the only option. It just gets treated like one.

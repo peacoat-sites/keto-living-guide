@@ -20,10 +20,10 @@ faqs:
    a: "There's no single number that applies to everyone. A reasonable starting point is half your body weight in ounces daily, more if you're active or in a warm climate. On keto specifically, given the water and electrolyte loss that comes with lower insulin levels, staying well-hydrated and supplementing electrolytes is genuinely more important than on a standard diet. Pale yellow urine is a practical target."
  - q: "Are energy drinks okay on keto?"
    a: "Some are, some aren't. Zero-sugar versions of drinks like Monster or Bang are technically zero carbs, but they often contain high doses of caffeine and other stimulants that may not be appropriate for everyone. The original, full-sugar versions of most energy drinks have 25 to 30 grams of carbs per can. Always check the label. If you're sensitive to stimulants or have any cardiovascular concerns, talking to your doctor before relying on energy drinks daily is a reasonable precaution."
-author: "Emma Lawson"
-author_slug: "emma-lawson"
-author_title: "Keto Habits"
-author_bio: "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're standing in front of the drink fridge at a gas station, keto-committed, and suddenly everything looks suspicious. The sparkling water might have "natural flavors." The zero-sugar sports drink has ingredients you can't pronounce. The black coffee is safe, obviously, but you already had three cups today. I've heard this moment described by clients more times than I can count, and it reveals something most keto guides skip: drinks can silently wreck your carb count until they actually do.

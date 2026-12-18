@@ -20,10 +20,10 @@ faqs:
    a: "Bunless is the most common swap, but there are others. Lettuce wraps at chains that offer them (Five Guys, In-N-Out 'Protein Style') work well. Ordering bowls instead of wraps or tacos at places like Chipotle, Qdoba, or Taco Bell is often cleaner than trying to pick the filling out of a tortilla. Swapping fries for a side salad, where available, is another easy one that most chains accommodate."
  - q: "Are diet sodas safe on keto?"
    a: "Diet sodas have zero carbs, so they won't technically raise your carb count. The research on whether artificial sweeteners affect ketosis directly is genuinely mixed, with some small studies suggesting they may affect insulin response and some showing no meaningful impact. If diet soda helps you stay off regular soda, it's probably a net positive. If you're aiming for optimal metabolic health, unsweetened sparkling water or plain iced tea is the cleaner choice."
-author: "Diana Walsh"
-author_slug: "diana-walsh"
-author_title: "Keto Meal Planning"
-author_bio: "Diana Walsh is the byline used at Keto Living Guide for articles on practical meal planning, pantry staples and family-friendly low-carb cooking. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You're stuck on the highway, forty minutes from home, blood sugar crashing, and the only exits for the next ten miles are a McDonald's and a Taco Bell. If you've been doing keto for more than a week, you've probably lived this exact moment. And if your first instinct was "I'm just going to ruin it today," I want to challenge that directly. Fast food on keto isn't the dietary minefield most people assume it is. The menus have changed, the customization options are real, and with about sixty seconds of mental prep, you can walk out of almost any drive-through without torching your macros.

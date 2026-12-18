@@ -20,10 +20,10 @@ faqs:
    a: "Triglycerides typically respond within 6 to 12 weeks. HDL changes tend to be slower, sometimes taking 3 to 6 months to fully reflect a dietary shift. LDL can fluctuate early in keto as fat mobilization increases, so testing in the first 4 to 6 weeks may not give you a stable picture. If you're making dietary adjustments, give it 8 to 12 weeks before retesting."
  - q: "Can I take MCT oil if I have high cholesterol?"
    a: "MCT oil (medium-chain triglycerides) appears to have a more neutral effect on LDL than long-chain saturated fats like those in butter or coconut oil, though it's not a cholesterol-lowering agent. Some research suggests MCTs may modestly raise HDL. If you're using it, moderate amounts (1 to 2 tablespoons daily) are typical starting doses. If your lipids are already a concern, it's worth mentioning to your doctor. A quality MCT oil like Bulletproof Brain Octane or similar products may be easier on digestion than cheaper alternatives. (This site may earn a commission on qualifying purchases.)"
-author: "Emma Lawson"
-author_slug: "emma-lawson"
-author_title: "Keto Habits"
-author_bio: "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A lipid panel showing total cholesterol up 30 points after starting keto can trigger concern, especially if a doctor recommends stopping the diet. That puts you in a tough spot: trust the online enthusiasm, or heed the medical warning. Before panicking, it helps to understand what's actually happening with your cholesterol markers.

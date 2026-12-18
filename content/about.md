@@ -11,16 +11,9 @@ layout: "about-page"
 
 Keto Living Guide explains the ketogenic diet and low-carb eating: how it works, what to eat, how to set macros, and what published research says about keto for specific health goals.
 
-## Who writes here
+## Who writes here
 
-Articles are published under pen names, each covering one part of the site:
-
-- **[Diana Walsh](/diana-walsh/)**: practical meal planning, pantry staples and family-friendly low-carb cooking
-- **[Emma Lawson](/emma-lawson/)**: the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going
-- **[Jake Torres](/jake-torres/)**: keto cooking and recipes, including ingredient swaps and how cooking methods change macros
-- **[Mark Chen](/mark-chen/)**: what published research on ketogenic diets does and does not show
-- **[Ryan Park](/ryan-park/)**: low-carb eating alongside strength training and endurance exercise
-- **[Sarah Mitchell](/sarah-mitchell/)**: the metabolic side of keto: insulin resistance, blood sugar, cholesterol changes and medication questions
+Every article is published under one byline, the Keto Living Guide Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
 ## How we work
 

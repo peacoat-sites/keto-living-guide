@@ -7,10 +7,10 @@ description: "Two major 2026 studies reach opposite conclusions on keto and hear
 image: "/img/heroes/5340270.jpg"
 categories: ["trending"]
 tags: ["heart health", "health conditions"]
-author: "Emma Lawson"
-author_slug: "emma-lawson"
-author_title: "Keto Habits"
-author_bio: "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "keto-and-heart-health-what-two-conflicting-2026-studies-actually-show"
 affiliate_disclosure: false
 lastmod: 2026-07-08

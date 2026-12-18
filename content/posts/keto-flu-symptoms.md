@@ -20,10 +20,10 @@ faqs:
    a: "Not necessarily in supplement form, but you'll need more electrolytes than the average person indefinitely, because the kidneys continue excreting more sodium on a low-insulin diet. Most people who are fully fat-adapted find they can meet their needs through food, such as salting liberally, eating avocados and leafy greens, and drinking broth regularly, without relying on supplements. During hot weather or heavy exercise, the equation shifts and supplementation becomes useful again."
  - q: "Is keto flu worse the second time you do keto?"
    a: "It can be, if you had a full return to high-carb eating between attempts. Your body has to go through the glycogen depletion and electrolyte flush again from scratch. The good news is that many people report their second transition is faster than their first, possibly because they know what to expect and handle electrolytes better from day one."
-author: "Jake Torres"
-author_slug: "jake-torres"
-author_title: "Keto Recipes"
-author_bio: "Jake Torres is the byline used at Keto Living Guide for articles on keto cooking and recipes, including ingredient swaps and how cooking methods change macros. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Keto flu symptoms include headache, fatigue, brain fog, irritability, muscle cramps, nausea, and dizziness, caused by the body losing water and electrolytes (sodium, potassium, magnesium) as it switches from burning glucose to burning fat.** It is not a contagious illness, and it lasts 3 to 10 days. A fever is not keto flu, and anyone with a heart condition or severe heart palpitations should talk to a doctor before continuing.

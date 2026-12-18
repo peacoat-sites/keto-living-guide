@@ -20,10 +20,10 @@ faqs:
    a: "If your budget allows, grass-fed beef does have a better omega-3 to omega-6 ratio and some differences in micronutrient content. But conventional meat is not going to derail your keto results. I'd rather see someone eating conventional chicken thighs consistently than buying grass-fed beef twice a month and filling the gaps with processed keto snacks. Don't let perfect be the enemy of good here."
  - q: "How do I handle shopping for the rest of the family who isn't doing keto?"
    a: "This is genuinely one of the harder practical challenges, and I won't minimize it. The most useful approach is building meals around a keto-friendly protein and vegetable base, then adding a carb side (rice, bread, pasta) separately for the non-keto members. That way you're cooking one meal, not two. Keep your keto staples clearly identified so they don't disappear into family snacking. When everyone's eating from the same pot of protein and vegetables, the friction goes down considerably."
-author: "Emma Lawson"
-author_slug: "emma-lawson"
-author_title: "Keto Habits"
-author_bio: "Emma Lawson is the byline used at Keto Living Guide for articles on the habit side of low-carb eating: the first weeks, eating out, social situations and keeping it going. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **A keto grocery list is a shopping list built around naturally low-carb whole foods: proteins, fats and oils, low-carb vegetables, and full-fat dairy.** Keto typically means staying under 20 to 50 grams of net carbs per day, so the list favors fatty meats, eggs, avocados, leafy greens, and cheese while skipping potatoes, corn, and beets. Packaged keto products are optional, not the foundation.

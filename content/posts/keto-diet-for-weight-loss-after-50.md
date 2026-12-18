@@ -8,10 +8,10 @@ description: "Learn how the ketogenic diet helps women and men over 50 lose weig
 image: "/img/heroes/8507670.jpg"
 categories: ["Weight Loss"]
 tags: ["weight loss", "ketosis", "health conditions"]
-author: "Ryan Park"
-author_slug: "ryan-park"
-author_title: "Keto and Training"
-author_bio: "Ryan Park is the byline used at Keto Living Guide for articles on low-carb eating alongside strength training and endurance exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Keto Living Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "keto-diet-for-weight-loss-after-50"
 affiliate_disclosure: false
 faqs:
