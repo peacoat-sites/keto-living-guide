@@ -178,3 +178,8 @@
 # 2026-12-16: old URLs still requested (GA4 404 report)
 /keto-cauliflower-recipes/ / 301
 /keto-cauliflower-recipes / 301
+# auto 2026-12-18: old URLs still requested (GA4 404 report)
+/keto-at-chipotle/ / 301
+/keto-at-chipotle / 301
+/keto-ground-beef-recipes/ / 301
+/keto-ground-beef-recipes / 301
