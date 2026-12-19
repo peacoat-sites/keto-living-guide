@@ -1,5 +1,5 @@
 ---
-title: "The Complete Keto Vegetables Guide: What To Eat"
+title: "The Complete Keto Vegetables Guide: What to Eat"
 date: 2026-05-22T08:53:31.671993+00:00
 googlebot_noindex: true
 draft: false

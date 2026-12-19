@@ -1,5 +1,5 @@
 ---
-title: "30% Weight Loss on Keto: Long-Term Health Effects Explained"
+title: "Long-Term Effects of the Keto Diet: What the Research Shows"
 date: 2026-08-02T14:11:35.044039+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
