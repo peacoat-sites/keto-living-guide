@@ -1,9 +1,9 @@
 ---
-title: "What Is Keto Flu? Causes, Symptoms, and How Long It Lasts"
+title: "Keto Flu Symptoms, Causes, and How Long It Lasts"
 date: 2026-06-01T15:34:56.142176+00:00
 googlebot_noindex: true
 draft: false
-description: "Keto flu is a temporary set of symptoms after cutting carbs, driven mainly by electrolyte loss. Learn the symptoms, timeline, and how to ease them."
+description: "Keto flu symptoms include headache, fatigue, brain fog, cramps and irritability after cutting carbs. See the timeline, causes and how to ease them."
 image: "/img/heroes/7641422.jpg"
 categories: ["basics"]
 tags: ["keto flu", "side effects", "electrolytes"]
@@ -20,6 +20,8 @@ faqs:
    a: "Yes, typically. Every time you return to ketosis after a significant carbohydrate load, your body runs through the glycogen depletion and electrolyte shift again. The second or third time is often shorter and less severe since you know exactly what to do, but it's not free. This is one reason that planned carb cycling, rather than accidental cheating, makes the reentry less disruptive."
  - q: "Can keto flu affect your sleep?"
    a: "It can, and the mechanism is interesting. Carbohydrates support serotonin and melatonin synthesis, so people sometimes sleep worse in the first week or two on keto. Magnesium supplementation helps. So does keeping carb restriction to earlier in the day if you're doing carb cycling, or ensuring adequate calorie intake overall. Sleep disruption typically normalizes by weeks 2-3."
+ - q: "What are the symptoms of keto flu?"
+   a: "Common keto flu symptoms are headache, fatigue, brain fog, trouble concentrating, irritability, muscle cramps, nausea, and constipation or loose stools. Some people also get strong carb cravings. Not everyone gets all of them, and severity varies. Symptoms typically peak around days 3 through 5, and the acute ones often lift by days 6 through 10. Severe symptoms such as chest palpitations, vomiting or confusion need medical evaluation."
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"

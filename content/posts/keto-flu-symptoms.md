@@ -2,7 +2,7 @@
 title: "Keto Flu Symptoms List, Causes, and How to Ease Them"
 date: 2026-05-26T06:18:33.492742+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Keto flu symptoms include headache, fatigue, brain fog, cramps, nausea, caused by lost water and electrolytes. Learn how long it lasts and how to ease it."
 image: "/img/heroes/6285326.jpg"
 categories: ["basics"]
@@ -26,7 +26,7 @@ author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
-**Keto flu symptoms include headache, fatigue, brain fog, irritability, muscle cramps, nausea, and dizziness, caused by the body losing water and electrolytes (sodium, potassium, magnesium) as it switches from burning glucose to burning fat.** It is not a contagious illness, and it lasts 3 to 10 days. A fever is not keto flu, and anyone with a heart condition or severe heart palpitations should talk to a doctor before continuing.
+**Keto flu symptoms include headache, fatigue, brain fog, irritability, muscle cramps, nausea, and dizziness, caused by the body losing water and electrolytes (sodium, potassium, magnesium) as it switches from burning glucose to burning fat.** It is not a contagious illness, and it lasts 3 to 10 days. A fever is not [keto flu](/what-is-the-keto-flu-and-how-long-does-it-last/), and anyone with a heart condition or severe heart palpitations should talk to a doctor before continuing.
 
 This article covers the common and less obvious symptoms, how long they last, and how to ease them with electrolytes, enough fat, hydration, and rest. It also compares keto flu with carb withdrawal and actual illness, and lists common mistakes to avoid.
 

@@ -126,7 +126,7 @@ The slow-ramp protocol in the table above exists for exactly this reason. Starti
 
 A few other practical tips: never take MCT oil on an empty stomach in the beginning. Always have it with food until you know your tolerance. MCT powder is generally better tolerated than liquid for people with sensitive stomachs, because the powdered form is bound to a carrier (usually acacia fiber or tapioca starch) that slows absorption slightly.
 
-You can read more about managing early keto side effects, including the adjustment period that overlaps with MCT introduction, in the article on [keto flu symptoms](/keto-flu-symptoms/).
+You can read more about managing early keto side effects, including the adjustment period that overlaps with MCT introduction, in the article on [keto flu symptoms](/what-is-the-keto-flu-and-how-long-does-it-last/).
 
 MCT oil earns its place in a serious keto toolkit because it does specific, measurable things: it raises ketones, sharpens focus, reduces hunger, and smooths the transition into fat adaptation. Start small, build slowly, choose a quality C8-forward product, and pair it with a solid foundation of [keto-approved foods](/foods-allowed-on-keto/). That combination is where the real results come from.
 
