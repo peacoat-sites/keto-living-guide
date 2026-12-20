@@ -50,7 +50,7 @@ A more practical approach:
 1. **Hold steady for two weeks after reaching your goal weight.** Don't change anything yet. Let your weight stabilize and confirm you're actually at maintenance, not still losing.
 2. **Add 10g net carbs per week** from whole food sources, mostly non-starchy vegetables, legumes, or small amounts of whole grains if you're moving toward a less strict low-carb approach.
 3. **Weigh yourself under consistent conditions** each morning (same time, same state). What you're watching for isn't daily fluctuation (expect 1-3 lbs of normal variation) but a consistent upward trend over two to three weeks.
-4. **Stop increasing when you see drift**, hold at that level for two weeks, and confirm it stabilizes. That number is approximately your maintenance threshold.
+4. **Stop increasing when you see drift:** Hold at that level for two weeks, and confirm it stabilizes. That number is approximately your maintenance threshold.
 5. **Document it.** People forget. A note in your phone with "stable at ~65g net carbs on these foods" saves a lot of confusion six months later.
 
 A common mistake at step 2: adding carbs through processed foods or high-glycemic sources. That tends to drive appetite and doesn't give you clean information about your actual threshold. Test with predictable, whole-food carbs first.

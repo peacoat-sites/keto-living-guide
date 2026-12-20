@@ -74,7 +74,7 @@ Here's a concrete two-hour session I've walked clients through. Not aspirational
 
 1. **Preheat the oven to 425°F.** Get it hot before anything else.
 2. **Season and arrange the chicken thighs** on a sheet pan with olive oil, salt, garlic powder, and whatever seasoning you like. Slide them in.
-3. **While chicken starts cooking**, boil your eggs. Six to eight minutes for slightly jammy yolks, twelve for fully set. Pop them in cold water.
+3. **While chicken starts cooking:** Boil your eggs. Six to eight minutes for slightly jammy yolks, twelve for fully set. Pop them in cold water.
 4. **Chop broccoli and cauliflower** into florets. Toss with olive oil and salt. After the chicken has been in for about 15 minutes, add the vegetable pan to the oven.
 5. **Brown your ground beef or sausage** in a skillet. Season it well. This is 10 minutes of actual attention.
 6. **Make one sauce or dressing** if you're not buying pre-made. Lemon-tahini takes three minutes: tahini, lemon juice, garlic, water to thin, salt.

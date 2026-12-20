@@ -61,7 +61,7 @@ Here's a take some people push back on: I think **straight table salt in water**
 
 For magnesium specifically, I prefer **magnesium glycinate** over magnesium oxide or citrate. Oxide is poorly absorbed. Citrate works but can cause loose stools if you overshoot the dose. Glycinate is well-tolerated and actually crosses into the tissue effectively. Doctor's Best makes a solid magnesium glycinate supplement that's widely available and affordable. Take 200-400 mg before bed.
 
-**Potassium chloride**, sold as NoSalt or Nu-Salt at most grocery stores, is another option worth knowing about. A quarter teaspoon delivers roughly 650 mg of potassium for pennies. Some people don't love the taste, but mixed into food or a savory drink, it's barely noticeable. I use it in my own cooking now regularly.
+**Potassium chloride:** Sold as NoSalt or Nu-Salt at most grocery stores, is another option worth knowing about. A quarter teaspoon delivers roughly 650 mg of potassium for pennies. Some people don't love the taste, but mixed into food or a savory drink, it's barely noticeable. I use it in my own cooking now regularly.
 
 ## Things to Watch Out For
 
