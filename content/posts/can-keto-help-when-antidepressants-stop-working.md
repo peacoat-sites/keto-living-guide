@@ -18,7 +18,7 @@ A new [clinical trial](/keto-as-anorexia-nervosa-therapy-what-a-new-clinical-tri
 
 In February 2026, JAMA Psychiatry published a randomized clinical trial out of Oxford University that tested a ketogenic diet against a plant-based control diet in 88 adults with treatment-resistant depression. The keto group showed a 10.5-point improvement on a 27-point depression scale over six weeks. The plant-based group improved too, by 8.3 points. That's a real but modest difference, and lead researcher Min Gao concluded the results "suggest ketogenic diets may be effective as an adjunctive treatment for treatment-resistant depression." A concurrent systematic review and meta-analysis published in JAMA Psychiatry in January 2026, from researchers at St. Michael's Hospital and the University of Toronto, pulled data across 10 randomized controlled trials and found a significant association between ketogenic eating and reduced depressive symptoms, with a standardized mean difference of -0.48. That's a small-to-medium effect. Not nothing. Not a cure.
 
-What surprised me was how quickly a JAMA Psychiatry correspondence in July 2026 pushed back, scrutinizing both the Oxford trial's effect size and its methodology. The scientific community is not letting this one slide into the mainstream quietly.
+A JAMA Psychiatry correspondence in July 2026 pushed back quickly, scrutinizing both the Oxford trial's effect size and its methodology. The scientific community is not letting this one slide into the mainstream quietly.
 
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">The Oxford RCT showed a 10.5-point vs. 8.3-point depression scale improvement: keto beat plant-based, but modestly.</li><li style="margin:5px 0">A 10-RCT meta-analysis found keto linked to reduced depressive symptoms (SMD -0.48), strongest when ketosis was verified.</li><li style="margin:5px 0">The meta-analysis found no consistent anxiety benefit; larger trials are still needed.</li><li style="margin:5px 0">Benefits appear strongest as an add-on to medication, not a replacement for it.</li><li style="margin:5px 0">JAMA correspondence published July 2026 is still actively debating the trial's clinical meaning.</li></ul></div>
@@ -32,7 +32,7 @@ The Oxford trial was notable for keeping participants on their existing psychiat
 
 ## What the Numbers Actually Show
 
-I'll be honest: the effect sizes here are real but not enormous, and the head-to-head comparison is worth seeing clearly.
+The effect sizes here are real but not enormous, and the head-to-head comparison is worth seeing clearly.
 
 | Measure | Keto Group | Plant-Based Control |
 |---|---|---|

@@ -55,7 +55,7 @@ The water bath question is where I'll acknowledge real nuance: it's not strictly
 | Erythritol (powdered) | Yes, when chilled | Baking where grittiness is less noticeable | Lower cost |
 | Monk Fruit + Erythritol blend | Minimal | Cold desserts, acceptable alternative | ~$10-12/container |
 
-Almond flour crust is fine. It's the default for most keto baking, and it's genuinely decent. But I want to be honest: a straight almond flour crust can be a little soft and prone to crumbling once refrigerated, especially if you cut it while it's still cold from the fridge.
+Almond flour crust is fine. It's the default for most keto baking, and it's genuinely decent. But a straight almond flour crust can be a little soft and prone to crumbling once refrigerated, especially if it is cut while still cold from the fridge.
 
 A better option is a 50/50 blend of almond flour and finely ground pecans (or walnuts), with butter and a small amount of erythritol. The nut mixture creates a slightly more cohesive crust that holds a cleaner slice. The carb count is similar.
 

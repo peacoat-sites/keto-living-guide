@@ -79,7 +79,7 @@ One thing to know that nobody mentions: don't use potassium chloride substitutes
 
 ## Timing, Dosage, and the Part Everyone Gets Wrong
 
-Here's what I tell people who are just starting keto: front-load your electrolytes in the first two weeks. This is the window when sodium loss is most aggressive and when keto flu hits hardest. During this phase, most people doing strict keto (under 20g net carbs) need somewhere in the range of 3,000-5,000mg of sodium per day from all sources, which is meaningfully higher than standard public health guidelines. This always makes people nervous. I understand why. But this guidance comes from the low-carbohydrate clinical research community, not from the supplement industry, and the reasoning is solid.
+People just starting keto should front-load their electrolytes in the first two weeks. This is the window when sodium loss is most aggressive and when keto flu hits hardest. During this phase, most people doing strict keto (under 20g net carbs) need somewhere in the range of 3,000-5,000mg of sodium per day from all sources, which is meaningfully higher than standard public health guidelines. This always makes people nervous, and that is understandable. But this guidance comes from the low-carbohydrate clinical research community, not from the supplement industry, and the reasoning is solid.
 
 After the initial adaptation phase (roughly weeks three and four), most people find they can dial back. This is individual. Some people, especially those who exercise heavily or sweat a lot, continue needing aggressive sodium supplementation indefinitely.
 

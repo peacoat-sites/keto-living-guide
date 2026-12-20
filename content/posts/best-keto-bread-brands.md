@@ -83,7 +83,7 @@ Consider someone managing Type 2 diabetes who uses keto for blood sugar control 
 
 ## What About Baking Your Own?
 
-I want to be honest here: homemade keto bread is usually better. A loaf made with blanched almond flour (something like Anthony's or Bob's Red Mill), psyllium husk powder, and eggs has a cleaner ingredient list and you control exactly what goes in it.
+Homemade keto bread is usually better. A loaf made with blanched almond flour (something like Anthony's or Bob's Red Mill), psyllium husk powder, and eggs has a cleaner ingredient list and offers full control over exactly what goes in it.
 
 The problem is consistency and time. Keto bread baking has a learning curve, and psyllium husk varies in behavior between brands (the purple-tinted loaf of doom is a real phenomenon if you use the wrong one). If you enjoy baking and you have the time, **The Ketogenic Bible** and Maria Emmerich's bread recipes are genuinely good resources. If you don't, commercial options have gotten good enough that I don't feel like I'm compromising by recommending them.
 

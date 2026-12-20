@@ -19,7 +19,7 @@ Picture this: you've been on semaglutide for four months, you've lost 22 pounds,
 
 That just changed, a little.
 
-On June 12, 2026, the MDPI Journal of Personalized Medicine published what appears to be the first peer-reviewed case series to formally examine pairing a whole-food ketogenic diet with low-dose semaglutide in a supervised clinical setting. Seven adults, BMIs ranging from 25.6 to 47.2, followed a six-month program combining the two approaches under clinician oversight, with semaglutide capped at 1.0 mg per week. It's a small study, and I'll be honest about what that means. But it arrives at exactly the right moment, because the keto-plus-GLP-1 question has become one of the loudest conversations in weight-loss medicine right now, and the gap between patient curiosity and clinical evidence has been enormous.
+On June 12, 2026, the MDPI Journal of Personalized Medicine published what appears to be the first peer-reviewed case series to formally examine pairing a whole-food ketogenic diet with low-dose semaglutide in a supervised clinical setting. Seven adults, BMIs ranging from 25.6 to 47.2, followed a six-month program combining the two approaches under clinician oversight, with semaglutide capped at 1.0 mg per week. It's a small study, and that matters when interpreting the results. But it arrives at exactly the right moment, because the keto-plus-GLP-1 question has become one of the loudest conversations in weight-loss medicine right now, and the gap between patient curiosity and clinical evidence has been enormous.
 
 ## Why This Combination Makes Theoretical Sense
 

@@ -76,7 +76,7 @@ The small carb addition is controversial in strict keto circles, but it's worth 
 
 ## What Normalizes, and What Doesn't
 
-Most of the physiological disruption resolves by weeks four to six. Your liver gets better at ketogenesis, blood glucose becomes more stable overnight, and cortisol counter-regulation calms down. The REM reduction documented in short-term studies appears to normalize in most people after full keto-adaptation, though I'll be honest, the long-term data here is thin. We don't have a lot of well-controlled studies following keto dieters' sleep past eight weeks.
+Most of the physiological disruption resolves by weeks four to six. Your liver gets better at ketogenesis, blood glucose becomes more stable overnight, and cortisol counter-regulation calms down. The REM reduction documented in short-term studies appears to normalize in most people after full keto-adaptation, though the long-term data here is thin. We don't have a lot of well-controlled studies following keto dieters' sleep past eight weeks.
 
 If you're still sleeping poorly at six weeks, keto may be surfacing an underlying condition like subclinical hypothyroidism that was masked by your previous higher-carb diet. Keto can surface underlying conditions. If you're eight weeks in and still struggling, don't simply add more MCT oil and hope for the best. Talk to someone who can order bloodwork.
 

@@ -29,8 +29,6 @@ lastmod: 2026-11-16T16:00:00Z
 
 Urine ketone strips cost about $10 for 50 of them. That's not the problem. The problem is that millions of people are using them as their primary feedback tool on keto, and by the third or fourth week, those strips are quietly lying to them. Not maliciously. Just biochemically.
 
-Let me explain what's actually happening.
-
 ## What the Strip Is Actually Measuring
 
 Urine ketone strips detect acetoacetate, one of the three ketone bodies your body produces. The other two are beta-hydroxybutyrate (BHB) and acetone. BHB is the dominant ketone in the blood during established ketosis, often representing 70-80% of circulating ketones. Acetoacetate, the one the strip reads, is a precursor. Your body converts acetoacetate into BHB as ketosis deepens.
