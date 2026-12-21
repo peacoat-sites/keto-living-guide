@@ -93,7 +93,7 @@ What can go wrong: you reintroduce two things together, or you eat a lot more fi
 
 People with irritable bowel syndrome often react to polyols, which are part of the low-FODMAP framework; a gastroenterologist or registered dietitian can guide a proper elimination. Anyone with existing cardiovascular disease should talk to their doctor about erythritol. People with phenylketonuria must avoid aspartame entirely. Pregnant people and children should follow their clinician's advice on intake.
 
-My stance: for most healthy adults, a moderate amount of stevia, monk fruit, or aspartame is unlikely to be the thing wrecking your gut, and I'd sooner see someone use those than relapse into sugar. If you're drinking several sucralose or saccharin products daily and have unexplained bloating or erratic glucose, cut back and see what changes. Water, sparkling water, tea, and coffee need no sweetener management at all.
+For most healthy adults, a moderate amount of stevia, monk fruit, or aspartame is unlikely to be the thing wrecking your gut, and using those is preferable to relapsing into sugar. If you're drinking several sucralose or saccharin products daily and have unexplained bloating or erratic glucose, cut back and see what changes. Water, sparkling water, tea, and coffee need no sweetener management at all.
 
 If you're tracking intake alongside everything else, the [keto macro tracker](/keto-macro-tracker/) can help you log what you eat and spot patterns, though you'll need to note sweeteners yourself.
 

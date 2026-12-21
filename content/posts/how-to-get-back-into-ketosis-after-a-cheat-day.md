@@ -26,7 +26,7 @@ faqs:
     a: "A blood ketone meter is the only reliable method. Target above 0.5 mmol/L, ideally tested in the morning before eating. Urine strips can work as a rough check but are unreliable once you're adapted, because your body gets more efficient at using ketones and excretes fewer of them. Don't test right after taking MCT oil or exogenous ketones; wait at least a few hours for a clean reading."
 ---
 
-Most people think a cheat day sets them back a week. That belief often leads to guilt, then a second cheat day, then a third, because "well, I already blew it." The physiology is actually more forgiving than the keto community tends to let on, and there are specific things you can do in the 24-48 hours after a carb-heavy meal that genuinely speed the return to fat-burning. Not magic. Not broscience. Just stuff that works, with a few caveats.
+Most people think a cheat day sets them back a week. That belief often leads to guilt, then a second cheat day, then a third, because "well, I already blew it." The physiology is actually more forgiving than the keto community tends to let on, and there are specific things you can do in the 24-48 hours after a carb-heavy meal that speed the return to fat-burning. Not magic. Not broscience. Just stuff that works, with a few caveats.
 
 Let's be honest: the internet version of this topic is mostly noise. You'll find people telling you to do a 72-hour fast, or chug MCT oil, or take exogenous ketones, and the evidence behind a lot of that is thinner than they admit. The research on glycogen repletion and ketone production shows the timeline varies a lot between individuals, and few of the popular "re-entry tricks" have been tested in controlled settings. Some of them probably help at the margins. Some are probably placebo. This article sorts out which is which, as best the evidence allows.
 
@@ -50,7 +50,7 @@ Here's the plan to follow the morning after a big holiday dinner like Thanksgivi
 
 **2. Skip breakfast if you can tolerate it.** A 14-16 hour overnight fast (your last cheat meal was dinner, you skip breakfast, you eat a keto lunch) is probably the most practical and evidence-adjacent thing you can do. You're not extending the glycogen depletion phase artificially; you're just not interrupting it. There is no strong randomized trial data for this specific scenario, but the mechanistic logic holds up: without incoming carbs, glycogen keeps draining and ketone production can resume sooner. If you feel shaky or get a headache, eat a keto meal and move on.
 
-**3. Get in some exercise.** This is the one I'd prioritize over almost everything else. A 45-60 minute moderate-intensity workout (a brisk walk plus some resistance training, or a zone 2 bike ride) burns through glycogen meaningfully. You don't need to punish yourself with a two-hour session; that's not useful and may be counterproductive if you're already stressed.
+**3. Get in some exercise.** This is the step to prioritize over almost everything else. A 45-60 minute moderate-intensity workout (a brisk walk plus some resistance training, or a zone 2 bike ride) burns through glycogen meaningfully. A two-hour punishing session is not needed; that's not useful and may be counterproductive for someone who is already stressed.
 
 **4. Eat clean keto for the next 24-48 hours.** No sneaky carbs. No "just a few crackers." Hit your fat targets, moderate protein, carbs under 20g net. Electrolytes matter here too, because you'll lose sodium and potassium quickly as you drop water weight from glycogen.
 
@@ -58,7 +58,7 @@ Here's the plan to follow the morning after a big holiday dinner like Thanksgivi
 
 ## How Long Will It Actually Take?
 
-This is where I want to give you real numbers instead of vague reassurance.
+This is where real numbers matter more than vague reassurance.
 
 | Your Situation | Expected Re-entry Timeline | Notes |
 |---|---|---|
@@ -73,7 +73,7 @@ These numbers are rough estimates based on the published literature on glycogen 
 
 ## On Exogenous Ketones: A Blunt Assessment
 
-Products like HVMN Ketone-IQ (currently around $30-40 for a small bottle) or various beta-hydroxybutyrate (BHB) salt powders will raise your blood ketone reading. They will not make you burn fat faster. This distinction matters, and I think the marketing around these products is genuinely misleading.
+Products like HVMN Ketone-IQ (currently around $30-40 for a small bottle) or various beta-hydroxybutyrate (BHB) salt powders will raise your blood ketone reading. They will not make you burn fat faster. This distinction matters, and the marketing around these products is misleading.
 
 Exogenous ketones give your body a fuel source without requiring you to deplete glycogen first. So you can have elevated blood ketones and full glycogen stores simultaneously. Your body is not in the same metabolic state as dietary ketosis. If you're using a blood meter to confirm re-entry and you've also taken exogenous ketones in the last few hours, that reading is not reliable.
 
@@ -87,7 +87,7 @@ Medium-chain triglycerides (MCTs) do get converted to ketones faster than other 
 
 Practically: adding 1-2 tablespoons of MCT oil to your first keto meals post-cheat is a reasonable, low-risk move. It's not going to cut your re-entry time in half. It might help at the margins, and it also helps some people manage hunger during the first 24 hours.
 
-What I'd skip: elaborate MCT "protocols" involving 6+ tablespoons a day. That's a digestive disaster for most people, and the marginal benefit isn't worth the discomfort. Start with one tablespoon if you're new to MCT oil. The GI effects are real.
+What to skip: elaborate MCT "protocols" involving 6+ tablespoons a day. That's a digestive disaster for most people, and the marginal benefit isn't worth the discomfort. Start with one tablespoon if new to MCT oil. The GI effects are real.
 
 ## Sources
 

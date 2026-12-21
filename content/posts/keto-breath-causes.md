@@ -49,7 +49,7 @@ Breath intensity isn't uniform. A few factors push it higher:
 
 **Ketone production rate.** If you're producing ketones faster than your cells are using them, you have excess circulating. New keto dieters often overproduce relative to utilization because their cells aren't yet efficient at running on fat. Keto-adaptation (typically 4-8 weeks for most people, though the research here is honestly variable) narrows that gap.
 
-**Protein intake.** This one gets missed constantly. Gluconeogenesis, the process by which your liver converts amino acids to glucose, can produce acetone as a byproduct when protein intake is very high. If you're eating 200g of protein daily and wondering why your breath is still sharp at week ten, that's where I'd look first.
+**Protein intake.** This one gets missed constantly. Gluconeogenesis, the process by which your liver converts amino acids to glucose, can produce acetone as a byproduct when protein intake is very high. If you're eating 200g of protein daily and wondering why your breath is still sharp at week ten, that's the first place to look.
 
 **Dehydration.** Low water intake concentrates acetone in your exhaled breath. It also concentrates everything else in your body, which creates a second layer of odor from concentrated urine compounds that can show up in breath. Staying at 2-3 liters of water daily can help reduce keto breath noticeably.
 

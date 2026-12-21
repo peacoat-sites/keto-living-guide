@@ -27,7 +27,7 @@ faqs:
     a: "Most people see performance dip for 4–8 weeks during adaptation, with partial or full recovery by weeks 10–12. Don't judge your keto lifting experiment at week three. That's the trough, not the baseline."
 ---
 
-Most articles about building muscle on keto spend 800 words hyping the diet and about two paragraphs on the part that actually matters: protein, training load, and calorie surplus. Let me fix that.
+Most articles about building muscle on keto spend 800 words hyping the diet and about two paragraphs on the part that actually matters: protein, training load, and calorie surplus. This guide fixes that.
 
 The short version is that yes, you can build meaningful muscle on a ketogenic diet. But it's harder than on a higher-carb approach, the margin for error is smaller, and the people telling you keto is "superior for muscle gain" are selling something. The research is more nuanced than the influencer version suggests.
 
@@ -47,7 +47,7 @@ High protein on strict keto can theoretically disrupt ketosis through gluconeoge
 
 ## Calories: You Still Need a Surplus
 
-This one gets glossed over constantly in keto muscle content, and I find it mildly maddening.
+This one gets glossed over constantly in keto muscle content.
 
 Building muscle requires energy. Consistently. A caloric deficit optimized for fat loss is almost always going to compromise muscle gain unless you're a true beginner or returning after a long layoff. Body recomposition (losing fat while gaining muscle simultaneously) happens, but it's slow, it mostly happens in people new to lifting or coming back from injury, and betting your 6-month training block on it is usually a mistake.
 
@@ -61,7 +61,7 @@ Targeted keto (small carb doses around workouts) and cyclical keto (carb refeeds
 
 A 2020 study in the *Journal of the International Society of Sports Nutrition* found that athletes doing cyclical keto with carbohydrate refeeds maintained performance better and gained slightly more lean mass than those on strict keto, though fat loss was comparable. The difference wasn't dramatic, but it was consistent.
 
-If you're dogmatically committed to staying in ketosis 24/7 for therapeutic or metabolic reasons, that's your call and I respect it. If you're just doing keto because you feel good on it and you want to maximize muscle gains, targeted or cyclical keto is worth considering.
+If you're dogmatically committed to staying in ketosis 24/7 for therapeutic or metabolic reasons, that's a valid personal choice. If you're just doing keto because you feel good on it and you want to maximize muscle gains, targeted or cyclical keto is worth considering.
 
 The practical version of targeted keto: 25–50g of fast carbs (white rice, dextrose, fruit) 30–60 minutes pre-workout. You'll likely drop out of ketosis temporarily and return within 4–8 hours for most people. Training performance tends to improve noticeably. To test it fairly, keep your program the same, use targeted carbs for 3–4 weeks, and compare your top sets and total reps on the main lifts against the weeks before. If your numbers stay flat, go back to strict keto.
 

@@ -45,15 +45,15 @@ Decide in advance how strict you're being tonight. A 20g net carb day, or more l
 
 A 2019 analysis published in the *Journal of the Academy of Nutrition and Dietetics* found that restaurant portions of popular dishes contained, on average, about 18% more calories than listed, and carbohydrate counts were among the most variable macros. Sauces are batch-made, portions are inconsistent, and the kitchen is not measuring out your teriyaki glaze with a food scale.
 
-Practically, I assume restaurant carb counts run higher than listed. If the menu says 12g of carbs for a sauce, I budget 15-18g. This isn't paranoia. It's just margin.
+Practically, restaurant carb counts are best assumed to run higher than listed. If the menu says 12g of carbs for a sauce, budgeting 15-18g is safer. This isn't paranoia. It's just margin.
 
 Those numbers assume you've ordered correctly. Get a sauce you didn't ask about, or trust that "no croutons" actually happened, and you could easily add 10-20g.
 
 ## The Practical Ordering Playbook
 
-This is where most articles give you a generic "ask for no bun!" tip. You already know that. Let me go deeper.
+This is where most articles give you a generic "ask for no bun!" tip. You already know that. The details go deeper.
 
-**Steakhouses** are genuinely the easiest. A ribeye or New York strip with a side of sauteed spinach or asparagus, no sauce or sauce on the side, gets you under 10g net carbs almost every time. The one thing people miss: compound butters on steaks often contain honey or brown sugar. Ask. Sounds fussy but takes four seconds.
+**Steakhouses** are the easiest. A ribeye or New York strip with a side of sauteed spinach or asparagus, no sauce or sauce on the side, gets you under 10g net carbs almost every time. The one thing people miss: compound butters on steaks often contain honey or brown sugar. Ask. Sounds fussy but takes four seconds.
 
 **Mexican** is trickier than people think but more workable than they fear. A fajita plate with the proteins, peppers, and onions but no tortillas, no rice, no beans, and you ask for a side of guacamole and sour cream. That's a solid meal. The problem: fajita marinades frequently contain sugar or citrus-juice blends that spike carbs. The quantities are usually small, so most people can let this go, but if you're very sensitive, ask how the meat is marinated. Avoid the chips-and-salsa breadbasket situation entirely by asking them to skip it when you sit down.
 
@@ -90,7 +90,7 @@ Result: Most clients who try this report it works fine. You might end up with a 
 
 Scenario two: you've been eating out four nights a week for work travel, and you feel like you're constantly guessing.
 
-Action: Carry a small backup with you. I recommend keeping something like a bag of macadamia nuts, a few [Chomps beef sticks](https://www.amazon.com/s?k=chomps+beef+sticks&tag=contentportfo-20), or a couple of individually wrapped cheese portions in your bag or laptop case. When dinner runs late or the restaurant is a disaster, you can eat enough to make a sensible choice rather than a starving one.
+Action: Carry a small backup. Good options include a bag of macadamia nuts, a few [Chomps beef sticks](https://www.amazon.com/s?k=chomps+beef+sticks&tag=contentportfo-20), or a couple of individually wrapped cheese portions kept in a bag or laptop case. When dinner runs late or the restaurant is a disaster, eating enough makes for a sensible choice rather than a starving one.
 
 Result: Clients who do this consistently report fewer "blown nights" and less all-or-nothing thinking about restaurant meals.
 

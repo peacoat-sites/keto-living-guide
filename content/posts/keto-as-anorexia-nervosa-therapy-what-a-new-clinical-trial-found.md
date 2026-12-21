@@ -14,7 +14,7 @@ slug: "keto-as-anorexia-nervosa-therapy-what-a-new-clinical-trial-found"
 affiliate_disclosure: false
 lastmod: 2026-11-16T16:00:00Z
 ---
-If you follow the keto world at all, you've probably seen the headlines this week. A peer-reviewed trial just found that a ketogenic diet significantly reduced core symptoms of anorexia nervosa in adult women, with 72% of completers scoring in a "recovered or normal" range by the end of the intervention. The reaction in clinical nutrition circles has been, to put it mildly, a lot. Anorexia nervosa is one of the most treatment-resistant psychiatric conditions we know of, and it carries the highest mortality rate of any eating disorder. The idea that a high-fat diet, of all things, could move the needle is genuinely surprising, and it deserves a careful look rather than either breathless enthusiasm or reflexive dismissal.
+If you follow the keto world at all, you've probably seen the headlines this week. A peer-reviewed trial just found that a ketogenic diet significantly reduced core symptoms of anorexia nervosa in adult women, with 72% of completers scoring in a "recovered or normal" range by the end of the intervention. The reaction in clinical nutrition circles has been, to put it mildly, a lot. Anorexia nervosa is one of the most treatment-resistant psychiatric conditions known, and it carries the highest mortality rate of any eating disorder. The idea that a high-fat diet, of all things, could move the needle is surprising, and it deserves a careful look rather than either breathless enthusiasm or reflexive dismissal.
 
 ## What the Trial Actually Did (and Didn't Do)
 
@@ -46,13 +46,13 @@ The metabolic effects of ketosis extend beyond weight loss. Many people report c
 
 ## The Counterintuitive Part Deserves Honest Attention
 
-What most people don't realize, especially those outside clinical eating disorder work, is how few effective treatments actually exist for anorexia nervosa. Cognitive behavioral therapy helps some patients. Medication has limited evidence. Family-based treatment works reasonably well in adolescents but is harder to implement in adults. The treatment landscape is genuinely thin. So when a small feasibility trial shows a p-value below 0.001 and a 72% recovery-range response rate, clinicians pay attention even with all the caveats about sample size and study design.
+What most people don't realize, especially those outside clinical eating disorder work, is how few effective treatments actually exist for anorexia nervosa. Cognitive behavioral therapy helps some patients. Medication has limited evidence. Family-based treatment works reasonably well in adolescents but is harder to implement in adults. The treatment landscape is thin. So when a small feasibility trial shows a p-value below 0.001 and a 72% recovery-range response rate, clinicians pay attention even with all the caveats about sample size and study design.
 
 The counterintuitive tension here is real, though. Prescribing a diet to someone with a restrictive eating disorder, even a high-fat, weight-maintaining one, raises legitimate clinical concerns. Food rules are often central to the disorder. Adding a new set of macronutrient targets could, in some patients, reinforce rigid food thinking rather than challenge it. The trial authors acknowledge this, and it's one reason the follow-up study involves more structured clinical settings where patients are monitored closely. This is not something to try at home with a macro calculator and a YouTube video.
 
 ## What This Means for Clinicians and Patients Right Now
 
-If you or someone you know is currently in treatment for anorexia nervosa, this trial is not actionable yet. What it is: a genuinely promising research direction that may eventually expand the treatment toolkit for a condition that desperately needs more options. The appropriate response is curiosity, not a dietary change made outside of supervised clinical care.
+If you or someone you know is currently in treatment for anorexia nervosa, this trial is not actionable yet. What it is: a promising research direction that may eventually expand the treatment toolkit for a condition that desperately needs more options. The appropriate response is curiosity, not a dietary change made outside of supervised clinical care.
 
 For dietitians and clinicians following this research, a few things stand out. The weight-maintenance framing of the ketogenic intervention is critical and should be central to any future clinical implementation. The population selected, adults with BMI above 17.5 and the capacity to engage in outpatient treatment, was relatively stable. Applying this outside those parameters would be a significant clinical leap that the current evidence doesn't support. And as with all ketogenic dietary therapy in clinical populations, medical supervision isn't optional. It's the entire point.
 

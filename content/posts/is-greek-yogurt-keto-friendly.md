@@ -25,7 +25,7 @@ faqs:
     a: "This concern gets overstated. The idea that protein converts to glucose at high enough rates to disrupt ketosis in healthy people eating normal protein amounts isn't well-supported. For most people, 15-20g of protein from a single Greek yogurt serving doesn't present a ketosis problem. If you want to check whether your overall protein intake makes sense for your goals, the keto macro calculator can help you set a reasonable target."
 ---
 
-Greek yogurt sits in a genuinely gray zone on keto, and the answer depends almost entirely on which type you buy and how much you eat. Plain, full-fat Greek yogurt can fit into a ketogenic diet in moderate portions. Flavored varieties, low-fat options, and anything with fruit on the bottom almost certainly blow your carb budget before lunch. The details matter here more than the headline.
+Greek yogurt sits in a gray zone on keto, and the answer depends almost entirely on which type you buy and how much you eat. Plain, full-fat Greek yogurt can fit into a ketogenic diet in moderate portions. Flavored varieties, low-fat options, and anything with fruit on the bottom almost certainly blow your carb budget before lunch. The details matter here more than the headline.
 
 The core issue is lactose. Greek yogurt is strained, which removes a significant amount of whey and reduces the carb content compared to regular yogurt, but lactose doesn't disappear entirely. A typical 5.3 oz (150g) serving of plain full-fat Greek yogurt from a mainstream brand like Fage or Chobani comes in around 5-7 grams of net carbs. That's workable for many people on keto, especially those running a liberal low-carb approach (under 50g net [carbs per day](/keto-carbs-per-day-limit/)) rather than strict therapeutic ketosis (under 20g). It is not a "free food," though, and treating it as one is a common mistake.
 
@@ -62,7 +62,7 @@ Greek yogurt earns its place in a few specific scenarios. It's a reasonable base
 
 The protein content is legitimately useful. At 15-20g of protein per serving, full-fat Greek yogurt competes well with other keto protein sources like eggs or cottage cheese, without requiring any cooking. For anyone on keto who finds themselves under-eating protein (which matters for muscle retention, satiety, and metabolic rate), it's a convenient option.
 
-What it doesn't do is function as a fat source in any meaningful keto sense. Even the 5% fat version delivers only 7-8g of fat per serving. That's not nothing, but if you're targeting 130-160g of fat per day on a typical 2,000-calorie keto setup, Greek yogurt isn't moving that needle much. Pair it with something genuinely fatty if you're using it as a meal.
+What it doesn't do is function as a fat source in any meaningful keto sense. Even the 5% fat version delivers only 7-8g of fat per serving. That's not nothing, but if you're targeting 130-160g of fat per day on a typical 2,000-calorie keto setup, Greek yogurt isn't moving that needle much. Pair it with something fatty if you're using it as a meal.
 
 ## The Keto-Specific Products Worth Knowing
 

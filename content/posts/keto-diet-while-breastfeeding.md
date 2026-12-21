@@ -31,15 +31,13 @@ Starting strict keto in the early postpartum weeks can hit a wall that has nothi
 
 That pattern is why careful guidance on this topic matters so much for new mothers. Because the question isn't really "can I do keto while breastfeeding?" The real question is what version of low-carb is actually safe, what the research supports versus what the keto community just assumes, and where the risks are that nobody talks about.
 
-Let me give you the honest picture.
-
 ---
 
 ## What the Research Actually Shows (and Where It Gets Murky)
 
 Breast milk composition is remarkably resilient. Your body will prioritize the baby. Even on a low-calorie or restricted diet, the fat content and protein content of your milk stay relatively stable. That's the good news, and it's real.
 
-What's less settled is the carbohydrate question. Human milk naturally contains lactose, and your body synthesizes that lactose from glucose. Theoretically, severe carbohydrate restriction could affect milk volume, though the evidence here is genuinely mixed. Individual tolerance varies widely. Some people breastfeed comfortably on 50 grams of net carbs per day, while others see a supply dip at anything under 100 grams.
+What's less settled is the carbohydrate question. Human milk naturally contains lactose, and your body synthesizes that lactose from glucose. Theoretically, severe carbohydrate restriction could affect milk volume, though the evidence here is mixed. Individual tolerance varies widely. Some people breastfeed comfortably on 50 grams of net carbs per day, while others see a supply dip at anything under 100 grams.
 
 Solid clinical research is lacking on [strict ketogenic diet](/is-keto-safe-long-term/)s (under 20-30g carbs/day) in exclusively breastfeeding women over an extended period. Most studies look at weight loss broadly in postpartum women or at ketogenic diets in non-lactating adults. The specific overlap is thin. Anyone telling you the data is conclusive either way is overselling what we have.
 
@@ -55,7 +53,7 @@ There are documented case reports, including one published in the journal *Diabe
 
 Symptoms to take seriously: nausea, vomiting, rapid breathing, confusion, and extreme fatigue that feels different from ordinary new-mom tired. If you experience those together, that's a call your doctor or an ER visit. Not a "wait and see."
 
-I want to be careful not to catastrophize here because for the vast majority of women, this won't happen. But it's the risk that most keto blogs completely skip over, and you deserve to know it exists.
+It is important not to catastrophize here, because for the vast majority of women, this won't happen. But it's the risk that most keto blogs completely skip over, and readers deserve to know it exists.
 
 ---
 
@@ -71,7 +69,7 @@ The current practical position, as of July 2026 and consistent with what most la
 
 Here is a practical framework for breastfeeding women who want to reduce carbs postpartum:
 
-**Start higher than you think you need to.** A ceiling of 100-130g net carbs per day is genuinely low-carb and will produce meaningful metabolic benefits for most people. You don't need to be at 20g to lose weight. You need to be in a modest deficit with good protein and fat.
+**Start higher than you think you need to.** A ceiling of 100-130g net carbs per day is low-carb and will produce meaningful metabolic benefits for most people. You don't need to be at 20g to lose weight. You need to be in a modest deficit with good protein and fat.
 
 **Protein is the priority.** Breastfeeding women need approximately 1.7-1.8g of protein per kilogram of body weight daily, which is higher than standard recommendations. This naturally shifts the macros toward what looks like a low-carb, high-protein diet anyway.
 
@@ -81,7 +79,7 @@ Here is a practical framework for breastfeeding women who want to reduce carbs p
 
 The solution wasn't to quit low-carb. It was to eat more. Aim for at least 1,800-2,000 calories, and some women need more depending on body size and output.
 
-**Electrolytes matter more than usual.** The increased fluid demands of breastfeeding, combined with the diuretic effect of low-carb eating, can tank your sodium, potassium, and magnesium fast. Fatigue and headaches during breastfeeding on low-carb are often blamed on sleep deprivation when electrolyte depletion is at least partly responsible. A good electrolyte supplement without sugar (I like LMNT for convenience, though you can DIY it cheaper with No-Salt and table salt) can make a real difference. (The site may earn a small commission on purchases through links here.)
+**Electrolytes matter more than usual.** The increased fluid demands of breastfeeding, combined with the diuretic effect of low-carb eating, can tank your sodium, potassium, and magnesium fast. Fatigue and headaches during breastfeeding on low-carb are often blamed on sleep deprivation when electrolyte depletion is at least partly responsible. A good electrolyte supplement without sugar (LMNT is a convenient option, though you can DIY it cheaper with No-Salt and table salt) can make a real difference. (The site may earn a small commission on purchases through links here.)
 
 ---
 

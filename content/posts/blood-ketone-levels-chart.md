@@ -44,13 +44,13 @@ Here's the framework most clinicians and researchers use:
 
 **3.0 to 5.0 mmol/L:** High nutritional ketosis. This shows up during extended fasting, heavy exercise, or very strict dietary restriction. It's safe, but not necessarily better than 1.5 to 3.0 for most people doing this for weight loss or metabolic health.
 
-**Above 5.0 mmol/L:** Still safe in non-diabetic individuals, but it warrants attention. Prolonged fasting or extreme carb restriction can push numbers this high. I'd consult your doctor if you're consistently reading above 5 without an intentional protocol reason.
+**Above 5.0 mmol/L:** Still safe in non-diabetic individuals, but it warrants attention. Prolonged fasting or extreme carb restriction can push numbers this high. Consulting a doctor is advisable if readings are consistently above 5 without an intentional protocol reason.
 
 **Above 10 mmol/L, especially combined with high blood glucose:** This is diabetic ketoacidosis territory, a serious medical emergency. To be clear: this essentially can't happen in a person with a functioning pancreas. Nutritional ketosis and DKA are physiologically distinct. People confuse them constantly, including some physicians who should know better. If you're a type 1 diabetic or have unclear pancreatic function, get proper medical supervision. Full stop.
 
 ## Why "Optimal" Is More Personal Than the Chart Suggests
 
-I want to push back on the idea that you need to hit 1.5 to 3.0 mmol/L to get results. That range comes largely from research on therapeutic ketosis, particularly for neurological applications like epilepsy and Alzheimer's risk reduction. For general weight loss and metabolic improvement? The evidence that higher is meaningfully better is actually thin.
+The idea that 1.5 to 3.0 mmol/L is needed to get results deserves some pushback. That range comes largely from research on therapeutic ketosis, particularly for neurological applications like epilepsy and Alzheimer's risk reduction. For general weight loss and metabolic improvement? The evidence that higher is meaningfully better is actually thin.
 
 Someone might be losing weight steadily and feeling great at 0.7 mmol/L, while another person stalls at 2.4 mmol/L because they're [overeating fat-heavy foods](/best-fats-on-keto/) and ignoring calories. The ketone number tells you you're in ketosis. It doesn't tell you your body composition is changing, that your inflammation is down, or that you're actually eating in a deficit.
 

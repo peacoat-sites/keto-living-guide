@@ -23,7 +23,7 @@ On June 12, 2026, the MDPI Journal of Personalized Medicine published what appea
 
 ## Why This Combination Makes Theoretical Sense
 
-Here's the problem that researchers are trying to solve. GLP-1 drugs like semaglutide are genuinely effective at reducing body weight, but up to 40% of the weight lost on these medications can come from lean body mass, not fat. Muscle loss at that scale isn't just an aesthetic concern. It affects metabolic rate, insulin sensitivity, physical function, and your ability to maintain any weight loss long-term. It's one of the more underreported downsides of the GLP-1 boom, and it's worth raising with your prescriber before you start, along with a plan for protein intake and strength training.
+Here's the problem that researchers are trying to solve. GLP-1 drugs like semaglutide are effective at reducing body weight, but up to 40% of the weight lost on these medications can come from lean body mass, not fat. Muscle loss at that scale isn't just an aesthetic concern. It affects metabolic rate, insulin sensitivity, physical function, and your ability to maintain any weight loss long-term. It's one of the more underreported downsides of the GLP-1 boom, and it's worth raising with your prescriber before you start, along with a plan for protein intake and strength training.
 
 The ketogenic diet, independently, has demonstrated some capacity to promote fat oxidation and may help preserve lean tissue during caloric restriction, partly through its effects on ketone production and protein metabolism. The theoretical logic for combining them is therefore straightforward: if keto can shift the body toward burning fat more selectively while semaglutide reduces appetite and caloric intake, the combination might produce better body composition outcomes than either approach alone. The June 2026 case series was built around exactly this hypothesis.
 
@@ -31,7 +31,7 @@ What's also interesting is the timing relative to GLP-1 discontinuation. STEP 1 
 
 ## What the Case Series Actually Found (and Didn't)
 
-Seven participants is not enough to draw sweeping conclusions, and I want to be clear about that upfront. Case series exist to establish feasibility and generate hypotheses. They don't prove causation, they can't be generalized across populations, and they don't replace randomized controlled trials. Anyone trying to sell you certainty based on this study is selling you something else.
+Seven participants is not enough to draw sweeping conclusions, and that needs to be clear upfront. Case series exist to establish feasibility and generate hypotheses. They don't prove causation, they can't be generalized across populations, and they don't replace randomized controlled trials. Anyone trying to sell you certainty based on this study is selling you something else.
 
 That said, the study matters because it's the first to formally document this combination in a supervised clinical context and report on what happened. The fact that the researchers chose whole-food keto, not processed low-carb products or meal replacement programs, is notable. It suggests they were trying to isolate the dietary pattern itself rather than a commercial protocol.
 
@@ -39,7 +39,7 @@ For context on where formal research is headed, a pilot clinical trial by INQUIS
 
 ## The Practical Risks Worth Knowing
 
-Keto and semaglutide each carry their own side-effect profiles. Together, there are a few things that genuinely warrant attention before you try this on your own.
+Keto and semaglutide each carry their own side-effect profiles. Together, there are a few things that warrant attention before you try this on your own.
 
 | Concern | Keto alone | Semaglutide alone | Combined (theoretical) |
 |---|---|---|---|
@@ -57,7 +57,7 @@ Protein intake also deserves specific attention. If your appetite is suppressed 
 
 The keto market was valued at $13.2 billion in 2025 and is projected to reach $20.7 billion by 2033, with GLP-1 drug adoption now identified as one of the drivers of demand for keto-compatible foods and supplements. That's an industry observation worth holding with some skepticism. When a $13 billion market finds a new adjacent market in GLP-1 users, marketing follows fast.
 
-Industry analysts flagged the GLP-1 and low-carb intersection as one of five defining metabolic health trends in 2026, with "metabolic flexibility," not permanent ketosis, emerging as the actual goal for people cycling on and off GLP-1 medications. That framing feels more honest than a lot of what I see marketed. Most people aren't going to be on semaglutide forever, and most people won't maintain strict keto indefinitely. The question is whether the combination builds better metabolic habits and body composition during the window when it's in use, and whether those habits hold when one or both are discontinued.
+Industry analysts flagged the GLP-1 and low-carb intersection as one of five defining metabolic health trends in 2026, with "metabolic flexibility," not permanent ketosis, emerging as the actual goal for people cycling on and off GLP-1 medications. That framing is more honest than a lot of what gets marketed. Most people aren't going to be on semaglutide forever, and most people won't maintain strict keto indefinitely. The question is whether the combination builds better metabolic habits and body composition during the window when it's in use, and whether those habits hold when one or both are discontinued.
 
 The honest answer, right now, is that the research is promising enough to justify serious clinical attention but far too early to guide individual decisions without professional support. The June 2026 case series, the INQUIS trial, and the comparative data on post-GLP-1 outcomes are collectively building a picture, not completing one.
 

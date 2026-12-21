@@ -39,7 +39,7 @@ During weight loss, you're running a caloric deficit while keeping carbs low eno
 
 Your caloric needs are now lower than they were before you lost weight, because a smaller body burns fewer calories. This is well-documented and not controversial. What catches people off guard is that the amount you need to eat to *maintain* is often noticeably less than what they were eating at their previous weight. So "going back to how I ate before" doesn't work, even on a keto framework.
 
-The carbohydrate piece is more individual. Some people stay comfortably in nutritional ketosis at 50g [net carbs](/net-carbs-vs-total-carbs/) per day; others find they can go to 80-100g without weight regain, especially with consistent exercise. The only way to find your personal ceiling is to test it systematically, which I'll walk through below.
+The carbohydrate piece is more individual. Some people stay comfortably in nutritional ketosis at 50g [net carbs](/net-carbs-vs-total-carbs/) per day; others find they can go to 80-100g without weight regain, especially with consistent exercise. The only way to find a personal ceiling is to test it systematically, as outlined below.
 
 ## Finding Your Carb Threshold
 

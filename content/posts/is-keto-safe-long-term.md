@@ -15,7 +15,7 @@ faqs:
  - q: "Can you do keto forever, or do you need to cycle off?"
    a: "There's no evidence that you must cycle off, but there's also no evidence that staying in ketosis indefinitely is necessary for the metabolic benefits. Some people do it for life and thrive. Others do better cycling between strict keto and a broader low-carb approach. This really comes down to individual response, goals, and honestly, whether it's working psychologically as much as physiologically."
  - q: "Does keto damage your heart long-term?"
-   a: "The answer is genuinely complicated. Most standard markers (triglycerides, HDL, blood pressure, fasting glucose) tend to improve. The concern is around LDL, particularly in lean hyper-responders. If your LDL is elevated on keto, don't dismiss it because 'keto LDL is different.' Get an ApoB test and talk to a cardiologist who understands low-carb diets."
+   a: "The answer is complicated. Most standard markers (triglycerides, HDL, blood pressure, fasting glucose) tend to improve. The concern is around LDL, particularly in lean hyper-responders. If your LDL is elevated on keto, don't dismiss it because 'keto LDL is different.' Get an ApoB test and talk to a cardiologist who understands low-carb diets."
  - q: "Will keto cause nutrient deficiencies over time?"
    a: "It can, if you're not paying attention. The most common shortfalls on a low-carb diet are magnesium, potassium, vitamin D, and B vitamins, especially if you're not eating much organ meat or fortified foods. Eating a wide variety of non-starchy vegetables, fatty fish, and whole-food sources covers most of this. A magnesium glycinate supplement, which typically runs around $15-20 a month, is a common choice for long-term keto eaters, but check the dose with your doctor or pharmacist, particularly if you have kidney disease or take regular medications."
  - q: "Is keto safe long-term for women specifically?"
@@ -61,11 +61,11 @@ That gap matters.
 
 Kidney stones. This shows up in the research often enough that anyone with a stone history should treat it as a real flag. High-fat diets increase urinary calcium and uric acid, which raises stone risk for susceptible people. It's not inevitable, but it's real. If you've had a kidney stone before, talk to your doctor before going long-term keto. End of story.
 
-Bone density gets murkier. Some studies suggest ketogenic diets may affect bone mineral density over time, possibly through calcium absorption or through the acidity load of high protein. The research is genuinely mixed. I wouldn't say it's proven, but it's worth monitoring, especially for women over 40.
+Bone density gets murkier. Some studies suggest ketogenic diets may affect bone mineral density over time, possibly through calcium absorption or through the acidity load of high protein. The research is mixed. It is not proven, but it is worth monitoring, especially for women over 40.
 
 Cholesterol response is where things get personal. Most people on keto see triglycerides drop and HDL rise, which looks good. But roughly 5-10% of people are what researchers call "lean mass hyper-responders": their LDL can skyrocket into the 300s. Dave Feldman and Nick Norwitz have been researching this phenotype specifically. If you're in that group, "keto is fine for cholesterol" doesn't apply to you, and you need close monitoring.
 
-Electrolytes are underrated. Chronic low-grade depletion of sodium, potassium, and magnesium is probably the most common reason people feel terrible after the initial keto honeymoon wears off. And feeling terrible leads to quitting. Consistent electrolyte tracking can resolve years of fatigue, muscle cramps, and brain fog. Something like [LMNT](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20) or [Redmond Re-Lyte](https://www.amazon.com/s?k=Redmond+Re-Lyte+electrolytes&tag=contentportfo-20) runs about $30-45 a month and is genuinely worth it. *(This site may earn a commission on purchases made through these links.)*
+Electrolytes are underrated. Chronic low-grade depletion of sodium, potassium, and magnesium is probably the most common reason people feel terrible after the initial keto honeymoon wears off. And feeling terrible leads to quitting. Consistent electrolyte tracking can resolve years of fatigue, muscle cramps, and brain fog. Something like [LMNT](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20) or [Redmond Re-Lyte](https://www.amazon.com/s?k=Redmond+Re-Lyte+electrolytes&tag=contentportfo-20) runs about $30-45 a month and is worth it. *(This site may earn a commission on purchases made through these links.)*
 
 ---
 
@@ -73,11 +73,11 @@ Electrolytes are underrated. Chronic low-grade depletion of sodium, potassium, a
 
 Here's the pattern that matters most: the biggest long-term risk of keto isn't metabolic. It's restriction fatigue.
 
-Keto is one of the most restrictive dietary patterns with mainstream adoption. And restriction, held rigidly over years, tends to produce one of two outcomes: you become extremely good at it and genuinely prefer eating that way, or you eventually blow past your limits and rebound hard. The second scenario is common: someone maintains keto strictly for 18 months, loses 50 pounds, hits a frustrating stall, then deviates at a social event and never fully recovers their momentum.
+Keto is one of the most restrictive dietary patterns with mainstream adoption. And restriction, held rigidly over years, tends to produce one of two outcomes: you become extremely good at it and prefer eating that way, or you eventually blow past your limits and rebound hard. The second scenario is common: someone maintains keto strictly for 18 months, loses 50 pounds, hits a frustrating stall, then deviates at a social event and never fully recovers their momentum.
 
 That's not a character flaw. That's just psychology.
 
-This is why I tell people considering keto long-term to honestly ask themselves whether they're doing it because it feels sustainable or because the results feel worth the effort. Both are valid. But they lead to different strategies. If it's the latter, you might want to cycle out periodically, or move toward a more relaxed low-carb approach (under 100g of carbs per day) once you've hit your goals.
+This is why people considering keto long-term are encouraged to honestly ask themselves whether they're doing it because it feels sustainable or because the results feel worth the effort. Both are valid. But they lead to different strategies. If it's the latter, cycling out periodically might make sense, or moving toward a more relaxed low-carb approach (under 100g of carbs per day) once the goals have been reached.
 
 ---
 
@@ -97,7 +97,7 @@ Fiber. This is the biggest nutritional gap in long-term keto eating. Many people
 
 If you're doing this thoughtfully, with real food, actual monitoring, and a doctor who's willing to engage with what you're doing, the evidence supports keto as a viable long-term approach for many people. The risks are real but manageable. The ones that aren't manageable are usually the ones people don't bother to look for.
 
-Get the bloodwork. Eat the vegetables. And don't let anyone, including me, make you feel certain about something the science is still working out.
+Get the bloodwork. Eat the vegetables. And don't let anyone, including this article, make you feel certain about something the science is still working out.
 
 *Photo: [Jess Loiterton](https://www.pexels.com/@jess-vide) via Pexels*
 

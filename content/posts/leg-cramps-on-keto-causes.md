@@ -18,7 +18,7 @@ faqs:
   - q: "Why do my leg cramps only happen at night on keto?"
     a: "Nighttime cramps typically point to magnesium deficiency specifically. Muscle relaxation during sleep depends on adequate magnesium, and levels tend to dip their lowest overnight. Taking 300-400mg magnesium glycinate 30-60 minutes before bed is the most direct intervention to try first."
   - q: "Can I get enough electrolytes from food alone on keto without supplements?"
-    a: "Potassium is the hardest to hit through food alone since most high-potassium foods (bananas, beans, potatoes) are off the table. Aggressive salting plus avocado, salmon, and dark leafy greens will get many people to adequate sodium and potassium, but it requires deliberate planning. Magnesium from food is genuinely difficult at therapeutic doses for someone who's already deficient."
+    a: "Potassium is the hardest to hit through food alone since most high-potassium foods (bananas, beans, potatoes) are off the table. Aggressive salting plus avocado, salmon, and dark leafy greens will get many people to adequate sodium and potassium, but it requires deliberate planning. Magnesium from food is difficult at therapeutic doses for someone who's already deficient."
   - q: "How long before electrolyte supplementation stops the cramps?"
     a: "Most people see significant improvement within three to seven days if they've correctly identified the deficiency. If cramps haven't improved meaningfully within two weeks of consistent supplementation, you're either under-dosing, using a poorly absorbed form, or the cause is something other than electrolytes."
   - q: "Is it possible to take too much potassium supplementing for keto cramps?"
@@ -49,7 +49,7 @@ Potassium gets less attention than it deserves. You need roughly 4,700mg a day a
 
 The honest answer is: probably several. But they don't all cause identical symptoms, and paying attention to the pattern helps.
 
-Sodium deficiency tends to cause cramps that come with headaches, brain fog, and fatigue. You feel genuinely awful, not just crampy. Potassium deficiency produces more widespread muscle weakness and cramps that span multiple muscle groups, not just your calves. Magnesium deficiency tends to be the classic nighttime calf cramp, the kind that wakes you up and won't release for a full minute while you frantically flex your foot.
+Sodium deficiency tends to cause cramps that come with headaches, brain fog, and fatigue. You feel awful, not just crampy. Potassium deficiency produces more widespread muscle weakness and cramps that span multiple muscle groups, not just your calves. Magnesium deficiency tends to be the classic nighttime calf cramp, the kind that wakes you up and won't release for a full minute while you frantically flex your foot.
 
 Here's a rough guide to what the research supports on daily targets for people actively doing keto:
 

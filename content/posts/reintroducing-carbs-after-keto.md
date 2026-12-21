@@ -20,7 +20,7 @@ faqs:
  - q: "Can I go back to keto after reintroducing carbs?"
    a: "Yes, and many people cycle intentionally. The re-adaptation period back into ketosis is typically faster the second or third time, often 3-5 days versus the week or more it took initially. Your body has done it before."
  - q: "Should I reintroduce carbs if I was using keto for a medical condition like epilepsy?"
-   a: "Only with direct guidance from your neurologist or specialist. The therapeutic ketogenic diet for epilepsy management is a clinical protocol, not a lifestyle diet, and reintroduction decisions there are genuinely high-stakes. This article isn't written for that context."
+   a: "Only with direct guidance from your neurologist or specialist. The therapeutic ketogenic diet for epilepsy management is a clinical protocol, not a lifestyle diet, and reintroduction decisions there are high-stakes. This article isn't written for that context."
  - q: "What if I feel better on carbs than I did on keto?"
    a: "Then you feel better on carbs. Keto isn't physiologically superior for every person. Some people thrive on it for years; others do better at moderate carb intake. The goal is to find what actually works for your body, not to defend a dietary identity."
 lastmod: 2026-11-16T16:00:00Z
@@ -80,9 +80,9 @@ A glycemic index isn't a perfect tool, but it's a useful rough guide here. Lenti
 
 ## The Blood Sugar Reality Check
 
-Here's where I have to be straight with you: if you've been on keto for more than a few months, there's reasonable evidence that your acute insulin response may be temporarily blunted. This is sometimes called "physiological insulin resistance," and it's distinct from pathological insulin resistance. Your muscles have downregulated their glucose transporters somewhat because they haven't needed them much.
+Here is the key point: if you've been on keto for more than a few months, there's reasonable evidence that your acute insulin response may be temporarily blunted. This is sometimes called "physiological insulin resistance," and it's distinct from pathological insulin resistance. Your muscles have downregulated their glucose transporters somewhat because they haven't needed them much.
 
-The research here is genuinely mixed on how long this lasts and how clinically significant it is for most people. Some studies suggest it normalizes within a week or two of reintroducing carbohydrates. Others suggest the transition period can stretch longer in people who were keto for six months or more. I don't have clean numbers on this because the long-term reintroduction studies are sparse, as of June 2026 this is still an understudied area.
+The research here is mixed on how long this lasts and how clinically significant it is for most people. Some studies suggest it normalizes within a week or two of reintroducing carbohydrates. Others suggest the transition period can stretch longer in people who were keto for six months or more. Clean numbers are not available because the long-term reintroduction studies are sparse, and as of June 2026 this is still an understudied area.
 
 What this means practically: don't do a glucose tolerance test (the kind used to screen for diabetes) immediately after stopping keto, because you might get a falsely alarming result. Give yourself 10-14 days of normal carb intake first.
 
@@ -90,7 +90,7 @@ What this means practically: don't do a glucose tolerance test (the kind used to
 
 ## What Happens to Your Metabolism
 
-The fear is that you'll "break" your metabolism or lose all your keto adaptations. Let me be specific about what the evidence actually shows.
+The fear is that you'll "break" your metabolism or lose all your keto adaptations. Here is what the evidence actually shows.
 
 Metabolic flexibility, the ability to shift between fat and glucose burning, does improve on keto. Some of that persists. A 2020 paper published in *Cell Metabolism* (Petersen et al.) found that metabolic adaptations from low-carb eating, particularly improved mitochondrial function and fat oxidation capacity, don't simply vanish when carbs return. They attenuate over time, especially if you go back to a high-carb, low-fat diet permanently, but the gains aren't erased overnight.
 

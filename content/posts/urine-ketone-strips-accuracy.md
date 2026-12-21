@@ -51,7 +51,7 @@ Timing matters more than most strip instructions admit.
 
 ## When Strips Are Actually Useful
 
-I don't want to write these things off entirely. That would be lazy.
+These things should not be written off entirely. Doing so would be lazy.
 
 For someone in the first two weeks of keto, urine strips are perfectly adequate feedback. Acetoacetate spillage is high in early ketosis because the body hasn't yet upregulated the machinery to use ketones efficiently. The strips will light up reliably. You know you're in ketosis. Good. That's useful information at a useful moment, for about $0.20 per test.
 

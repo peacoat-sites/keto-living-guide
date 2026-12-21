@@ -86,13 +86,13 @@ The worked example here is consistent: **Patient on antihypertensive starts keto
 | Patient on antihypertensive + keto | -15-20 mmHg | - | 3-4 weeks | Requires medication adjustment; physician supervision needed |
 | Controlled keto (isolated from weight loss) | -2-3 mmHg | - | Varies | Smaller effect size in controlled trials |
 
-The evidence base as of July 2026 is genuinely positive for keto's effect on blood pressure, but it comes with caveats that the popular coverage consistently glosses over.
+The evidence base as of July 2026 is positive for keto's effect on blood pressure, but it comes with caveats that the popular coverage consistently glosses over.
 
 The strongest data comes from studies combining low-carb eating with meaningful weight loss. When you can't separate the two, it's hard to know how much is "keto specifically" versus "losing 15 pounds." A few well-designed trials have tried to control for this, and the results suggest keto has some blood-pressure benefit beyond weight loss alone, probably through the insulin-sodium pathway. But the effect size is smaller in those controlled studies, maybe 2-3 mmHg systolic.
 
-The saturated fat concern is real but nuanced. Some people on poorly designed keto diets see LDL climb significantly, and while the blood pressure picture might improve, the overall cardiovascular risk picture gets more complicated. I don't have clean numbers on how often this matters clinically, so I won't pretend otherwise. If your LDL is jumping and your blood pressure is dropping, you need someone looking at the full picture, not just celebrating one number.
+The saturated fat concern is real but nuanced. Some people on poorly designed keto diets see LDL climb significantly, and while the blood pressure picture might improve, the overall cardiovascular risk picture gets more complicated. Clean numbers on how often this matters clinically are not available, so it is best not to overstate the case. If your LDL is jumping and your blood pressure is dropping, you need someone looking at the full picture, not just celebrating one number.
 
-Long-term data is still thin. Most studies run 6-12 months. Whether keto's blood pressure benefits hold at 3-5 years with or without continued weight loss, I genuinely don't know, and anyone who tells you confidently that they do is overstating the evidence.
+Long-term data is still thin. Most studies run 6-12 months. Whether keto's blood pressure benefits hold at 3-5 years with or without continued weight loss is not known, and anyone who claims to know confidently is overstating the evidence.
 
 ---
 

@@ -29,7 +29,7 @@ Monk fruit sweetener is keto-friendly. That's the short answer, and it's a firm 
 
 What's worth unpacking is the gap between "monk fruit extract" and what you actually find on a grocery shelf. Most products sold as "monk fruit sweetener" are blends. The extract itself is intensely sweet (roughly 100 to 250 times sweeter than sucrose, depending on the concentration), which makes it impractical to use alone in anything but drops. So manufacturers cut it with erythritol, inulin, or sometimes dextrose and maltodextrin. Those last two are real carbohydrates. If your bag of monk fruit sweetener lists dextrose or maltodextrin anywhere in the ingredients, you should count those carbs, because the glycemic effect is not zero.
 
-The good news is that the dominant commercial format pairs monk fruit with erythritol, and that combination is genuinely well-tolerated on keto.
+The good news is that the dominant commercial format pairs monk fruit with erythritol, and that combination is well-tolerated on keto.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Pure monk fruit extract has zero net carbs and doesn't spike blood sugar or insulin.</li><li>Most retail monk fruit products are blends; check for dextrose or maltodextrin before buying.</li><li>Monk fruit + erythritol blends (like Lakanto) are the most common keto-safe retail format.</li><li>Erythritol has ~0.2 calories/gram and minimal glycemic effect; it's generally listed as zero net carbs.</li><li>Digestive tolerance varies; large amounts of erythritol cause GI issues in some people.</li></ul></div>
 

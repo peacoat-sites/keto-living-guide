@@ -13,7 +13,7 @@ faqs:
   - q: "Can I eat fruit and still stay in ketosis?"
     a: "Yes, with the right choices and portions. Berries, avocado, and small amounts of other low-carb fruits can fit within a 20-50g daily net carb budget without knocking you out of ketosis. The key variables are which fruit, how much, and what else you've eaten that day. Everyone's carb tolerance is slightly different, and if you're unsure about your personal response, testing with a blood ketone meter gives you real information rather than guesswork."
   - q: "Are tomatoes and cucumbers keto-friendly?"
-    a: "Botanically, yes, both are fruits. Nutritionally, they're excellent keto choices. A medium tomato has about 3.5g net carbs. A cup of sliced cucumber has roughly 2g net carbs. Both are used more like vegetables in cooking, which is why they often get left off keto fruit lists, but they deserve a mention because they're genuinely useful for adding volume and freshness without significant carbs."
+    a: "Botanically, yes, both are fruits. Nutritionally, they're excellent keto choices. A medium tomato has about 3.5g net carbs. A cup of sliced cucumber has roughly 2g net carbs. Both are used more like vegetables in cooking, which is why they often get left off keto fruit lists, but they deserve a mention because they're useful for adding volume and freshness without significant carbs."
   - q: "Why do some keto sources say blueberries are fine and others say avoid them?"
     a: "Because 'keto' is not one fixed protocol. Someone doing strict therapeutic keto at 20g net carbs per day has almost no room for blueberries. Someone doing a more flexible low-carb approach at 50g per day can have a quarter-cup without issue. Both people might be calling what they do 'keto.' When you see conflicting advice, check the carb threshold the source is working with. That resolves most of the apparent contradiction."
   - q: "Does fruit sugar behave differently than added sugar on keto?"
@@ -28,7 +28,7 @@ lastmod: 2026-07-08
 ---
 You pick up a peach at the farmers market, and for a second you think: *it's fruit, it's natural, it can't be that bad.* Then you get home, look it up, and find out one medium peach has 13 grams of net carbs. On a strict keto diet, that's most of your daily carb budget in a single piece of fruit. Natural doesn't mean low-carb, and this is where a lot of people quietly blow their macros without realizing it.
 
-Fruit is probably the most emotionally loaded topic in keto. People give up bread without much grief, but fruit feels different. It's health food. It's summer. It's what you pack in your kid's lunch. So rather than handing you a list that just says "avoid fruit," let's get specific about what you can actually eat, how much, and why some fruits are genuinely worth the carbs while others will stall you faster than a cheat day.
+Fruit is probably the most emotionally loaded topic in keto. People give up bread without much grief, but fruit feels different. It's health food. It's summer. It's what you pack in your kid's lunch. So rather than handing you a list that just says "avoid fruit," let's get specific about what you can actually eat, how much, and why some fruits are worth the carbs while others will stall you faster than a cheat day.
 
 ## Why Fruit and Keto Have a Complicated Relationship
 
@@ -65,7 +65,7 @@ Not all "keto fruit lists" are created equal. Most just dump a spreadsheet on yo
 
 - **Avocado:** 1.8g net carbs. High in monounsaturated fat and potassium. The most keto-friendly fruit that exists.
 - **Raspberries:** 5.4g net carbs (just under the threshold, and worth including). High fiber, strong antioxidant profile.
-- **Blackberries:** 4.9g net carbs. Similar to raspberries. Both berries are genuinely keto-compatible.
+- **Blackberries:** 4.9g net carbs. Similar to raspberries. Both berries are keto-compatible.
 - **Strawberries:** 5.7g net carbs. Slightly higher, but still manageable in 1/2-cup portions.
 
 **Tier 2: Use with Awareness (5-8g net carbs per 100g)**
@@ -107,13 +107,13 @@ Knowing the numbers is step one. Using them intelligently is step two.
 
 If you're going to eat fruit on keto, berries deserve the top spot. Not just because of the carb numbers.
 
-Raspberries and blackberries have a fiber-to-sugar ratio that's genuinely favorable. About half their total carbohydrate content is fiber, which is why their net carb count is so low relative to how much volume you get. You can eat a reasonable handful and stay well within your carb budget.
+Raspberries and blackberries have a favorable fiber-to-sugar ratio. About half their total carbohydrate content is fiber, which is why their net carb count is so low relative to how much volume you get. You can eat a reasonable handful and stay well within your carb budget.
 
 Beyond the macros, berries are among the most antioxidant-dense foods on the planet by calorie. The anthocyanins in blueberries and blackberries have been studied for cognitive function, inflammation reduction, and cardiovascular markers. None of that is magic. No single food cures anything. But if you're choosing how to spend your carb budget, berries deliver more per gram than most alternatives.
 
 Practically speaking, frozen berries are just as nutritious as fresh, often cheaper, and available year-round. A bag of frozen raspberries, a scoop of [MCT oil powder](https://www.amazon.com/s?k=mct+oil+powder+keto&tag=), and some heavy cream makes a quick, satisfying keto-friendly smoothie base that doesn't take you off track. MCT oil also supports ketone production directly, which can help offset any minor glycemic impact from the berries.
 
-One caveat on blueberries: they're frequently lumped in with raspberries and blackberries as "keto berries," but their net carb count is more than double. I'm not telling you to avoid them, just to count them more carefully than the other berries.
+One caveat on blueberries: they're frequently lumped in with raspberries and blackberries as "keto berries," but their net carb count is more than double. This is not a reason to avoid them, just a reason to count them more carefully than the other berries.
 
 ## Fruit Substitutions That Actually Work
 
@@ -127,7 +127,7 @@ For **sweetness in smoothies or yogurt bowls**, frozen raspberries or blackberri
 
 For **citrus flavor in cooking**, lemon and lime zest deliver intense flavor with almost zero carbs. A tablespoon of fresh lemon juice is about 1.3g net carbs. Use it liberally. It wakes up everything from roasted chicken to keto cheesecake.
 
-For **texture and bulk in fruit salads**, cucumber (yes) and jicama both have mild sweetness, high water content, and very low carbs. Diced cucumber with lime juice, mint, and a few blackberries tastes genuinely refreshing without the carb hit.
+For **texture and bulk in fruit salads**, cucumber (yes) and jicama both have mild sweetness, high water content, and very low carbs. Diced cucumber with lime juice, mint, and a few blackberries tastes refreshing without the carb hit.
 
 The honest version of keto fruit guidance isn't "eat no fruit ever" or "fruit is natural so eat as much as you want." It's "know your numbers, pick your battles, and spend your carb budget where it earns you the most." For most people, a half-cup of raspberries over full-fat yogurt fits keto comfortably and doesn't require any sacrifice worth grieving. That's not deprivation. That's just eating with intention. As always, if you have specific health conditions or are working with a clinician on your diet, loop them in before making significant changes.
 

@@ -17,7 +17,7 @@ faqs:
  - q: "Do vegetables count toward net carbs or total carbs on keto?"
    a: "Most people following a standard ketogenic diet track net carbs, which is total carbs minus fiber. Vegetables are high in fiber compared to other carbohydrate sources, which is why many of them are so keto-friendly once you run the numbers. That said, some strict therapeutic ketogenic protocols use total carbs. If you're working with a medical professional on a specific protocol, follow their guidance."
  - q: "Is it possible to do keto without eating many vegetables?"
-   a: "Technically, yes, but I don't recommend it long-term. People who go very low on vegetables often struggle with constipation, micronutrient deficiencies, and the kind of fatigue that's blamed on 'keto' when it's actually a nutrition gap. Vegetables make keto sustainable and healthier over time. If you're not a fan of vegetables, start with ones that are easy to hide in eggs, soups, or smoothies and work from there."
+   a: "Technically, yes, but it is not recommended long-term. People who go very low on vegetables often struggle with constipation, micronutrient deficiencies, and the kind of fatigue that's blamed on 'keto' when it's actually a nutrition gap. Vegetables make keto sustainable and healthier over time. If you're not a fan of vegetables, start with ones that are easy to hide in eggs, soups, or smoothies and work from there."
  - q: "Why does my keto app show different carb counts than what you've listed?"
    a: "Carb counts vary based on the specific variety of a vegetable, whether it's raw or cooked (cooking concentrates sugars slightly and shrinks volume), and the database your app is pulling from. The numbers in this article are reasonable averages, not laboratory-precise figures. Use them as a guide, and when in doubt, default to the database entry that shows the preparation method closest to how you're actually eating the food."
 author: "Keto Living Guide Editorial Team"
@@ -66,13 +66,13 @@ These aren't off-limits, but you can't eat them the same way you'd eat spinach. 
 
 **Winter squash** like butternut or acorn squash runs 8 to 10 grams of net carbs per half cup cooked. Some people fit this in just fine. Others find it pushes them over. Zucchini and yellow summer squash are the better choice if you love the squash family.
 
-**Beets** are a case where the nutritional reputation of a food and its keto compatibility are at odds. They're genuinely nutritious and high in antioxidants. They're also about 8 grams of net carbs per half cup cooked. A small serving occasionally is workable for many people, but they're not a daily vegetable on keto.
+**Beets** are a case where the nutritional reputation of a food and its keto compatibility are at odds. They're nutritious and high in antioxidants. They're also about 8 grams of net carbs per half cup cooked. A small serving occasionally is workable for many people, but they're not a daily vegetable on keto.
 
 **Carrots** are another polarizing one. About 5 grams of net carbs per medium raw carrot. A few carrot sticks as a snack is unlikely to derail anyone, but a full cup of cooked carrots is around 11 grams of net carbs. Know what you're working with.
 
 ## The Red Light List: Vegetables to Skip or Save for Cheat Days
 
-These are the genuinely starchy vegetables that can kick you out of ketosis if you're eating them in normal portion sizes.
+These are the starchy vegetables that can kick you out of ketosis if you're eating them in normal portion sizes.
 
 **Potatoes** in all their forms, white, red, russet, are around 30 to 37 grams of net carbs per medium potato. There's no practical way to fit a regular potato into a ketogenic diet.
 

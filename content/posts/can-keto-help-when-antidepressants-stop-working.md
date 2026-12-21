@@ -14,7 +14,7 @@ slug: "can-keto-help-when-antidepressants-stop-working"
 affiliate_disclosure: false
 ---
 
-A new [clinical trial](/keto-as-anorexia-nervosa-therapy-what-a-new-clinical-trial-found/) is putting a genuinely provocative question on the table: could changing what you eat actually help when antidepressants have already failed you? For anyone who's cycled through multiple medications and still feels stuck, that question isn't academic. It's personal. And the research that dropped in early 2026 is the most credible evidence yet that the answer might be yes, at least for some people.
+A new [clinical trial](/keto-as-anorexia-nervosa-therapy-what-a-new-clinical-trial-found/) is putting a provocative question on the table: could changing what you eat actually help when antidepressants have already failed you? For anyone who's cycled through multiple medications and still feels stuck, that question isn't academic. It's personal. And the research that dropped in early 2026 is the most credible evidence yet that the answer might be yes, at least for some people.
 
 In February 2026, JAMA Psychiatry published a randomized clinical trial out of Oxford University that tested a ketogenic diet against a plant-based control diet in 88 adults with treatment-resistant depression. The keto group showed a 10.5-point improvement on a 27-point depression scale over six weeks. The plant-based group improved too, by 8.3 points. That's a real but modest difference, and lead researcher Min Gao concluded the results "suggest ketogenic diets may be effective as an adjunctive treatment for treatment-resistant depression." A concurrent systematic review and meta-analysis published in JAMA Psychiatry in January 2026, from researchers at St. Michael's Hospital and the University of Toronto, pulled data across 10 randomized controlled trials and found a significant association between ketogenic eating and reduced depressive symptoms, with a standardized mean difference of -0.48. That's a small-to-medium effect. Not nothing. Not a cure.
 
@@ -58,13 +58,13 @@ Stanford Medicine published guidance in April 2025 on ketogenic therapy and seri
 
 ## What This Means If You're Considering It
 
-This is where I want to be direct with you. The trial was six weeks long, in 88 people, and a JAMA correspondence published in July 2026 is still picking apart its methodology. That is not a foundation for overhauling your psychiatric care on your own. Anyone managing treatment-resistant depression is, by definition, dealing with a medically complex situation, and dietary changes that induce ketosis can affect medication levels, electrolytes, and energy metabolism in ways that need monitoring.
+The trial was six weeks long, in 88 people, and a JAMA correspondence published in July 2026 is still picking apart its methodology. That is not a foundation for overhauling psychiatric care without professional guidance. Anyone managing treatment-resistant depression is, by definition, dealing with a medically complex situation, and dietary changes that induce ketosis can affect medication levels, electrolytes, and energy metabolism in ways that need monitoring.
 
 What the research does support is a genuine conversation with your psychiatrist or a dietitian who understands therapeutic ketogenic protocols. This is emerging enough that many clinicians haven't engaged with the 2026 literature yet. Bringing it to the appointment is reasonable. Treating it as a proven therapy is premature. The distinction matters.
 
 If you do pursue a ketogenic diet in this context, the meta-analysis data suggest that actually achieving verified ketosis, not just reducing carbs somewhat, is where the potential benefit seems to live. That means stricter carbohydrate restriction, consistent monitoring, and support from someone who knows both the diet and the psychiatric complexity.
 
-The 2026 data is the most credible signal yet that diet-brain connections in depression are worth taking seriously. It's also early. Staying curious without getting ahead of the evidence is the right posture here. That balance is genuinely hard to hold, but it's what the research actually earns right now.
+The 2026 data is the most credible signal yet that diet-brain connections in depression are worth taking seriously. It's also early. Staying curious without getting ahead of the evidence is the right posture here. That balance is hard to hold, but it's what the research actually earns right now.
 
 ## Sources
 

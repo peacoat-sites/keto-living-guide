@@ -22,7 +22,7 @@ faqs:
   - q: "Does the time I eat my last meal affect keto insomnia?"
     a: "Yes, meaningfully. Eating large meals, especially high-fat or high-protein ones, within two hours of bedtime delays gastric emptying and can raise core body temperature, both of which impair sleep onset and quality. Finishing dinner by 7 p.m. is a reasonable starting point."
   - q: "Is it okay to add a few carbs before bed to help sleep on keto?"
-    a: "The research is genuinely mixed, but a small targeted carb intake (15-25g from low-glycemic sources like berries) at dinner can blunt overnight cortisol without knocking most people out of ketosis. This is individual, and if you're tracking ketones, it's easy to test for yourself."
+    a: "The research is mixed, but a small targeted carb intake (15-25g from low-glycemic sources like berries) at dinner can blunt overnight cortisol without knocking most people out of ketosis. This is individual, and if you're tracking ketones, it's easy to test for yourself."
   - q: "Why do I wake up at exactly 3 a.m. on keto every night?"
     a: "That specific window corresponds to when your liver's glycogen reserves are most depleted and when cortisol naturally starts rising in preparation for waking. On a low-carb diet, this cortisol surge can be exaggerated, pulling you out of sleep. Improving overnight glucose stability, through adequate protein timing, electrolytes, and potentially a small evening carb, usually addresses it."
 ---
@@ -41,7 +41,7 @@ What happens next is the mechanism most people miss: your adrenal glands release
 
 The result is a characteristic pattern: falling asleep okay, then waking around 2 or 3 a.m. with a racing heart and a wired feeling that makes no sense given how tired you are.
 
-There's also a structural sleep change that the research documents pretty clearly. A 2008 study published in *Sleep* found that very low carbohydrate diets significantly decreased REM sleep, at least in the short term, while increasing slow-wave (deep) sleep. For some people that trade-off feels fine, maybe even better, you wake up feeling rested even on fewer hours. For others, reduced REM correlates with more fragmented sleep and vivid, disruptive dreams. The research here is genuinely mixed on whether this is a problem long-term, because most studies don't follow subjects past a few weeks.
+There's also a structural sleep change that the research documents pretty clearly. A 2008 study published in *Sleep* found that very low carbohydrate diets significantly decreased REM sleep, at least in the short term, while increasing slow-wave (deep) sleep. For some people that trade-off feels fine, maybe even better, you wake up feeling rested even on fewer hours. For others, reduced REM correlates with more fragmented sleep and vivid, disruptive dreams. The research here is mixed on whether this is a problem long-term, because most studies don't follow subjects past a few weeks.
 
 ## The Electrolyte Problem (Which Is Bigger Than You Think)
 

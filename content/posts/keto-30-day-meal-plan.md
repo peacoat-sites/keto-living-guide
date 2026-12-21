@@ -54,7 +54,7 @@ Think of this month in phases, not as 30 identical days.
 
 ### Week 1: Adaptation
 
-Your only job is to get into ketosis and stay there. Don't try to optimize calories. Don't go under 1,600 calories while your body's still figuring out how to burn fat efficiently. Hunger will be weird, energy will fluctuate, and you might feel genuinely terrible on days 2 through 4. This is expected.
+Your only job is to get into ketosis and stay there. Don't try to optimize calories. Don't go under 1,600 calories while your body's still figuring out how to burn fat efficiently. Hunger will be weird, energy will fluctuate, and you might feel terrible on days 2 through 4. This is expected.
 
 Keep food dead simple. Eggs in every form. Fatty cuts of meat. Full-fat dairy if you tolerate it. Non-starchy vegetables with butter or olive oil. Avocado on literally everything.
 
@@ -106,11 +106,11 @@ For fat intake specifically: if you're consistently hungry or tired, you're prob
 
 **1. Social eating and restaurants**
 
-Keto at a restaurant is genuinely not hard if you know the two rules: protein and fat are almost always on the menu, and sauces, dressings, and breading are where the carbs hide. Order grilled or roasted proteins. Ask for vegetables instead of starch sides. Get dressing on the side. A bunless burger with avocado and a side salad isn't deprivation. It's a $17 meal that keeps you in ketosis.
+Keto at a restaurant is not hard if you know the two rules: protein and fat are almost always on the menu, and sauces, dressings, and breading are where the carbs hide. Order grilled or roasted proteins. Ask for vegetables instead of starch sides. Get dressing on the side. A bunless burger with avocado and a side salad isn't deprivation. It's a $17 meal that keeps you in ketosis.
 
 **2. The 3pm snack trap**
 
-If you're hungry mid-afternoon, the most common cause is not eating enough fat at lunch, not a need for a snack. Solve the root cause first. If hunger is genuinely there and lunch was adequate, keep [keto-friendly snacks](https://www.amazon.com/s?k=keto+snacks&tag=contentportfo-20) on hand: pork rinds, macadamia nuts, cheese crisps, or a small piece of high-fat cheese. Almonds are fine but easy to overeat because they're moderate in carbs. Macadamias are the better keto nut. *(Commission disclosure applies.)*
+If you're hungry mid-afternoon, the most common cause is not eating enough fat at lunch, not a need for a snack. Solve the root cause first. If hunger is there and lunch was adequate, keep [keto-friendly snacks](https://www.amazon.com/s?k=keto+snacks&tag=contentportfo-20) on hand: pork rinds, macadamia nuts, cheese crisps, or a small piece of high-fat cheese. Almonds are fine but easy to overeat because they're moderate in carbs. Macadamias are the better keto nut. *(Commission disclosure applies.)*
 
 **3. Cooking fatigue**
 

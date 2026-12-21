@@ -49,7 +49,7 @@ Blend the eggs first, about 30 seconds in a blender until they're fully homogene
 
 Heat a nonstick skillet over medium-low heat. Use butter to coat it, not oil. Butter browns better and tastes better. Let it get foamy, then drop the batter in with a quarter cup measure or large spoon. Don't spread it too thin. These aren't crepes. You want them about a quarter inch thick. They'll look fragile. They are, a little.
 
-Cook for about 90 seconds on the first side until the bottom is golden. I mean actually golden, not pale. The Maillard reaction is your friend here. Flip gently, then 60 seconds on the other side. The second side cooks faster.
+Cook for about 90 seconds on the first side until the bottom is golden. Golden here means actually golden, not pale. The Maillard reaction is your friend here. Flip gently, then 60 seconds on the other side. The second side cooks faster.
 
 ## Why Almond Flour Over Everything Else
 

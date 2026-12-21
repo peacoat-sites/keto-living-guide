@@ -13,7 +13,7 @@ faqs:
  - q: "Can I eat fruit on keto?"
    a: "Most whole fruits are too high in sugar to eat freely on keto. Berries are the exception. Raspberries, blackberries, and strawberries are relatively low in net carbs (around 5 to 7 grams per half cup) and rich in fiber and antioxidants. Blueberries are higher and worth limiting. Avocado is technically a fruit with about 2 grams of net carbs per half, which is why it's a staple. Stick to small portions of berries and skip bananas, mangoes, grapes, and pineapple entirely."
  - q: "Is oatmeal allowed on keto?"
-   a: "No. A half-cup of dry rolled oats has around 27 grams of net carbs, which is over an entire day's budget for strict keto. Even overnight oats marketed as 'healthy' don't fit. If you miss the texture of a warm breakfast bowl, try a 'noatmeal' made from hemp hearts, flaxseed, chia seeds, and almond flour cooked in almond milk with butter and cinnamon. It's genuinely satisfying."
+   a: "No. A half-cup of dry rolled oats has around 27 grams of net carbs, which is over an entire day's budget for strict keto. Even overnight oats marketed as 'healthy' don't fit. If you miss the texture of a warm breakfast bowl, try a 'noatmeal' made from hemp hearts, flaxseed, chia seeds, and almond flour cooked in almond milk with butter and cinnamon. It's satisfying."
  - q: "What about nuts and seeds?"
    a: "Most nuts and seeds are good keto foods, but portion size matters because the carbs add up. Macadamia nuts and pecans are the lowest in carbs. Almonds, walnuts, and pumpkin seeds are moderate and fine in a reasonable handful (about 1 ounce). Cashews are the highest-carb nut at around 8 to 9 grams per ounce, so treat them more like a special occasion food. Keto-friendly nut snack packs are convenient for travel days. (This site may earn a commission on qualifying purchases.)"
  - q: "Do I need to track every gram of carbs?"
@@ -136,7 +136,7 @@ Here's what a real, balanced keto day looks like. Not a magazine fantasy, but so
 | **Dessert (optional)** | 2 tbsp full-fat cream cheese whipped with a few drops of vanilla extract | 1g |
 | | **Total** | **~12-15g net carbs** |
 
-That's well within the 20 to 50 gram range, satisfying, and genuinely delicious. Nothing requires specialty keto products or expensive supplements.
+That's well within the 20 to 50 gram range, satisfying, and delicious. Nothing requires specialty keto products or expensive supplements.
 
 For meal prep, the biggest lever you can pull is portioning and organizing ahead of time. A good [kitchen scale](https://www.amazon.com/s?k=food+kitchen+scale&tag=contentportfo-20) takes the guesswork out of tracking fat and protein. Prepping proteins and chopping vegetables on Sunday means you're not standing in front of an open fridge at 7 p.m. making bad decisions. *(This site may earn a commission on qualifying purchases.)*
 
@@ -166,6 +166,6 @@ Salad dressings are one of the easiest places to pick up hidden carbs. "Low-fat"
 
 ---
 
-The foods allowed on keto aren't a restricted, joyless list. They're a framework that, once you internalize it, makes grocery shopping and cooking feel intuitive rather than stressful. Start with the staples: eggs, fatty meat, leafy greens, avocado, butter, cheese, and olive oil. Build meals from those building blocks. Check labels on anything processed. Give yourself two to three weeks to adapt before judging how you feel. The learning curve is real but short, and what's on the other side of it, steady energy, reduced hunger, and a pantry full of genuinely satisfying food, is worth the effort.
+The foods allowed on keto aren't a restricted, joyless list. They're a framework that, once you internalize it, makes grocery shopping and cooking feel intuitive rather than stressful. Start with the staples: eggs, fatty meat, leafy greens, avocado, butter, cheese, and olive oil. Build meals from those building blocks. Check labels on anything processed. Give yourself two to three weeks to adapt before judging how you feel. The learning curve is real but short, and what's on the other side of it, steady energy, reduced hunger, and a pantry full of satisfying food, is worth the effort.
 
 *Photo: [Ivan Vi](https://www.pexels.com/@juanvidas) via Pexels*

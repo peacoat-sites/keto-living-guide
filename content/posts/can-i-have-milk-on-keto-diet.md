@@ -27,7 +27,7 @@ faqs:
 
 Whole milk sits at roughly 12 grams of carbohydrates per cup. That's not a typo, and it's not a reason to panic, but it is a number you need to understand before you pour a glass. For most people following a strict ketogenic diet targeting 20 grams of net carbs per day, a single cup of whole milk burns more than half your daily allowance in one shot. That's the honest answer. But there's more to it than a flat yes or no.
 
-The question matters because milk is everywhere. It goes into coffee, smoothies, oatmeal substitutes, sauces, and baked goods. People default to it out of habit. And the keto world has produced a confusing pile of alternatives, some genuinely useful, some overhyped. So let's work through what the carb content actually means, which dairy options are worth your attention, and where the common traps are.
+The question matters because milk is everywhere. It goes into coffee, smoothies, oatmeal substitutes, sauces, and baked goods. People default to it out of habit. And the keto world has produced a confusing pile of alternatives, some useful, some overhyped. What follows covers what the carb content actually means, which dairy options are worth your attention, and where the common traps are.
 
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>One cup of whole milk contains ~12g net carbs, which is too high for strict keto (20g/day limit).</li><li>Heavy cream has ~0.4g net carbs per tablespoon; it's the most keto-compatible cow's-milk product.</li><li>Unsweetened almond milk runs about 1-2g net carbs per cup; unsweetened coconut milk (carton) is similar.</li><li>Half-and-half has roughly 0.6g net carbs per tablespoon, making it workable in small amounts (coffee, cooking).</li><li>Lactose is the carbohydrate in milk; aged hard cheeses and cream have very little of it left.</li></ul></div>
@@ -67,7 +67,7 @@ Oat milk deserves a special mention because it's everywhere right now and heavil
 
 ## Heavy Cream Is Your Friend
 
-Heavy whipping cream is genuinely one of the most practical ingredients in a low-carb kitchen. The carb content is low because cream is separated from milk precisely to concentrate fat, leaving most of the lactose behind. At roughly 0.4 grams per tablespoon, you can add it to coffee, whip it into a dessert topping, or use it as a base for sauces without meaningfully moving your carb count.
+Heavy whipping cream is one of the most practical ingredients in a low-carb kitchen. The carb content is low because cream is separated from milk precisely to concentrate fat, leaving most of the lactose behind. At roughly 0.4 grams per tablespoon, it can be added to coffee, whipped into a dessert topping, or used as a base for sauces without meaningfully moving a person's carb count.
 
 One common mistake: confusing heavy cream with "coffee creamers." Most liquid coffee creamers, including many branded as "natural" or "clean," contain added sugar or corn syrup solids. Check the label. The only ingredient you need in a keto-compatible cream is cream.
 
@@ -79,7 +79,7 @@ If you need an actual milk substitute for volume (a full cup in a smoothie, in b
 
 The word "unsweetened" is doing a lot of work there. Sweetened versions of both can hit 7-15 grams per cup. Always check. Brands vary. Califia Farms unsweetened almond milk, for instance, runs about 1 gram per cup. Silk original almond milk (not unsweetened) runs around 7-8 grams. These are not interchangeable.
 
-Cashew milk (unsweetened) is another decent option at around 1-2 grams per cup. Soy milk (unsweetened) is around 3-4 grams, which is manageable for many people, though there's ongoing debate about soy phytoestrogens that some people prefer to avoid. The research on soy phytoestrogens and thyroid or hormonal function is genuinely mixed, so that's a personal call.
+Cashew milk (unsweetened) is another decent option at around 1-2 grams per cup. Soy milk (unsweetened) is around 3-4 grams, which is manageable for many people, though there's ongoing debate about soy phytoestrogens that some people prefer to avoid. The research on soy phytoestrogens and thyroid or hormonal function is mixed, so that's a personal call.
 
 What plant milks won't give you is the nutritional density of dairy. They're mostly water with a small amount of nuts or legumes blended in. If you're relying on milk as a calcium source, you'll need to account for that through other foods or supplementation.
 
@@ -97,7 +97,7 @@ The useful framing: think about total carbs per portion, not whether an ingredie
 
 ## The Cream-Cheese and Yogurt Middle Ground
 
-Cream cheese gets used heavily in keto baking as a flour substitute, in fat bombs, and in savory dips. At about 1 gram of net carbs per ounce, it's genuinely versatile. Full-fat versions have a better flavor and no added stabilizers compared to light versions.
+Cream cheese gets used heavily in keto baking as a flour substitute, in fat bombs, and in savory dips. At about 1 gram of net carbs per ounce, it's versatile. Full-fat versions have a better flavor and no added stabilizers compared to light versions.
 
 Greek yogurt occupies an uncomfortable middle position. It's higher in protein than most dairy options, which some people prioritize, and the fermentation process does reduce lactose compared to regular milk. But it's not a free food. A half cup of plain full-fat Greek yogurt (about 5-6 grams of net carbs) is manageable in a carefully planned day. A full cup is 10-12 grams, which crowds out everything else. If you enjoy it, treat it like a budgeted item, not a default breakfast.
 

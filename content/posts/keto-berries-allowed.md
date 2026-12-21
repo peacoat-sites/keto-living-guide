@@ -70,7 +70,7 @@ The lesson isn't "never eat blueberries." It's that portion size with higher-car
 
 ## Frozen vs. Fresh (And the Dried Berry Trap)
 
-Frozen berries are nutritionally essentially identical to fresh. Frozen is often cheaper and available year-round, which makes it genuinely practical. Buy the Kirkland Signature frozen mixed berries at Costco (currently around $13 for a 5-pound bag) and portion it out in quarter-cup servings in small containers. That's a week's worth of keto-friendly fruit for about two bucks.
+Frozen berries are nutritionally essentially identical to fresh. Frozen is often cheaper and available year-round, which makes it practical. Buy the Kirkland Signature frozen mixed berries at Costco (currently around $13 for a 5-pound bag) and portion it out in quarter-cup servings in small containers. That's a week's worth of keto-friendly fruit for about two bucks.
 
 Dried berries are a different story entirely. Even "no-sugar-added" dried cranberries or blueberries lose their water content, concentrating the sugars dramatically. A quarter cup of raisins or dried blueberries can carry 25-30g net carbs. Skip them.
 
@@ -78,15 +78,15 @@ Juice is obviously out. Even "100% fruit juice" is essentially sugar water with 
 
 ## Does Timing Matter?
 
-You might be wondering whether eating berries at a particular time of day helps or hurts. The research here is mixed. There's some evidence that postprandial glucose spikes are slightly higher in the evening than the morning for equivalent carbohydrate loads, but for the small amounts we're talking about with a reasonable berry serving, I don't think it matters much for most people. If you're a meticulous glucose monitor and you've noticed you're more sensitive to carbs at night, eat your berries earlier. Otherwise, don't overthink it.
+You might be wondering whether eating berries at a particular time of day helps or hurts. The research here is mixed. There's some evidence that postprandial glucose spikes are slightly higher in the evening than the morning for equivalent carbohydrate loads, but for the small amounts involved with a reasonable berry serving, timing likely doesn't matter much for most people. If you're a meticulous glucose monitor and you've noticed you're more sensitive to carbs at night, eat your berries earlier. Otherwise, don't overthink it.
 
 Where timing does matter: eating berries alongside fat and protein, like in plain whole-milk yogurt or with a handful of macadamia nuts, blunts the glucose response compared to eating them alone. That's not magic, that's just how macronutrient mixing works.
 
 ## What Berries Actually Give You Nutritionally
 
-I want to be direct here because sometimes the keto community treats all plant foods as suspect or optional. Berries are one of the better nutritional choices you can make within a keto framework.
+To be direct, the keto community sometimes treats all plant foods as suspect or optional. Berries are one of the better nutritional choices available within a keto framework.
 
-Raspberries and blackberries are genuinely high in manganese, vitamin C, and a class of polyphenols called anthocyanins. A 2022 study published in the American Journal of Clinical Nutrition found that higher anthocyanin intake was associated with improved insulin sensitivity and reduced inflammatory markers in adults with metabolic syndrome. That's the population most likely to be doing keto in the first place. You're not just getting a sweet treat; you're getting something that may actively support the metabolic goals you're chasing.
+Raspberries and blackberries are high in manganese, vitamin C, and a class of polyphenols called anthocyanins. A 2022 study published in the American Journal of Clinical Nutrition found that higher anthocyanin intake was associated with improved insulin sensitivity and reduced inflammatory markers in adults with metabolic syndrome. That's the population most likely to be doing keto in the first place. You're not just getting a sweet treat, you're getting something that may actively support the metabolic goals you're chasing.
 
 A person following keto for blood sugar management might eliminate all fruit based on podcast advice, even while maintaining stable glucose readings. If A1c plateaus and diet variety suffers, adding 70g of blackberries three or four times a week could shift results. Polyphenols in blackberries may contribute to improvements, with net carb addition under 15g per week total. This approach has resulted in A1c improvements from 5.9 to 5.6 over three months, alongside better diet adherence.
 

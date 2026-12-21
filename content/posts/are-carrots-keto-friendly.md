@@ -34,7 +34,7 @@ The rest of this article compares carrot carbs with other vegetables, explains h
 
 ## What the Carb Numbers Actually Look Like
 
-Let me put the real data side by side, because "carrots are high in carbs" only means something when you see what you're comparing them to.
+The real data is laid out side by side below, because "carrots are high in carbs" only means something when you see what they're being compared to.
 
 <div class="stat-chart"><div class="sc-title">Net carbs per 100g (raw), common keto vegetables vs. carrots</div><div class="sc-row"><span class="sc-label">Spinach</span><span class="sc-track"><span class="sc-bar" style="width:18%"></span></span><span class="sc-val">1.4 grams ne</span></div><div class="sc-row"><span class="sc-label">Zucchini</span><span class="sc-track"><span class="sc-bar" style="width:27%"></span></span><span class="sc-val">2.1 grams ne</span></div><div class="sc-row"><span class="sc-label">Broccoli</span><span class="sc-track"><span class="sc-bar" style="width:51%"></span></span><span class="sc-val">4 grams ne</span></div><div class="sc-row"><span class="sc-label">Bell pepper</span><span class="sc-track"><span class="sc-bar" style="width:53%"></span></span><span class="sc-val">4.2 grams ne</span></div><div class="sc-row"><span class="sc-label">Carrots</span><span class="sc-track"><span class="sc-bar" style="width:94%"></span></span><span class="sc-val">7.4 grams ne</span></div><div class="sc-row"><span class="sc-label">Onion</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">7.9 grams ne</span></div><div class="sc-src">Source: USDA FoodData Central, 2026</div></div>
 
@@ -67,9 +67,9 @@ A person on a strict keto diet who starts a morning habit of 16-oz fresh-pressed
 
 ## What About the Nutritional Case for Keeping Them?
 
-I don't want to just talk about what carrots cost you on keto without mentioning what they give you. One medium carrot has about 509 micrograms of beta-carotene, a precursor to vitamin A, and covers roughly 55% of your daily vitamin A needs. They also have a meaningful amount of potassium (230mg per medium carrot), which matters on keto because the low-insulin state increases urinary excretion of electrolytes. If you're dealing with muscle cramps or fatigue, which are common in the first few weeks of keto, you're probably chasing sodium, magnesium, and potassium. Carrots won't solve that problem on their own, but they're a real food source of one of the three.
+A fair look at carrots on keto covers what they provide as well as what they cost. One medium carrot has about 509 micrograms of beta-carotene, a precursor to vitamin A, and covers roughly 55% of your daily vitamin A needs. They also have a meaningful amount of potassium (230mg per medium carrot), which matters on keto because the low-insulin state increases urinary excretion of electrolytes. If you're dealing with muscle cramps or fatigue, which are common in the first few weeks of keto, you're probably chasing sodium, magnesium, and potassium. Carrots won't solve that problem on their own, but they're a real food source of one of the three.
 
-The fiber in carrots (2.8g per 100g) also feeds beneficial gut bacteria, specifically Bifidobacterium species, which some research has associated with improved insulin sensitivity. I don't want to overstate this, because the gut microbiome research is still genuinely messy and I can't tell you what a few carrots will do for your specific gut. But it's a real nutritional argument for not treating them as purely a carb delivery vehicle.
+The fiber in carrots (2.8g per 100g) also feeds beneficial gut bacteria, specifically Bifidobacterium species, which some research has associated with improved insulin sensitivity. This should not be overstated, because the gut microbiome research is still messy and it is impossible to say what a few carrots will do for any specific person's gut. But it's a real nutritional argument for not treating them as purely a carb delivery vehicle.
 
 ## Sources
 

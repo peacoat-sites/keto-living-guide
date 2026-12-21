@@ -13,11 +13,11 @@ faqs:
  - q: "Does fiber ever raise blood sugar at all?"
    a: "Soluble fiber, the kind found in oats, beans, and some keto-approved foods like flaxseed and psyllium husk, is fermented by gut bacteria and can produce small amounts of short-chain fatty acids. These are actually beneficial metabolically. For most people, even soluble fiber has a negligible blood sugar impact. The exception: very high doses of certain soluble fibers consumed rapidly can cause a modest glucose response in people with significant insulin resistance. For practical purposes, standard amounts of fiber from whole foods are safe to subtract."
  - q: "Why do some keto trackers show different net carb numbers than I calculate manually?"
-   a: "App databases aren't always accurate, and they use different formulas. Cronometer and Carb Manager both handle sugar alcohols differently from Lose It or MyFitnessPal. Some apps automatically subtract all sugar alcohols; others don't subtract any. I recommend checking the app's settings or calculating manually from the label when you're eating products that have significant fiber or sugar alcohol content."
+   a: "App databases aren't always accurate, and they use different formulas. Cronometer and Carb Manager both handle sugar alcohols differently from Lose It or MyFitnessPal. Some apps automatically subtract all sugar alcohols; others don't subtract any. Checking the app's settings or calculating manually from the label is recommended when eating products that have significant fiber or sugar alcohol content."
  - q: "Can I eat more vegetables if I count net carbs instead of total?"
    a: "Yes, and this is one of the strongest arguments for counting net carbs once you're past the initial adaptation phase. A cup of raw spinach has about 1.1g total carbs and 0.7g fiber, leaving 0.4g net carbs. Counting it as a full gram makes almost no practical difference. But if you're eating 3 cups of leafy greens, 1 cup of broccoli, half an avocado, and some zucchini in a day, the difference between total and net carbs could be 8 to 10 grams. That's meaningful when your total budget is 20 to 50 grams."
  - q: "What about fiber supplements like psyllium husk? Can I subtract those too?"
-   a: "Yes. Psyllium husk is one of the most studied fibers and has a genuinely minimal glycemic impact. It's also useful for digestive regularity on keto, which can be a real issue when you're cutting grains. A tablespoon of psyllium husk powder has about 7 grams of total carbs, almost entirely fiber, with effectively zero net carbs. Subtract confidently."
+   a: "Yes. Psyllium husk is one of the most studied fibers and has a minimal glycemic impact. It's also useful for digestive regularity on keto, which can be a real issue when you're cutting grains. A tablespoon of psyllium husk powder has about 7 grams of total carbs, almost entirely fiber, with effectively zero net carbs. Subtract confidently."
  - q: "If I go over on net carbs but not total carbs, will I get kicked out of ketosis?"
    a: "It depends on the source of those extra net carbs. If you went over because you ate an extra cup of broccoli, almost certainly not. If you went over because you had a maltitol-heavy candy bar and you underestimated the impact, possibly yes. Ketosis is driven by actual blood glucose and insulin response, not the number in your app. The only reliable way to know is to test ketones directly. If you're getting kicked out of ketosis at carb levels that should theoretically keep you in, the usual culprits are hidden sugars, underestimated portions, or sugar alcohols that aren't as inert as advertise"
 author: "Keto Living Guide Editorial Team"
@@ -50,7 +50,7 @@ This is where counting method gets critical. Broccoli has about 6 grams of total
 
 Flip it the other way. If you're counting net carbs and leaning heavily on processed "keto" products loaded with maltitol or isomaltulose, you might be eating significantly more metabolically active carbs than your tracker suggests. For example, a keto candy bar listing 4g net carbs on the package might contain maltitol, which has a glycemic index around 35, roughly half that of regular sugar. That's not nothing.
 
-The practical reality: net carbs works when the fiber and sugar alcohols in your diet are genuinely non-impactful. Total carbs is more conservative and less likely to trip you up, especially if you're new to keto or not hitting ketosis despite thinking you're compliant.
+The practical reality: net carbs works when the fiber and sugar alcohols in your diet are non-impactful. Total carbs is more conservative and less likely to trip you up, especially if you're new to keto or not hitting ketosis despite thinking you're compliant.
 
 ## The Sugar Alcohol Problem (and Why Erythritol Is the Exception)
 
@@ -74,7 +74,7 @@ Not all sugar alcohols behave the same way, and treating them as interchangeable
 | Isomalt | 9 | 2.0 | Partially |
 | Mannitol | 0 | 1.6 | Yes, mostly |
 
-Erythritol is genuinely different. It's absorbed in the small intestine and excreted unchanged in urine, so it has virtually no caloric or glycemic impact. Products sweetened purely with erythritol (Lakanto and Swerve make good ones) are reasonably safe to subtract entirely.
+Erythritol is different. It's absorbed in the small intestine and excreted unchanged in urine, so it has virtually no caloric or glycemic impact. Products sweetened purely with erythritol (Lakanto and Swerve make good ones) are reasonably safe to subtract entirely.
 
 Maltitol is the opposite. It's cheap and everywhere in mass-market "sugar-free" chocolates and candies. Gets absorbed, gets metabolized. Eating 30 grams of maltitol is nothing like eating 30 grams of erythritol, but both might show up as "sugar alcohols" on the label and both might get subtracted in a simple net carbs calculation. That's the problem.
 
@@ -117,7 +117,7 @@ If electrolyte issues are part of your early-keto struggles (very common), a qua
 
 - [Silviu Din](https://www.pexels.com/@silviu-din-1620549)
 
-There's no universal right answer, which I know feels unhelpful when you want a clear rule. But here's how to think about it:
+There's no universal right answer, which can feel unhelpful when a clear rule is what's wanted. But here's how to think about it:
 
 **Count total carbs if:** you're new to keto, you've been stuck for more than two weeks without explanation, you eat a lot of packaged "keto" products, you have type 2 diabetes or insulin resistance and need precise glucose control, or you just want to keep it simple.
 

@@ -22,7 +22,7 @@ faqs:
   - q: "Will keto OMAD destroy my metabolism long-term?"
     a: "The research on metabolic adaptation to OMAD specifically is thin. What we know from broader caloric restriction studies is that some metabolic adaptation occurs with any significant deficit, but it's not the permanent 'damage' the internet suggests. Taking diet breaks every 8-12 weeks appears to help."
   - q: "Is keto OMAD safe for people with diabetes?"
-    a: "For type 2 diabetics, the combination can be genuinely powerful for glycemic control, but it requires physician coordination because medication doses often need adjustment as blood sugar drops. For type 1 diabetics, this protocol carries hypoglycemia risk and needs careful medical supervision."
+    a: "For type 2 diabetics, the combination can be powerful for glycemic control, but it requires physician coordination because medication doses often need adjustment as blood sugar drops. For type 1 diabetics, this protocol carries hypoglycemia risk and needs careful medical supervision."
   - q: "What should my one meal actually look like?"
     a: "Prioritize protein first: 40-60g in the first part of your meal, then fat-heavy sides. A typical solid setup is 8-10oz of fatty protein (salmon, ribeye, chicken thighs with skin), two to three cups of low-carb vegetables cooked in butter or olive oil, and a fat source like avocado or full-fat cheese. Don't start with the fat-heavy foods, you'll fill up before hitting your protein target, and that's the mistake that costs you muscle."
 ---
@@ -68,17 +68,17 @@ Scenario: Client, 44-year-old male, 195 lbs, three strength sessions per week, s
 
 ## Who should actually try this
 
-This is where I'm going to push back on a lot of the keto OMAD cheerleading I see online, because the audience this protocol actually suits well is narrower than the community suggests.
+This is where a lot of the keto OMAD cheerleading found online deserves pushback, because the audience this protocol actually suits well is narrower than the community suggests.
 
-It works reliably for: people with significant insulin resistance or type 2 diabetes (under physician supervision, always), sedentary to lightly active individuals who have stalled on standard keto, people who genuinely find the simplicity of one meal freeing rather than stressful, and those who have already adapted to keto and want to accelerate fat loss for a specific window of time (8-12 weeks, not indefinitely).
+It works reliably for: people with significant insulin resistance or type 2 diabetes (under physician supervision, always), sedentary to lightly active individuals who have stalled on standard keto, people who find the simplicity of one meal freeing rather than stressful, and those who have already adapted to keto and want to accelerate fat loss for a specific window of time (8-12 weeks, not indefinitely).
 
-The research here is mixed for women specifically. A 2021 study in *Cell Metabolism* found sex-specific differences in response to time-restricted eating, with some women showing disrupted cortisol patterns and thyroid hormone changes on aggressive fasting protocols. I don't have solid numbers on exactly how prevalent this is, and I'd be skeptical of anyone who claims to. Women more often report sleep disruption, hair shedding (telogen effluvium), and mood changes on keto OMAD than men. That doesn't mean don't do it, but it does mean start slower: try keto with a 6-hour eating window first and see how your body responds over four weeks before compressing to one meal.
+The research here is mixed for women specifically. A 2021 study in *Cell Metabolism* found sex-specific differences in response to time-restricted eating, with some women showing disrupted cortisol patterns and thyroid hormone changes on aggressive fasting protocols. Solid numbers on exactly how prevalent this is are not available, and anyone who claims to have them deserves skepticism. Women more often report sleep disruption, hair shedding (telogen effluvium), and mood changes on keto OMAD than men. That doesn't mean don't do it, but it does mean start slower: try keto with a 6-hour eating window first and see how your body responds over four weeks before compressing to one meal.
 
 Scenario: Client, 38-year-old woman, 158 lbs, primarily sedentary, significant insulin resistance confirmed by bloodwork. Started keto OMAD after two weeks of standard keto adaptation. Lost 11 lbs over 10 weeks, fasting glucose dropped from 118 mg/dL to 94 mg/dL. Zero hormonal complaints. Continued successfully for six months. This profile, meaning metabolic dysfunction, low exercise stress, previous keto adaptation, seems to be the sweet spot.
 
 ## Making it work: the practical setup
 
-The electrolyte piece is non-negotiable. As of August 2026, the options I recommend most often are LMNT (the unflavored version, about $1.50 per packet) for sodium and potassium, or making your own with NoSalt and regular sea salt mixed into water. Target around 4-5g sodium, 3.5g potassium, and 300-500mg magnesium daily. Don't rely on food alone to hit these on OMAD.
+The electrolyte piece is non-negotiable. As of August 2026, the most commonly recommended options are LMNT (the unflavored version, about $1.50 per packet) for sodium and potassium, or making your own with NoSalt and regular sea salt mixed into water. Target around 4-5g sodium, 3.5g potassium, and 300-500mg magnesium daily. Don't rely on food alone to hit these on OMAD.
 
 Eat your meal in the late afternoon or early evening if possible. The chronobiology research pretty consistently shows that eating earlier aligns better with insulin sensitivity, but practically speaking, most people's social lives make a 4pm dinner impossible to sustain. A 5-7pm window is a workable compromise. Pushing the meal to 8-9pm tends to make things harder, since a large meal close to bedtime can interfere with sleep and leave you hungrier the next morning. If your sleep gets worse or morning hunger spikes, move the meal earlier before changing anything else.
 

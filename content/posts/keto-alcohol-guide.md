@@ -36,7 +36,7 @@ Most of the fear-mongering about alcohol and keto is overblown. Most of the "it'
 
 When you drink alcohol, your liver prioritizes metabolizing it above everything else, including fat. Ketone production essentially pauses while your body works through the ethanol. This doesn't mean you'll immediately fall out of ketosis or that your progress is ruined. It means fat burning slows down for a few hours. For most people, ketone levels bounce back the next morning if they haven't also consumed a bunch of carbs. Moderate drinking on keto rarely derails fat loss when everything else is dialed in. It's the carb-loaded mixers, the late-night snacking that comes with drinking, and the sluggish workout the next day that actually do damage.
 
-There's also the insulin question. Alcohol itself doesn't spike insulin the way carbohydrates do, but sweet mixers absolutely do. A margarita with agave syrup isn't keto just because tequila is technically low-carb. Some research suggests that even pure ethanol can blunt fat oxidation for 12-24 hours in certain people. The research here is genuinely mixed, and it probably varies a lot by person, drinking frequency, and overall metabolic health.
+There's also the insulin question. Alcohol itself doesn't spike insulin the way carbohydrates do, but sweet mixers absolutely do. A margarita with agave syrup isn't keto just because tequila is technically low-carb. Some research suggests that even pure ethanol can blunt fat oxidation for 12-24 hours in certain people. The research here is mixed, and it probably varies a lot by person, drinking frequency, and overall metabolic health.
 
 One more thing: you'll almost certainly get drunk faster on keto. Lower glycogen stores, less food in the gut, and a changed metabolic state all add up. A glass of wine that barely touched you before might hit noticeably harder now. Plan accordingly.
 
@@ -55,13 +55,13 @@ One more thing: you'll almost certainly get drunk faster on keto. Lower glycogen
 | Piña colada | typical serving | 40g+ | Avoid |
 | Regular tonic water | 12 oz | ~20g | Wipes out daily carb budget in one drink |
 
-Let me be direct. The best alcohol choices on keto are ones with zero sugar and zero (or near-zero) carbs. That narrows the field but doesn't eliminate it.
+The best alcohol choices on keto are ones with zero sugar and zero (or near-zero) carbs. That narrows the field but doesn't eliminate it.
 
 **Spirits** are your cleanest option. Plain vodka, gin, tequila (100% agave, like Espolòn or Casamigos), whiskey, bourbon, scotch, rum (unflavored) all come in at 0g net carbs per standard 1.5oz pour. The calories are there (around 96-100 per shot), but no carbs. The catch is what you mix them with. Club soda: great. Diet tonic: fine. Regular tonic water has about 20g of sugar per 12oz, which wipes out your entire daily carb budget in one drink. Flavored vodkas and spiced rums often have added sugars, so read before you pour.
 
 **Dry wine** is workable. A standard 5oz pour of dry red (Cabernet, Pinot Noir, Merlot) runs about 3-4g net carbs. Dry whites like Sauvignon Blanc or unoaked Chardonnay are similar. What trips people up is that "dry" isn't regulated as tightly as you'd hope, and restaurant pours are rarely 5oz. Sweet wines, dessert wines, Riesling, Moscato, most rosés: skip them or check carefully. Champagne and brut sparkling wine actually land around 2-3g per 4oz serving, which makes them a surprisingly reasonable option at celebrations.
 
-**Beer** is mostly a no. A regular IPA can run 15-20g of carbs. But "light" beers are genuinely different. Michelob Ultra is 2.6g per 12oz. Bud Select 55 is about 1.9g. Corona Premier is 2.6g. They're not exciting beers, but they work if you want something cold from a bottle. A few craft breweries are also making legitimate low-carb options now, worth checking your local scene.
+**Beer** is mostly a no. A regular IPA can run 15-20g of carbs. But "light" beers are different. Michelob Ultra is 2.6g per 12oz. Bud Select 55 is about 1.9g. Corona Premier is 2.6g. They're not exciting beers, but they work if you want something cold from a bottle. A few craft breweries are also making legitimate low-carb options now, worth checking your local scene.
 
 **What to avoid without question:** regular cocktails (a piña colada can hit 40g+ of carbs), hard ciders, flavored hard seltzers with juice added, sangria, wine coolers, Baileys and similar cream liqueurs, and anything with simple syrup, grenadine, or fruit juice as a base.
 
