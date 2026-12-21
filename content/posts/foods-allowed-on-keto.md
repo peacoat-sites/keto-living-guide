@@ -2,7 +2,7 @@
 title: "Your Complete Keto Food List: What You Can Actually Eat"
 date: 2026-05-23T18:30:00.129580+00:00
 draft: false
-description: "Discover which foods are allowed on keto. From healthy fats and proteins to low-carb veggies, learn what to eat to stay in ketosis and reach your goals."
+description: "A keto diet food list: fats, eggs, fatty meats, seafood, full-fat dairy and low-carb veggies, plus what to avoid to stay under 20 to 50g net carbs."
 image: "/img/heroes/19808822.jpg"
 categories: ["basics"]
 tags: ["fats", "protein", "vegetables"]
@@ -19,15 +19,40 @@ faqs:
    a: "When you're starting out, yes. Tracking for at least the first two to four weeks builds an accurate mental map of where carbs actually hide. Most people are shocked to discover how quickly small amounts add up. After you've built that intuition, many people transition to more casual tracking. Apps like Cronometer or Carb Manager make this easy. A decent set of meal prep containers paired with a food scale turns tracking into a 5-minute daily habit rather than a burden. (This site may earn a commission on qualifying purchases.)"
  - q: "What are electrolytes, and why do people keep mentioning them?"
    a: "When you cut carbs, your kidneys excrete more sodium, which triggers losses of potassium and magnesium as well. This electrolyte depletion is the main cause of 'keto flu,' the fatigue, headaches, and muscle cramps some people experience in the first one to two weeks. Salting your food generously, eating magnesium-rich foods like spinach and pumpkin seeds, and considering a dedicated keto electrolyte supplement can make the transition dramatically more comfortable. (This site may earn a commission on qualifying purchases.)"
+ - q: "How many carbs can you eat on keto?"
+   a: "Most people stay under 20 to 50 grams of net carbs per day. Net carbs are total carbohydrates minus fiber and, in some calculations, sugar alcohols."
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 ---
 Most people think cutting carbs means chicken breast and iceberg lettuce until they're miserable. Then they find out avocado exists, bacon is allowed, and heavy cream goes in coffee. Suddenly the whole thing looks edible. A well-stocked keto kitchen is actually surprisingly abundant. The problem is nobody tells you where the lines are drawn, so you either stall out or quit after eating one banana and deciding the diet's impossible. Let's fix that with a real breakdown of what you can eat, why it works, and how to actually cook it.
 
 ---
+
+## What foods are on the keto diet food list?
+
+The keto diet food list is built around fats, moderate protein, eggs, full-fat dairy, and low-carb vegetables that grow above ground. Most people aim to stay under 20 to 50 grams of net carbs per day.
+
+**Eat:**
+
+- **Fats and oils:** butter, ghee, extra-virgin olive oil, coconut oil, avocado oil, lard, tallow, heavy whipping cream
+- **Meat and poultry:** ribeye, chicken thighs, pork belly, lamb chops, 80/20 ground beef, bacon (check labels for added sugars)
+- **Seafood:** salmon, sardines, mackerel, anchovies, shrimp, scallops, crab, lobster
+- **Eggs:** about 0.4 grams of net carbs each
+- **Dairy (full-fat only):** cheddar, brie, gouda, mozzarella, parmesan, cream cheese, sour cream
+- **Vegetables:** leafy greens, broccoli, cauliflower, zucchini, cucumber, celery, asparagus, green beans, mushrooms
+
+**Avoid:**
+
+- Potatoes, sweet potatoes, corn, peas, and legumes
+- Bananas (about 24 grams of net carbs each) and fruit juice
+- Milk (12 grams of carbs per cup) and flavored yogurts
+- Whole-grain bread
+- Margarine, soybean, corn, canola, and sunflower oils, and anything labeled "fat-free"
+
+The sections below explain each group in more detail.
 
 ## The Core Logic: Fat Burns When Carbs Are Gone
 

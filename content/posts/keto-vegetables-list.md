@@ -2,7 +2,7 @@
 title: "The Complete Keto Vegetables Guide: What to Eat"
 date: 2026-05-22T08:53:31.671993+00:00
 draft: false
-description: "Discover the best keto vegetables to eat on a low carb diet. Our complete list helps you stay in ketosis while enjoying nutritious, delicious veggies every day."
+description: "Keto vegetables to eat: leafy greens, broccoli, cauliflower, zucchini. Skip potatoes and corn. See net carbs per serving for every option."
 image: "/img/heroes/3159251.jpg"
 categories: ["basics"]
 tags: ["vegetables", "ketosis", "net carbs"]
@@ -19,13 +19,25 @@ faqs:
    a: "Technically, yes, but it is not recommended long-term. People who go very low on vegetables often struggle with constipation, micronutrient deficiencies, and the kind of fatigue that's blamed on 'keto' when it's actually a nutrition gap. Vegetables make keto sustainable and healthier over time. If you're not a fan of vegetables, start with ones that are easy to hide in eggs, soups, or smoothies and work from there."
  - q: "Why does my keto app show different carb counts than what you've listed?"
    a: "Carb counts vary based on the specific variety of a vegetable, whether it's raw or cooked (cooking concentrates sugars slightly and shrinks volume), and the database your app is pulling from. The numbers in this article are reasonable averages, not laboratory-precise figures. Use them as a guide, and when in doubt, default to the database entry that shows the preparation method closest to how you're actually eating the food."
+ - q: "Are carrots keto friendly?"
+   a: "In small amounts, yes. A medium raw carrot has about 5 grams of net carbs, so a few carrot sticks are unlikely to cause problems. A full cup of cooked carrots has around 11 grams, which uses up a large share of a daily carb budget."
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 ---
 You've just committed to keto, you're standing in the produce section of the grocery store, and suddenly every vegetable you've ever eaten feels like a potential trap. Is that zucchini fine? What about carrots? And corn counts as a vegetable, right? This produce-aisle paralysis is extremely common among people starting a ketogenic diet. Most vegetables are not the enemy. The tricky part is knowing which ones are working with your goals and which ones are quietly blowing your carb budget before dinner even hits the table.
+
+## What vegetables can you eat on keto?
+
+The best keto vegetables are above-ground, fiber-rich ones such as leafy greens, broccoli, cauliflower, zucchini, cucumber, celery, asparagus, mushrooms, and green beans. Starchy vegetables like potatoes, sweet potatoes, corn, parsnips, and plantains are the ones to skip. Most people aim for roughly 20 to 50 grams of net carbs per day, so the goal is to fill your plate with the lowest-carb options first.
+
+- **Eat freely:** leafy greens (about 1 to 3 grams net carbs per raw cup), cauliflower (3 to 4 grams per cup), zucchini (about 3 grams per cup), broccoli (about 4 grams per cup), and cucumber (about 2 grams per cup).
+- **Track portions:** tomatoes (about 5 grams per medium tomato), onions, carrots, beets, and winter squash.
+- **Skip or save for occasional treats:** potatoes (30 to 37 grams per medium potato), sweet potatoes, corn, parsnips, and plantains.
+
+Net carbs are total carbohydrates minus fiber, which is why fiber-heavy vegetables fit so easily into a keto day. The sections below list serving sizes and carb counts for each vegetable.
 
 ## Why Vegetables Matter More on Keto Than You Might Think
 

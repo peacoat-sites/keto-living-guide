@@ -2,7 +2,7 @@
 title: "Keto Grocery List for Beginners: What to Buy and Skip"
 date: 2026-05-25T13:58:54.757297+00:00
 draft: false
-description: "A keto grocery list is built on meat, eggs, fats, low-carb vegetables, and full-fat dairy. See what to buy, what to skip, and a one-week shopping list."
+description: "A keto grocery list covers meat, eggs, fats, low-carb vegetables, and full-fat dairy. See what to buy, what to skip, and a one-week shopping list."
 image: "/img/heroes/3962283.jpg"
 categories: ["recipes"]
 tags: ["grocery", "fats", "dairy"]
@@ -21,15 +21,31 @@ faqs:
    a: "This is one of the harder practical challenges, and it should not be minimized. The most useful approach is building meals around a keto-friendly protein and vegetable base, then adding a carb side (rice, bread, pasta) separately for the non-keto members. That way you're cooking one meal, not two. Keep your keto staples clearly identified so they don't disappear into family snacking. When everyone's eating from the same pot of protein and vegetables, the friction goes down considerably."
  - q: "What should be on a keto grocery list?"
    a: "A keto grocery list covers four categories: proteins, fats and oils, low-carb vegetables, and dairy. Buy fatty meats, eggs, salmon or sardines, avocados, butter, spinach, zucchini, cauliflower, broccoli, heavy cream, and cheddar. Skip potatoes, corn, beets, and sugary sauces. Keto typically means staying under 20 to 50 grams of net carbs per day, so check labels on sausages, condiments, and yogurt."
+ - q: "Are onions and tomatoes allowed on a keto grocery list?"
+   a: "Yes, in moderation. Onions have about 11g net carbs per cup raw, so they work best as flavoring, and a medium tomato has roughly 5 to 7g net carbs."
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 ---
 **A keto grocery list is a shopping list built around naturally low-carb whole foods: proteins, fats and oils, low-carb vegetables, and full-fat dairy.** Keto typically means staying under 20 to 50 grams of net carbs per day, so the list favors fatty meats, eggs, avocados, leafy greens, and cheese while skipping potatoes, corn, and beets. Packaged keto products are optional, not the foundation.
 
 The rest of the article walks through each category, flags foods with hidden carbs, covers electrolytes and a few specialty items, and ends with a one-week shopping list template for one person. Anyone managing a health condition should check with a dietitian or doctor first.
+
+## Quick keto grocery list: the essentials to put in your cart
+
+A keto grocery list comes down to four categories: proteins, fats and oils, low-carb vegetables, and full-fat dairy. With a target of roughly 20 to 50 grams of net carbs per day, these are the basics to buy first.
+
+- **Proteins:** ground beef, ribeye, chicken thighs, pork shoulder, bacon, salmon, sardines, shrimp, and eggs (a dozen to two dozen per week)
+- **Fats and oils:** butter or ghee, avocado oil, coconut oil, olive oil, and five to seven avocados
+- **Vegetables:** spinach, kale, zucchini, cauliflower, broccoli, cucumber, celery, asparagus, and mushrooms, plus frozen spinach and cauliflower rice
+- **Dairy:** heavy cream, plain full-fat Greek yogurt, cheddar, parmesan, cream cheese, and sour cream
+- **Pantry:** mustard, hot sauce, mayonnaise, salsa, macadamia nuts, pecans, and salt
+
+**Leave these off the list:** potatoes, sweet potatoes, parsnips, corn, peas, beets, milk, ketchup, and most store-bought barbecue sauces and teriyaki. Sausages, deli meats, and marinades with added sugar are also worth avoiding.
+
+Check labels on yogurt, mayonnaise, and processed meats, since carbs hide there. Onions, tomatoes, and carrots are not off limits, but they need portion control.
 
 ## The Logic Behind a Keto Grocery List (Before You Buy Anything)
 

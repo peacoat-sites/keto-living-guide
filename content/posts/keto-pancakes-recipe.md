@@ -2,7 +2,7 @@
 title: "Fluffy Keto Pancakes: The Easy Low-Carb Breakfast"
 date: 2026-07-03T14:54:32.627574+00:00
 draft: false
-description: "Low-carb keto pancakes need just four eggs, almond flour, coconut oil and vanilla. Blend the eggs and cook on medium-low heat for a lighter texture."
+description: "Keto pancakes need four eggs, almond flour, coconut oil and vanilla. Blend the eggs, cook on medium-low heat, and flip after about 90 seconds."
 image: "/img/heroes/600618.jpg"
 categories: ["recipes"]
 tags: ["recipes", "breakfast", "baking"]
@@ -25,7 +25,9 @@ faqs:
     a: "No. Save your money. A box of keto pancake mix costs $8 to $12 and makes four to six batches. This recipe costs about two bucks in ingredients per batch and tastes better because you control it. The specialty stuff exists because marketing, not because you need it."
   - q: "How do you make fluffy low carb keto pancakes?"
     a: "Blend four large eggs for about 30 seconds to add air, then blend in two tablespoons of almond flour, melted coconut oil or butter, and vanilla. Cook about a quarter inch thick in a buttered nonstick skillet over medium-low heat. Give the first side about 90 seconds until golden, then 60 seconds on the second. They will be denser and richer than regular pancakes, but not rubbery."
-lastmod: 2026-11-16T16:00:00Z
+  - q: "How long do keto pancakes last in the fridge?"
+    a: "Cooked keto pancakes keep for about three days refrigerated in a sealed container. They can be reheated in a 300°F oven for about six minutes. Freezing works too, but the pancakes turn denser."
+lastmod: 2026-12-21T16:00:00Z
 ---
 
 Keto pancakes can easily turn out dense and eggy if the technique isn't right, with a texture more like slightly sweet rubber.
@@ -33,6 +35,27 @@ Keto pancakes can easily turn out dense and eggy if the technique isn't right, w
 Here's the shift that helps: stop thinking of keto pancakes as a workaround and treat them as their own thing. They're not going to taste like Aunt Jemima, and once you let go of that expectation, they're better in ways regular pancakes aren't: denser, richer, and less likely to leave you hungry two hours later.
 
 This is the thing most recipes get wrong. They try too hard to fake the fluffiness of regular pancakes, load them with xanthan gum or psyllium husk, and end up with something that tastes like health food. The best keto pancakes lean into what they actually are: an egg-based platform for toppings.
+
+## What are keto pancakes made of?
+
+Keto pancakes are an egg-based batter made with a small amount of almond flour instead of wheat flour, cooked in butter on medium-low heat. The basic version needs only four ingredients and makes three to four pancakes.
+
+**Ingredients**
+
+- 4 large eggs
+- 2 tablespoons almond flour
+- 1 tablespoon melted coconut oil or butter
+- 1/2 teaspoon vanilla
+- Optional: a pinch of cinnamon and about 2 grams of monk fruit sweetener
+
+**Quick method**
+
+1. Blend the eggs for about 30 seconds, then add the remaining ingredients and blend 20 seconds more until smooth.
+2. Heat a nonstick skillet over medium-low heat and let the butter get foamy.
+3. Pour in roughly a quarter cup of batter per pancake, about a quarter inch thick.
+4. Cook for about 90 seconds until golden, flip gently, then cook about 60 seconds more.
+
+Almond flour is the best choice here because it tastes neutral and keeps the pancakes moist. Coconut flour absorbs too much moisture and turns them chalky, so it needs about half the amount.
 
 ## The Core Recipe That Actually Works
 

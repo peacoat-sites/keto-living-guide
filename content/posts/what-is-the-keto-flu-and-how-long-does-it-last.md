@@ -2,7 +2,7 @@
 title: "Keto Flu Symptoms, Causes, and How Long It Lasts"
 date: 2026-06-01T15:34:56.142176+00:00
 draft: false
-description: "Keto flu symptoms include headache, fatigue, brain fog, cramps and irritability after cutting carbs. See the timeline, causes and how to ease them."
+description: "Keto flu is temporary headache, fatigue and brain fog after cutting carbs, peaking days 3-5 and easing by days 6-10. Electrolytes help in 24-48 hours."
 image: "/img/heroes/7641422.jpg"
 categories: ["basics"]
 tags: ["keto flu", "side effects", "electrolytes"]
@@ -21,11 +21,13 @@ faqs:
    a: "It can, and the mechanism is interesting. Carbohydrates support serotonin and melatonin synthesis, so people sometimes sleep worse in the first week or two on keto. Magnesium supplementation helps. So does keeping carb restriction to earlier in the day if you're doing carb cycling, or ensuring adequate calorie intake overall. Sleep disruption typically normalizes by weeks 2-3."
  - q: "What are the symptoms of keto flu?"
    a: "Common keto flu symptoms are headache, fatigue, brain fog, trouble concentrating, irritability, muscle cramps, nausea, and constipation or loose stools. Some people also get strong carb cravings. Not everyone gets all of them, and severity varies. Symptoms typically peak around days 3 through 5, and the acute ones often lift by days 6 through 10. Severe symptoms such as chest palpitations, vomiting or confusion need medical evaluation."
+ - q: "Is keto flu actually the flu?"
+   a: "No. Keto flu is not an infection. It is a cluster of temporary symptoms driven largely by lost sodium, potassium and magnesium, mild dehydration, and the brain switching from glucose to ketones."
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 ---
 **Keto flu is a temporary cluster of symptoms, such as headache, fatigue, brain fog and irritability, that can appear after cutting carbs, largely driven by lost sodium, potassium and magnesium plus the brain switching fuel sources.** Symptoms typically peak around days 3 through 5, and the acute ones often lift by days 6 through 10, though broader adaptation can take 4 to 6 weeks. Replacing electrolytes directly can ease symptoms within 24 to 48 hours, but severity and duration vary from person to person.
 
@@ -116,6 +118,26 @@ A few specific behaviors reliably extend or intensify the transition.
 **Alcohol.** Even dry wine and spirits. Alcohol impairs ketone production, stresses the liver (which is working hard during adaptation), and acts as a diuretic that worsens electrolyte loss. The first two weeks are not the time.
 
 **Stress.** Cortisol raises blood glucose through gluconeogenesis, which can dull ketosis and slow adaptation. You can't control everything, but recognize that a high-stress start to keto means a harder transition.
+
+## How to get rid of keto flu fast
+
+The fastest way to ease keto flu is to replace lost electrolytes, starting with sodium, and to avoid anything that adds extra stress in the first two weeks. Electrolyte replacement can cut the misery noticeably within 24 to 48 hours, though the brain's fuel switch still takes days.
+
+**Do this:**
+
+- Get 3,000-5,000mg of sodium daily, using salted food and 1-2 cups of bone broth.
+- Get 2,000-3,500mg of potassium from food such as avocado, salmon, leafy greens and mushrooms.
+- Take 200-400mg of magnesium glycinate or malate at night.
+- Drink to thirst rather than flooding yourself with plain water, which can dilute sodium further.
+- Eat enough fat and calories. Under-eating extends the misery.
+
+**Avoid this for the first two weeks:**
+
+- Intense workouts (light walking is fine)
+- Fasting stacked on top of carb cutting
+- Alcohol, which worsens electrolyte loss and impairs ketone production
+
+Expect symptoms to peak around days 3 through 5 and the acute ones to lift by days 6 through 10. If you are three weeks in and still feel terrible, something specific is likely off, such as low sodium, under-eating or too much hard exercise, and it is worth troubleshooting rather than waiting.
 
 ## When to Talk to a Doctor
 
