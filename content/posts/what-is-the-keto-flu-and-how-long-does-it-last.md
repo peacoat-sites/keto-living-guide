@@ -1,7 +1,6 @@
 ---
 title: "Keto Flu Symptoms, Causes, and How Long It Lasts"
 date: 2026-06-01T15:34:56.142176+00:00
-googlebot_noindex: true
 draft: false
 description: "Keto flu symptoms include headache, fatigue, brain fog, cramps and irritability after cutting carbs. See the timeline, causes and how to ease them."
 image: "/img/heroes/7641422.jpg"

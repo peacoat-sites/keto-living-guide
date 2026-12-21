@@ -1,7 +1,6 @@
 ---
 title: "Best Keto Sweetener With No Aftertaste for Baking"
 date: 2026-08-05T14:59:05.287447+00:00
-googlebot_noindex: true
 lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Allulose is the best keto sweetener with no aftertaste for baking, while blends like Lakanto cut erythritol's cooling effect. Compare each by recipe type."

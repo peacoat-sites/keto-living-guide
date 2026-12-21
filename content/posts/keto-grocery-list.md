@@ -1,7 +1,6 @@
 ---
 title: "Keto Grocery List for Beginners: What to Buy and Skip"
 date: 2026-05-25T13:58:54.757297+00:00
-googlebot_noindex: true
 draft: false
 description: "A keto grocery list is built on meat, eggs, fats, low-carb vegetables, and full-fat dairy. See what to buy, what to skip, and a one-week shopping list."
 image: "/img/heroes/3962283.jpg"

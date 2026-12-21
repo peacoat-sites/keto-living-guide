@@ -1,7 +1,6 @@
 ---
 title: "Keto Insomnia Causes and What Helps You Sleep Better"
 date: 2026-07-25T14:13:18.488706+00:00
-googlebot_noindex: true
 lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Keto insomnia is common in the first weeks, often tied to low magnesium and overnight cortisol. Learn the causes, fixes, and when to get bloodwork."

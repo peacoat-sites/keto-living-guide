@@ -1,7 +1,6 @@
 ---
 title: "Are Berries on a Keto Diet Okay? Best Picks and Portions"
 date: 2026-07-31T15:02:26.145354+00:00
-googlebot_noindex: true
 lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Yes, berries fit on a keto diet. Raspberries and blackberries are lowest in net carbs, blueberries need portion control, and frozen works as well as fresh."

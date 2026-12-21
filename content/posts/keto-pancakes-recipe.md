@@ -1,7 +1,6 @@
 ---
 title: "Fluffy Keto Pancakes: The Easy Low-Carb Breakfast"
 date: 2026-07-03T14:54:32.627574+00:00
-googlebot_noindex: true
 draft: false
 description: "Low-carb keto pancakes need just four eggs, almond flour, coconut oil and vanilla. Blend the eggs and cook on medium-low heat for a lighter texture."
 image: "/img/heroes/600618.jpg"

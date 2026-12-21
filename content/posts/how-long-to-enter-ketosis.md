@@ -1,7 +1,6 @@
 ---
 title: "How Long Does It Take to Enter Ketosis and What Changes It?"
 date: 2026-05-22T01:06:21.316979+00:00
-googlebot_noindex: true
 draft: false
 description: "Ketosis usually begins within 3 to 5 days of eating 20 grams of net carbs or fewer, but it can take 2 days to 2 weeks. See what changes your timeline."
 image: "/img/heroes/6941102.jpg"
