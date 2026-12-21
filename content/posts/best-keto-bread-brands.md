@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: false
 description: "Discover the best keto bread brands available today. Compare low-carb options that taste great and fit your ketogenic lifestyle perfectly."
 image: "/img/heroes/1571073.jpg"
-categories: ["products"]
+categories: ["Is It Keto"]
 tags: ["baking", "grocery"]
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"

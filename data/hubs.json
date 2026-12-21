@@ -1,0 +1,274 @@
+{
+ "is-it-keto": {
+  "h1": "Check if a food is keto",
+  "intro": "You have a specific food in mind and want to know if it fits your carb limit. Find it below, compare the carb numbers, and decide how much, if any, to eat.",
+  "list_heading": "Foods people ask about",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Carrots",
+    "text": "A medium raw carrot has about 4.3g net carbs, so small planned portions can fit. A cup of cooked carrots has about 11.4g, and carrot juice is the form to avoid.",
+    "url": "/are-carrots-keto-friendly/"
+   },
+   {
+    "name": "Canned vegetables",
+    "text": "Green beans, spinach, and artichoke hearts are the safest canned picks. Corn, peas, carrots, and beets are where people get burned, so check the label for added sugar and serving size.",
+    "url": "/best-canned-vegetables-for-keto/"
+   },
+   {
+    "name": "Keto bread",
+    "text": "Franz Keto Bread has 1g net carb per slice, and Sola runs 2 to 3g. Netting out fiber works for most people, but check with your care team if you follow a strict therapeutic keto plan.",
+    "url": "/best-keto-bread-brands/"
+   },
+   {
+    "name": "Costco snacks",
+    "text": "Cheese, nuts, olives, hard-boiled eggs, jerky, and pork rinds cover most of what is worth buying. Flip jerky and flavored nuts over, since sugar hides in them.",
+    "url": "/best-low-carb-snacks-at-costco/"
+   },
+   {
+    "name": "Cream cheese",
+    "text": "Plain full-fat cream cheese has roughly 1 gram of net carbs per ounce. Flavored and reduced-fat tubs change the math, and the bagel or crackers underneath usually matter more than the spread.",
+    "url": "/can-i-have-cream-cheese-on-keto/"
+   },
+   {
+    "name": "Milk",
+    "text": "Whole milk has roughly 12 grams of carbs per cup, which is more than half of a 20g day. Heavy cream, at about 0.4g net carbs per tablespoon, and unsweetened almond milk are the usual swaps.",
+    "url": "/can-i-have-milk-on-keto-diet/"
+   },
+   {
+    "name": "Greek yogurt",
+    "text": "Plain full-fat Greek yogurt has roughly 5 to 7g net carbs per 5.3 oz serving, so it fits in moderate portions. Flavored and low-fat versions often carry 15 to 25g carbs and do not fit.",
+    "url": "/is-greek-yogurt-keto-friendly/"
+   },
+   {
+    "name": "Electrolyte drinks",
+    "text": "Check the sugar line before you buy: Liquid I.V. original has 11g per serving, while the sugar-free version has none. If you have kidney disease, high blood pressure, or take medication, ask your doctor before adding sodium or potassium.",
+    "url": "/keto-electrolyte-drinks/"
+   }
+  ],
+  "compare": {
+   "caption": "Common foods compared by carbs per typical serving",
+   "columns": [
+    "Food",
+    "Net carbs",
+    "Fits keto?",
+    "Better swap"
+   ],
+   "rows": [
+    [
+     "Whole milk, 1 cup",
+     "About 12g",
+     "Not on strict keto",
+     "Heavy cream, about 0.4g per tbsp"
+    ],
+    [
+     "Unsweetened almond milk, 1 cup",
+     "About 1 to 2g",
+     "Yes",
+     "None needed"
+    ],
+    [
+     "Plain full-fat cream cheese, 1 oz",
+     "About 1g",
+     "Yes",
+     "None needed"
+    ],
+    [
+     "Flavored cream cheese, 2 tbsp",
+     "About 4 to 8g",
+     "Usually no",
+     "Plain cream cheese"
+    ],
+    [
+     "Plain full-fat Greek yogurt, 5.3 oz",
+     "About 5 to 7g",
+     "Small portions",
+     "Full-fat sour cream, about 1g per 2 tbsp"
+    ],
+    [
+     "Chobani Vanilla Blended, 5.3 oz",
+     "20g",
+     "No",
+     "Plain full-fat Greek yogurt"
+    ],
+    [
+     "Raw medium carrot",
+     "About 4.3g",
+     "Small, planned portions",
+     "4 baby carrots, about 2.8g"
+    ],
+    [
+     "Canned corn, 1/2 cup",
+     "12 to 15g",
+     "No",
+     "Canned green beans, 2 to 3g"
+    ],
+    [
+     "Franz Keto Bread, 1 slice",
+     "1g",
+     "Yes",
+     "None needed"
+    ]
+   ]
+  },
+  "meta": "Check whether carrots, milk, Greek yogurt, cream cheese, bread, canned vegetables, and snacks fit keto, with net carb numbers and swaps."
+ },
+ "basics": {
+  "h1": "Start keto the right way",
+  "intro": "You want to get started on keto, or fix what is not working, without wading through conflicting advice. Use the calculator for a starting point, then work through the steps below in order. If you take medication for diabetes or blood pressure, are pregnant, or have kidney or liver disease, check with your doctor first.",
+  "tool_heading": "What should your keto macros be?",
+  "list_heading": "First steps on keto",
+  "ordered": true,
+  "items": [
+   {
+    "name": "Check that keto fits your life",
+    "text": "A short quiz looks at seven factors that predict whether you will stick with keto, and it gives you a next step whether you fit well or not.",
+    "url": "/is-keto-right-for-you/"
+   },
+   {
+    "name": "Set your daily carb limit",
+    "text": "Twenty grams of total carbs per day is the conservative level where nearly everyone reaches ketosis, and many people land between 20 and 50 grams of net carbs. If you manage a health condition or take medication, have a doctor or dietitian guide the number.",
+    "url": "/keto-carbs-per-day-limit/"
+   },
+   {
+    "name": "Learn how to count net carbs",
+    "text": "Net carbs are total carbs minus fiber and some sugar alcohols, such as erythritol. Maltitol should be counted in full, and beginners are better off tracking total carbs at first.",
+    "url": "/net-carbs-vs-total-carbs/"
+   },
+   {
+    "name": "Stock the foods you can eat",
+    "text": "Build meals around fatty meat, fish, eggs, full-fat dairy, and low-carb vegetables like leafy greens. Starchy foods like potatoes and corn can use up your carb budget in one serving.",
+    "url": "/foods-allowed-on-keto/"
+   },
+   {
+    "name": "Choose your fats",
+    "text": "Olive oil, avocado oil, butter, and ghee cover most cooking. MCT oil is optional, and if you try it, start with a teaspoon rather than a tablespoon to avoid stomach trouble.",
+    "url": "/best-fats-on-keto/"
+   },
+   {
+    "name": "Know how long ketosis takes",
+    "text": "Entering ketosis usually takes about 3 to 5 days at 20 grams of net carbs or fewer, but the range runs from 2 days to 2 weeks. People with insulin resistance, prediabetes, or type 2 diabetes may need closer to 10 to 14 days.",
+    "url": "/how-long-to-enter-ketosis/"
+   },
+   {
+    "name": "Plan for keto flu",
+    "text": "Headache, fatigue, and brain fog can show up after cutting carbs, often peaking around days 3 through 5. Replacing sodium, potassium, and magnesium can ease them, and people with diabetes or kidney disease should talk to a doctor.",
+    "url": "/what-is-the-keto-flu-and-how-long-does-it-last/"
+   },
+   {
+    "name": "Check your ketones",
+    "text": "A blood reading above 0.5 mmol/L is generally treated as the entry point to nutritional ketosis. Urine strips are fine early on but become unreliable once you are fat-adapted.",
+    "url": "/blood-ketone-levels-chart/"
+   }
+  ],
+  "meta": "Start keto with a macro calculator and clear first steps: carb limits, net carbs, foods, fats, ketosis timing, keto flu, and checking ketones."
+ },
+ "recipes": {
+  "h1": "Cook keto meals and treats",
+  "intro": "You are trying to work out what to cook, bake, or buy for your next meal on keto. This page points you to the right recipe or shopping guide for the job.",
+  "list_heading": "What to make, bake, and buy",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Plan a month of meals",
+    "text": "Treat the first month in phases: adaptation, calibration, momentum, and refinement. Keep a few staple dinners on rotation and swap one item at a time so you do not get bored.",
+    "url": "/keto-30-day-meal-plan/"
+   },
+   {
+    "name": "Stock the kitchen",
+    "text": "Build the list around proteins, fats and oils, low-carb vegetables, and full-fat dairy. Packaged keto products are optional extras, not the foundation. If you manage a health condition, check with a doctor or dietitian first.",
+    "url": "/keto-grocery-list/"
+   },
+   {
+    "name": "Make quick pancakes",
+    "text": "The base is four large eggs, two tablespoons of almond flour, melted butter or coconut oil, and vanilla. Blend the eggs first and cook over medium-low heat so the pancakes do not turn rubbery.",
+    "url": "/keto-pancakes-recipe/"
+   },
+   {
+    "name": "Find breakfasts without eggs",
+    "text": "Smoked salmon with cream cheese, beef sausage patties, cottage cheese, and plain full-fat Greek yogurt all carry real protein. Check the label on sausage for added sugars and fillers.",
+    "url": "/keto-breakfast-ideas-without-eggs/"
+   },
+   {
+    "name": "Choose a sweetener for baking",
+    "text": "Allulose browns like sugar and keeps baked goods moist. Erythritol can leave a cooling sensation, and blends such as Lakanto and Swerve measure like sugar and soften that effect.",
+    "url": "/best-keto-friendly-sweeteners-for-baking/"
+   },
+   {
+    "name": "Bake fudgy brownies",
+    "text": "Bake at 325°F with blanched almond flour and a sweetener blend, and pull them while the center still looks slightly underdone. Let them cool completely in the pan before cutting for clean squares.",
+    "url": "/keto-brownies-recipe/"
+   },
+   {
+    "name": "Make a creamy cheesecake",
+    "text": "Use cream cheese that has been out of the fridge at least 90 minutes, and mix only until combined. Bake with a pan of hot water on the rack below to cut down on cracking.",
+    "url": "/keto-cheesecake-recipe/"
+   },
+   {
+    "name": "Order at restaurants",
+    "text": "Look up the menu before you go, and ask for sauces and dressings on the side, since that is where carbs tend to hide. Assume restaurant carb counts run higher than listed and leave yourself some margin.",
+    "url": "/keto-at-restaurants/"
+   },
+   {
+    "name": "Buy snacks at the grocery store",
+    "text": "Check total carbs first, then look at which sugar alcohols are being subtracted. Hard-boiled eggs, string cheese, olives, and macadamia nuts are reliable picks that need no keto label.",
+    "url": "/best-keto-snacks-to-buy-at-the-grocery-store/"
+   }
+  ],
+  "meta": "Keto recipes and food-prep guides: meal plans, grocery lists, breakfasts, baking sweeteners, brownies, cheesecake, restaurant orders, and snacks."
+ },
+ "health": {
+  "h1": "Keto and your health",
+  "intro": "You want to know whether keto is safe for you and how to handle the side effects that come with it. Find your situation below, then decide what to try and what to raise with your doctor.",
+  "list_heading": "Common health questions on keto",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Leg cramps",
+    "text": "Lower insulin makes your kidneys flush sodium, and potassium and magnesium go with it. Replace electrolytes rather than just drinking more water, since sodium is often the missing piece in the first weeks.",
+    "url": "/leg-cramps-on-keto-causes/"
+   },
+   {
+    "name": "Trouble sleeping",
+    "text": "Low magnesium and a cortisol bump when blood glucose dips overnight can wake you in the early morning hours. It often eases by weeks four to six, and if it lasts past that, look for another cause and talk to a healthcare provider.",
+    "url": "/keto-insomnia-why-cant-i-sleep/"
+   },
+   {
+    "name": "Keto breath",
+    "text": "The fruity or nail polish smell is acetone, a ketone you exhale, so brushing and mouthwash only mask it. It typically peaks in the first few weeks and fades as you adapt, and water and electrolytes can help.",
+    "url": "/keto-breath-causes/"
+   },
+   {
+    "name": "Blood pressure",
+    "text": "Keto often lowers blood pressure, but electrolyte loss in the first week can make readings climb. If you take blood pressure medication, dizziness when you stand is a reason to measure your pressure and call your prescriber, since the dose may need adjusting.",
+    "url": "/keto-and-blood-pressure/"
+   },
+   {
+    "name": "Long-term safety",
+    "text": "Most long-term keto studies stop at about two years, so nobody can call it settled either way. Kidney stones, bone density and LDL response are the areas to watch, so get regular bloodwork and talk to your doctor first if you have a stone history or kidney or liver disease.",
+    "url": "/is-keto-safe-long-term/"
+   },
+   {
+    "name": "Sweeteners and your gut",
+    "text": "Sugar alcohols like maltitol and sorbitol cause most of the real side effects, such as gas, bloating and loose stools. Check ingredient lists on keto bars and blends, and test one sweetener at a time.",
+    "url": "/artificial-sweeteners-side-effects/"
+   },
+   {
+    "name": "Breastfeeding",
+    "text": "Strict keto has limited evidence in nursing mothers, and eating too little can cut milk supply. Rare cases of starvation ketoacidosis have been reported, so a moderate low-carb approach is the safer starting point. Check with your doctor first.",
+    "url": "/keto-diet-while-breastfeeding/"
+   },
+   {
+    "name": "Protein for muscle",
+    "text": "Aim for 1.6 to 2.2 g of protein per kg of body weight daily if you lift. Fear of leaving ketosis shouldn't push you into underfeeding protein.",
+    "url": "/how-much-protein-per-day-to-build-muscle/"
+   },
+   {
+    "name": "Coming off keto",
+    "text": "Add carbs back gradually, starting with fiber-rich foods like lentils, sweet potato, berries and oats. A quick jump on the scale afterward is mostly water and glycogen, not fat.",
+    "url": "/reintroducing-carbs-after-keto/"
+   }
+  ],
+  "meta": "Keto side effects and safety questions answered: cramps, sleep, breath, blood pressure, sweeteners, breastfeeding, protein and coming off keto."
+ }
+}

@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: false
 description: "Learn how to order keto-friendly meals at any restaurant, from fast food to fine dining, without breaking your diet."
 image: "/img/heroes/17299745.jpg"
-categories: ["meal planning"]
+categories: ["recipes"]
 tags: ["restaurants", "fast food"]
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"

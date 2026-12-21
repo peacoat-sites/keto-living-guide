@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover how magnesium on keto can prevent deficiency, reduce cramps, and boost energy. Learn the best food sources and supplement tips for keto dieters."
 image: "/img/heroes/7526048.jpg"
-categories: ["supplements"]
+categories: ["Is It Keto"]
 tags: ["electrolytes", "supplements", "keto flu"]
 slug: "magnesium-on-keto"
 affiliate_disclosure: false

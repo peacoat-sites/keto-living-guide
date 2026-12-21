@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best keto supplements to boost your results. Our complete list covers electrolytes, MCT oil, exogenous ketones, and more for optimal ketosis."
 image: "/img/heroes/12955610.jpg"
-categories: ["supplements"]
+categories: ["Is It Keto"]
 tags: ["supplements", "electrolytes", "exogenous ketones"]
 slug: "keto-supplements-list"
 affiliate_disclosure: false

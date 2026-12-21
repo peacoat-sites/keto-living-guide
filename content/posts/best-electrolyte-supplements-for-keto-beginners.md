@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best electrolyte supplements for keto beginners to prevent fatigue and keto flu. Stay balanced with top picks for sodium, magnesium, and potassium."
 image: "/img/heroes/17820711.jpg"
-categories: ["supplements"]
+categories: ["Is It Keto"]
 tags: ["electrolytes", "keto flu", "supplements"]
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"

@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best keto frozen meals that are low carb, high fat, and delicious. Save time without breaking ketosis with our top picks."
 image: "/img/heroes/18897265.jpg"
-categories: ["products"]
+categories: ["Is It Keto"]
 tags: ["grocery", "meal prep"]
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"

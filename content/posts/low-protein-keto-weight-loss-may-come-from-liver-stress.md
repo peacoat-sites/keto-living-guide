@@ -35,7 +35,7 @@ After four weeks on a ketogenic diet with just 5 percent of calories from protei
 
 The mice that responded most strongly were susceptible ones carrying mutations in two genes, NNT and NLRP12. Their livers showed elevated GDF15 and LCN2. Both are signals that can travel to the brain and reduce appetite. In plain terms, the liver appeared to be stressed and inflamed, and the brain responded by shutting down hunger.
 
-That's a different mechanism from the one keto marketing usually describes, where fat and ketones quietly make you feel full. Here, the appetite drop looked more like a [side effect](/keto-diet-side-effects/) of something going wrong than a sign of something going right.
+That's a different mechanism from the one keto marketing usually describes, where fat and ketones quietly make you feel full. Here, the appetite drop looked more like a side effect of something going wrong than a sign of something going right.
 
 ## Better numbers, worse signs
 

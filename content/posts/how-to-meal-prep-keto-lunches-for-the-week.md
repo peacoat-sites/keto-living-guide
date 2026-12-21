@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Plan a full week of keto lunches with ease. Discover simple meal prep tips, low-carb recipe ideas, and time-saving strategies to stay on track effortlessly."
 image: "/img/heroes/37112193.jpg"
-categories: ["meal planning"]
+categories: ["recipes"]
 tags: ["meal prep", "recipes"]
 slug: "how-to-meal-prep-keto-lunches-for-the-week"
 affiliate_disclosure: false

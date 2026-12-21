@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover how the keto diet can help women over 40 balance hormones, boost metabolism, lose weight, and feel their best through menopause and beyond."
 image: "/img/heroes/6874289.jpg"
-categories: ["weight loss"]
+categories: ["health"]
 tags: ["hormones", "weight loss", "health conditions"]
 slug: "keto-for-women-over-40"
 affiliate_disclosure: false

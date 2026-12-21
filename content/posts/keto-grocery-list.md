@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: false
 description: "A keto grocery list is built on meat, eggs, fats, low-carb vegetables, and full-fat dairy. See what to buy, what to skip, and a one-week shopping list."
 image: "/img/heroes/3962283.jpg"
-categories: ["meal planning"]
+categories: ["recipes"]
 tags: ["grocery", "fats", "dairy"]
 slug: "keto-grocery-list"
 affiliate_disclosure: false

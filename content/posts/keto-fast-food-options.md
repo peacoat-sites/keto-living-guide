@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best keto fast food options to keep you on track. From bunless burgers to grilled chicken, enjoy low-carb meals without sacrificing taste or conven"
 image: "/img/heroes/1137473.jpg"
-categories: ["meal planning"]
+categories: ["recipes"]
 tags: ["fast food", "restaurants", "ketosis"]
 slug: "keto-fast-food-options"
 affiliate_disclosure: false

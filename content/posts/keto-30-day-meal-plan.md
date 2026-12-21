@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: false
 description: "Discover our complete keto 30 day meal plan with easy recipes, shopping lists, and expert tips to help you burn fat, lose weight, and stay on track effortlessly"
 image: "/img/heroes/13689977.jpg"
-categories: ["meal planning"]
+categories: ["recipes"]
 tags: ["meal plans", "recipes", "grocery"]
 slug: "keto-30-day-meal-plan"
 affiliate_disclosure: false

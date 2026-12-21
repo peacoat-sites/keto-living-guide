@@ -87,7 +87,7 @@ A simple order of operations:
 {{< ib "steps" >}}
 1. Set your daily target using goal body weight.
 2. Divide by the number of meals you'll realistically eat.
-3. Build each meal around a [protein source](/best-protein-sources-keto/) first, then add vegetables and fat.
+3. Build each meal around a protein source first, then add vegetables and fat.
 4. Check your average over a week, not a single day. Missing by 20 g on a Tuesday doesn't matter.
 {{< /ib >}}
 

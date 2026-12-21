@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: false
 description: "Learn how accurate urine ketone strips really are, what affects their readings, and when to rely on them for tracking ketosis or managing diabetes."
 image: "/img/heroes/30367056.jpg"
-categories: ["tools"]
+categories: ["basics"]
 tags: ["ketone testing", "ketosis", "blood sugar"]
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"

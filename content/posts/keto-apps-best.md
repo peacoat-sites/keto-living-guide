@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best keto apps to track macros, plan meals, and stay on track with your diet. Find the perfect app to support your ketogenic lifestyle today."
 image: "/img/heroes/270283.jpg"
-categories: ["tools"]
+categories: ["basics"]
 tags: ["meal plans", "net carbs"]
 slug: "keto-apps-best"
 affiliate_disclosure: false

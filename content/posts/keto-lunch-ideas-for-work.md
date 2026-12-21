@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Simple keto lunch ideas perfect for work. 12 easy meal prep recipes that keep you in ketosis and satisfy hunger all day long."
 image: "/img/heroes/35439986.jpg"
-categories: ["Recipes"]
+categories: ["recipes"]
 tags: ["recipes", "meal prep", "ketosis"]
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"

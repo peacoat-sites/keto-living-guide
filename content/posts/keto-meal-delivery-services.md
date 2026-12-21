@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best keto meal delivery services that save time and keep you on track. Compare top options for fresh, low-carb meals delivered straight to your doo"
 image: "/img/heroes/6969878.jpg"
-categories: ["products"]
+categories: ["Is It Keto"]
 tags: ["meal plans", "grocery", "weight loss"]
 slug: "keto-meal-delivery-services"
 affiliate_disclosure: false

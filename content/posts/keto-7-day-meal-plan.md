@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover our complete keto 7 day meal plan with easy recipes, shopping lists, and macros to help you start ketosis and lose weight fast. Get started today!"
 image: "/img/heroes/19808820.jpg"
-categories: ["meal planning"]
+categories: ["recipes"]
 tags: ["meal plans", "recipes", "grocery"]
 slug: "keto-7-day-meal-plan"
 affiliate_disclosure: false

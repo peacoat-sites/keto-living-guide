@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover how fast keto weight loss really works, what results to expect in the first weeks, and tips to maximize fat burning on a ketogenic diet."
 image: "/img/heroes/5714349.jpg"
-categories: ["weight loss"]
+categories: ["health"]
 tags: ["weight loss", "ketosis"]
 slug: "how-fast-keto-weight-loss"
 affiliate_disclosure: false

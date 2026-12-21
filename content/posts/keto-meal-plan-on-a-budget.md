@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover how to follow a keto diet without breaking the bank. Get our budget-friendly keto meal plan with simple, affordable recipes and smart shopping tips."
 image: "/img/heroes/10574817.jpg"
-categories: ["meal planning"]
+categories: ["recipes"]
 tags: ["meal plans", "budget", "grocery"]
 slug: "keto-meal-plan-on-a-budget"
 affiliate_disclosure: false

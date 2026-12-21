@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Exogenous ketones boost blood ketone levels without fasting. Learn how they work, their benefits, side effects, and whether they suit your goals."
 image: "/img/heroes/4378523.jpg"
-categories: ["supplements"]
+categories: ["Is It Keto"]
 tags: ["exogenous ketones", "supplements"]
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"

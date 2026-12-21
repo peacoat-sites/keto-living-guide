@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "MCT oil benefits keto: boost ketone production, increase energy, improve mental clarity, and support weight loss. Discover how MCTs enhance your ketogenic diet."
 image: "/img/heroes/8101512.jpg"
-categories: ["supplements"]
+categories: ["Is It Keto"]
 tags: ["supplements", "fats", "ketosis"]
 slug: "mct-oil-benefits-keto"
 affiliate_disclosure: false

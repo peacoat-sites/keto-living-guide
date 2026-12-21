@@ -1,0 +1,13 @@
+{{- $kf := site.Data.keto_foods -}}
+<form class="h-form kp-form" onsubmit="return false" data-foods="{{ jsonify $kf.foods }}">
+  <div class="kp-rows">
+    {{- range $i, $d := slice (dict "f" "Egg, whole" "g" 100) (dict "f" "Avocado" "g" 150) (dict "f" "Spinach" "g" 60) }}
+    <div class="kp-row">
+      <label>Food <select class="kp-f">{{ range $kf.foods }}<option{{ if eq .name $d.f }} selected{{ end }}>{{ .name }}</option>{{ end }}</select></label>
+      <label>Grams <input class="kp-g" type="number" inputmode="numeric" min="0" max="2000" value="{{ $d.g }}"></label>
+    </div>
+    {{- end }}
+  </div>
+  <output class="kp-out" aria-live="polite"><span class="o-pay">&nbsp;</span><span class="kp-msg"></span><span class="o-int"></span></output>
+  <p class="h-src">Per 100 g raw, from {{ $kf.source }}. {{ $kf.note }}</p>
+</form>
