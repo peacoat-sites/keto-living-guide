@@ -3,7 +3,7 @@ title: "Daily Protein for Muscle Growth: The Right Amount"
 date: 2026-12-15T10:20:54.766891+00:00
 draft: false
 description: "Learn how much protein you need daily to build muscle effectively, based on your weight and training routine."
-image: ""
+image: "/img/heroes/10994727.jpg"
 categories: ["health"]
 tags: ["protein", "meal plans"]
 author: "Keto Living Guide Editorial Team"

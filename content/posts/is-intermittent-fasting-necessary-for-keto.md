@@ -3,7 +3,8 @@ title: "Keto Without Fasting: Do You Really Need Intermittent Fasting?"
 date: 2026-12-21T21:19:52.897038+00:00
 draft: false
 description: "Intermittent fasting and keto are often paired together, but they're separate approaches. Learn if combining them is necessary for your results."
-image: ""
+image: "/img/heroes/8791797.jpg"
+image_alt: "Healthy foods including avocados, almonds, and cucumbers arranged on striped fabric"
 categories: ["basics"]
 tags: ["fasting", "ketosis", "weight loss"]
 author: "Keto Living Guide Editorial Team"

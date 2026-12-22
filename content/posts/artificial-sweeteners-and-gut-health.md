@@ -3,7 +3,8 @@ title: "How Artificial Sweeteners Change Your Gut Bacteria"
 date: 2026-12-16T21:25:29.966575+00:00
 draft: false
 description: "Discover what research reveals about artificial sweeteners' effects on gut health, digestion, and your microbiome composition."
-image: ""
+image: "/img/heroes/6942002.jpg"
+image_alt: "Diabetes management supplies arranged on blue background with glucose meter, apples, and inspirational tiles"
 categories: ["health"]
 tags: ["sweeteners", "side effects"]
 author: "Keto Living Guide Editorial Team"
