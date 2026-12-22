@@ -53,6 +53,8 @@ The recipe makes about 12 slices at roughly 4-5g net carbs each. Full-fat cream 
 
 The most common complaint about low-carb cheesecakes is that they're grainy, rubbery, or they weep liquid after they set. Almost always, this comes down to three mistakes: cold cream cheese, overmixing, and skipping the water bath.
 
+![A keto cheesecake slice with a few berries on a dark plate](/img/heroes/z2-keto-cheesecake-recipe.jpg)
+
 Cold cream cheese doesn't incorporate smoothly. Full stop. You need it at genuine room temperature, which means leaving it out for at least 90 minutes, not 20 minutes on the counter while you preheat the oven. If you've ever had tiny white lumps in a finished cheesecake, that's why.
 
 Overmixing is the sneakier problem. When you beat too much air into a cheesecake batter, it puffs up in the oven and then collapses as it cools, cracking down the middle and getting that slightly rubbery chew. With a keto cheesecake especially, where allulose or erythritol is behaving differently than sucrose, the batter is already more sensitive. Mix until just combined, no longer.

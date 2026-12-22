@@ -55,6 +55,8 @@ Try [these silicone baking mats](https://www.amazon.com) for even heat distribut
 
 This version is built to be fudgy, not cakey. It holds together when cut cold and has no weird aftertaste. Each choice below has a reason, so if you change one ingredient, you will know what to watch for in the result.
 
+![A pan of dark fudgy brownies cut into squares with one piece lifted out](/img/heroes/z2-keto-brownies-recipe.jpg)
+
 **Ingredients (makes 16 squares):**
 - 1 cup blanched almond flour
 - 1/2 cup unsweetened cocoa powder (Dutch-process if you can find it)

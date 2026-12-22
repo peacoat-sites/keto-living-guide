@@ -50,6 +50,8 @@ Beyond year two, the data gets sparse. Good long-term RCT data on metabolic outc
 
 Here is a common scenario. Someone has been doing keto for 18 months and feels fantastic, then annual labs come back with an LDL of 210 or 240, or even 310. The natural response is "but I thought the type of LDL matters?" Yes, particle size does matter, but a cardiologist seeing an LDL of 310 is not going to shrug that off, and neither should you. If your number lands that high, repeat the test, ask for an ApoB measurement, and book a follow-up with your doctor rather than assuming it is harmless.
 
+![A balanced plate of salmon, avocado and leafy greens beside a notebook and a glass of water](/img/heroes/z2-keto-diet-long-term-effects.jpg)
+
 The research here is mixed. A 2021 review in *Current Atherosclerosis Reports* described a phenotype called "lean mass hyper-responder," people (often lean, athletic, metabolically healthy) who show dramatic LDL increases on very-low-carb diets. Dave Feldman's work on this is worth reading, though it is still largely hypothesis-generating rather than conclusive. What is missing is long-term cardiovascular event data on this subgroup. That's a real gap.
 
 Here's the comparison that actually helps people make decisions:

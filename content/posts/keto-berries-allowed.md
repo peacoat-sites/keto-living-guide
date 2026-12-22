@@ -57,6 +57,8 @@ Raspberries and blackberries win because their fiber content is remarkably high 
 
 ## How Much Actually Fits in Your Day
 
+![A bowl of mixed raspberries, blackberries and strawberries](/img/heroes/z2-keto-berries-allowed.jpg)
+
 This is where things get practical. Most people doing strict keto target 20-25g of net carbs per day. If you're eating more liberally, you might have 30-50g to work with. Here's how the math plays out in real life:
 
 A 60g serving of raspberries (about a third of a cup, which is what fits in your palm) contains roughly 3.2g net carbs. That leaves you plenty of room. Two servings puts you at about 6.4g, which is still manageable for most people.

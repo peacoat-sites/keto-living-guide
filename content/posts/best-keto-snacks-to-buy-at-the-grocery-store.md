@@ -47,6 +47,8 @@ This doesn't mean all packaged keto snacks are garbage. Some are legitimately go
 
 The honest answer is that the most reliable keto snacks at any grocery store are the ones that don't come in a bag with "KETO" printed on them in bold font.
 
+![Small bowls of olives, almonds and cheese cubes with cucumber slices on a board](/img/heroes/z2-best-keto-snacks-to-buy-at-the-grocery-store.jpg)
+
 **Hard-boiled eggs.** Most stores sell them pre-cooked in packs of two or six. About 1g carb, 6g protein, and enough fat to actually satisfy. They're underrated by people wanting something crunchier, but eggs are doing real work nutritionally.
 
 **String cheese and baby bel rounds.** Consistently reliable. Around 0-1g carb per piece, decent protein, portable. Not exciting, but dependable in a way that counts.

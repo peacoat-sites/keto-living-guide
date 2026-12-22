@@ -46,6 +46,8 @@ The takeaway from that chart is that eggs aren't some irreplaceable protein anch
 
 The simplest egg-free pivot is leaning harder into protein from meat. There's nothing metabolically or culturally required about eggs at breakfast - that's a fairly modern Western convention. People who grew up eating rice congee, soup, or leftovers in the morning often adapt to meat-forward keto breakfasts faster than those raised on cereal and toast.
 
+![A breakfast plate of bacon, sausage, avocado and sauteed mushrooms with no eggs](/img/heroes/z2-keto-breakfast-ideas-without-eggs.jpg)
+
 Practical options that actually hold up:
 
 Beef breakfast sausage patties are widely available and many brands are keto-clean. Butcher Box ships them frozen, but prices change with subscription tier and over time, so check their current listing before you order. Check the label on any store brand: you want no added sugars or fillers, and anything under 1 gram of net carbs per serving is solid.

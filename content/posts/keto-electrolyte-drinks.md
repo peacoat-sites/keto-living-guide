@@ -46,6 +46,8 @@ The research backs this up. A 2021 review in *Nutrients* examining low-carbohydr
 
 Not all electrolyte products are created for keto, and the differences matter more than the marketing implies.
 
+![A glass of water with lemon and a pinch bowl of coarse salt beside an avocado half](/img/heroes/z2-keto-electrolyte-drinks.jpg)
+
 The three electrolytes that matter most, in rough order of priority: sodium, potassium, and magnesium. Calcium is important too, but most people eating real food get enough. What you want to see on the label is meaningful doses of all three, not the token "for flavor" amounts that some products include to put the word "electrolytes" on the packaging.
 
 Here's how some of the most popular options compare as of July 2026:

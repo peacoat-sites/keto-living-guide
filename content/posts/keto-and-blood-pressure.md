@@ -54,6 +54,8 @@ When the kidneys shift into sodium-excretion mode, they don't just lose sodium. 
 
 Electrolyte loss can push blood pressure up in the first week of a strict ketogenic diet. Say you start keto, eat no more salt than before, and by day four your home readings climb to 147/92 (an example, not a measurement). The likely cause is that you are losing electrolytes faster than you replace them, and your body is compensating. A common fix is adding 2-3g of sodium, 1-2g of potassium, and 300-400mg of magnesium daily, then rechecking within 48 hours. If readings stay high, call your doctor.
 
+![A plate of grilled salmon with spinach, almonds and half an avocado beside a small bowl of pumpkin seeds](/img/heroes/z2-keto-and-blood-pressure.jpg)
+
 If you're tracking this at home, a good kitchen scale and a reliable electrolyte supplement make a real difference. [LMNT electrolytes](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20) is one option worth a look because the sodium:potassium:magnesium ratios are sensible (unlike most sports drinks that are mostly sugar and sodium). Check the label for your own numbers against the daily targets above. (Full disclosure: this site may earn a commission on purchases made through these links.)
 
 The scenario plays out like this more than people realize:

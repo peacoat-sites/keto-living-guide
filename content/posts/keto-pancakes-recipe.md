@@ -61,6 +61,8 @@ Almond flour is the best choice here because it tastes neutral and keeps the pan
 
 Here is the formula that works best. It is simple enough to repeat every morning without thinking about it, and that kind of reliability is what makes a breakfast stick.
 
+![Small stack of golden almond flour pancakes with butter](/img/heroes/z2-keto-pancakes-recipe.jpg)
+
 Four ingredients, done right:
 
 Four large eggs, two tablespoons of almond flour, one tablespoon of coconut oil or butter (melted), and half a teaspoon of vanilla. Add a pinch of cinnamon and a tiny bit of sweetener if you want it (two grams of monk fruit is plenty, but vanilla does most of the work).
