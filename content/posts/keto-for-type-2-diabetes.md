@@ -47,7 +47,7 @@ The mechanism goes beyond just eating less sugar. Lower carbs mean fewer blood s
 
 ## The Insulin Resistance Connection
 
-[Insulin resistance](/keto-and-insulin-resistance/) is the core problem. Your muscle cells and liver cells stopped responding to insulin's signal, so your pancreas overcompensates, pumping out more. Chronically high insulin then drives fat storage, hunger, and inflammation. It's a trap.
+[Insulin resistance](/keto-diet-long-term-effects/) is the core problem. Your muscle cells and liver cells stopped responding to insulin's signal, so your pancreas overcompensates, pumping out more. Chronically high insulin then drives fat storage, hunger, and inflammation. It's a trap.
 
 Keto breaks the cycle differently. Without carbs, your body doesn't need much insulin at all. Insulin levels tank. Lower insulin restores sensitivity over time. HOMA-IR (insulin resistance) typically improves measurably after 8 to 12 weeks on a ketogenic diet.
 
@@ -107,10 +107,6 @@ The ADA's actually updated its position in recent years to accept low-carb eatin
 
 ## Honest Caveats: Who Should Be Cautious
 
-## Sources
-
-- [Artem Podrez](https://www.pexels.com/@artempodrez)
-
 Keto isn't for everyone with type 2 diabetes. Pretending otherwise would be reckless.
 
 If you have **diabetic kidney disease**, high protein intake can stress already-damaged kidneys. Check with your nephrologist first.
@@ -126,5 +122,7 @@ And here's the real talk: long-term keto research for type 2 diabetes mostly cov
 ---
 
 Keto isn't magic, and it won't work identically for everyone. But for most people with type 2 diabetes, it's the strongest dietary tool available to fix the underlying metabolic mess. If someone's told you to "watch your carbs" without actual structure, a real ketogenic approach, paired with medical oversight and consistent glucose testing, might finally get you the control you've been after. The biology checks out. The evidence is mounting. And honestly, the food is good once you get past the learning curve.
+
+---
 
 *Photo: [Artem Podrez](https://www.pexels.com/@artempodrez) via Pexels*

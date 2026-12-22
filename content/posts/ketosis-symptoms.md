@@ -60,12 +60,6 @@ Let's break these down honestly. Not all ketosis symptoms are unpleasant, and kn
 
 ## How to Tell If You're Actually in Ketosis (Testing Methods Compared)
 
-| Method | What It Measures | Accuracy | Cost | Best For |
-|---|---|---|---|---|
-| Urine strips | Acetoacetate (excreted) | Low after adaptation | ~$10 for 100 strips | Complete beginners, first 2 weeks only |
-| Breath meter | Acetone | Moderate | $30 to $200 one-time | Consistent tracking without ongoing cost |
-| Blood meter | Beta-hydroxybutyrate | High | $30 to $60 per meter, $1 to $2 per strip | Accurate data, serious trackers |
-
 Symptoms alone are unreliable. Here's how the three main testing methods stack up:
 
 | Method | What It Measures | Accuracy | Cost | Best For |
@@ -97,10 +91,6 @@ If constipated, increase non-starchy vegetables (spinach, zucchini, broccoli), d
 
 ## The Symptoms That Aren't Normal (Know When to Stop)
 
-## Sources
-
-- [Khôi Châu](https://www.pexels.com/@nkblu)
-
 Ketosis has a dangerous look-alike: diabetic ketoacidosis, or DKA. This primarily affects people with Type 1 diabetes and some with Type 2 who have very low insulin production. DKA involves blood ketones above 10 mmol/L combined with high blood sugar, which is metabolically very different from nutritional ketosis where blood sugar remains normal or low-normal.
 
 Symptoms that warrant immediate medical attention:
@@ -116,5 +106,7 @@ If you have Type 1 diabetes or take insulin, keto can still work for you, but it
 Heart palpitations are another symptom worth mentioning. Mild flutters or skipped beats early in keto are usually electrolyte-related and resolve with sodium, potassium, and magnesium repletion. Persistent palpitations or anything accompanied by chest pain or shortness of breath needs medical evaluation.
 
 The transition into ketosis is genuinely weird for your body, and it's okay to find the first week uncomfortable. Most of what you feel is your physiology reorganizing itself around a completely different fuel system, not a signal to quit. Track your electrolytes obsessively in those first two weeks, eat enough fat to feel satisfied, give yourself at least four to six weeks before judging the results, and treat the temporary symptoms as data rather than emergencies. Understanding what's happening in your body and responding with the right electrolytes and nutrients matters more than pushing through confusion or abandoning keto at the first sign of discomfort. You've got the information now. Use it.
+
+---
 
 *Photo: [Khôi Châu](https://www.pexels.com/@nkblu) via Pexels*

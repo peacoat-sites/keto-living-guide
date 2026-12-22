@@ -76,10 +76,6 @@ The research on self-monitoring generally supports it for dietary adherence, but
 
 ### FAQ
 
-## Sources
-
-- [FOX ^.ᆽ.^= ∫](https://www.pexels.com/@fox-58267)
-
 #### Is Carb Manager actually free, or is it free-to-start?
 
 The core features, including macro tracking, barcode scanning, and meal logging, are genuinely free with no time limit. Some premium features (advanced analytics, unlimited recipes, ketone logging) sit behind the paid tier, but you won't hit a paywall on basic daily tracking.
@@ -99,6 +95,8 @@ A few apps are building CGM integrations, but it's still early. Cronometer has s
 #### Which app is best if I'm also doing intermittent fasting with keto?
 
 Carb Manager has one of the better built-in fasting timers, and it works alongside macro tracking rather than as a separate feature. Zero is a dedicated fasting app that some people use alongside a separate food tracker if they want more detailed fasting analytics. Either approach works. It's just whether you want everything in one place.
+
+---
 
 *Photo: [FOX ^.ᆽ.^= ∫](https://www.pexels.com/@fox-58267) via Pexels*
 

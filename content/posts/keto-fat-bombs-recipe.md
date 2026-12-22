@@ -127,10 +127,6 @@ Here's a quick comparison of common fat bomb bases:
 
 ## Common Mistakes That Undercut Results
 
-## Sources
-
-- [ROMAN ODINTSOV](https://www.pexels.com/@roman-odintsov)
-
 Skipping salt is the most common one. Fat without salt tastes flat and doesn't satisfy in the same way. Even sweet fat bombs benefit from a pinch of sea salt because it rounds out flavor and makes the sweetness register more clearly.
 
 Making them too small. A fat bomb that's barely 50 calories isn't going to do much. Most people need at least 100 to 150 calories per piece to get any satiety effect. Scale your recipes accordingly.
@@ -138,6 +134,8 @@ Making them too small. A fat bomb that's barely 50 calories isn't going to do mu
 Overeating them because they're "keto approved." This is the most expensive mistake. Fat bombs are calorie-dense by design. Two or three a day as a snack is reasonable for most people. Six is a problem if fat loss is your goal.
 
 Using cheap sweeteners and then wondering why you have digestive discomfort. Maltitol, which sneaks into a lot of store-bought keto products, is notorious for GI upset. Read labels. Make your own and you control what goes in.
+
+---
 
 *Photo: [ROMAN ODINTSOV](https://www.pexels.com/@roman-odintsov) via Pexels*
 

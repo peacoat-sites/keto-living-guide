@@ -74,10 +74,6 @@ MCT oil is worth mentioning here. Medium-chain triglycerides, found in coconut o
 
 ## Why Some People Never Get the Clarity Boost
 
-## Sources
-
-- [Markus Winkler](https://www.pexels.com/@markus-winkler-1430818)
-
 This is the part I think is most underserved in most keto content.
 
 Not everyone feels mentally sharper on keto, and if that's you, it's not a personal failure. A few things worth examining:
@@ -95,6 +91,8 @@ If you've been keto for six or more weeks, you're sleeping adequately, your elec
 ---
 
 If you're early in your keto experiment and still waiting for the fog to clear, give it a few more weeks, get your electrolytes seriously dialed in, and don't skip sleep in the name of optimizing anything else. For most people, the clarity does come. And for many of them, it's what keeps them eating this way long after the weight loss goals have been met.
+
+---
 
 *Photo: [Markus Winkler](https://www.pexels.com/@markus-winkler-1430818) via Pexels*
 

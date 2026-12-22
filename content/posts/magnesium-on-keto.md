@@ -52,15 +52,6 @@ If you're experiencing two or more of these during keto adaptation, magnesium is
 
 ## Not All Magnesium Supplements Are Equal
 
-| Form | Bioavailability | Best For | Notes |
-|---|---|---|---|
-| Magnesium oxide | Low (~4%) | Nothing really | Cheap, widely sold, poorly absorbed |
-| Magnesium citrate | Moderate-high | General supplementation, constipation | Good starting point for most people |
-| Magnesium glycinate | High | Sleep, anxiety, sensitive stomachs | Least likely to cause loose stools |
-| Magnesium malate | Moderate-high | Muscle function, fatigue | Often used by athletes |
-| Magnesium threonate | High (brain-specific) | Cognitive support | Newer research, more expensive |
-| Magnesium chloride (topical) | Variable | Sore muscles (transdermal) | Useful adjunct, not a full replacement |
-
 This is where I'll be honest: the supplement aisle is a disaster of poorly labeled products, and most people default to the cheapest option, which is usually magnesium oxide. That's a problem.
 
 Here's a quick comparison of the main forms you'll encounter:
@@ -95,10 +86,6 @@ Hitting 350 to 400mg from food alone while keeping carbs under 20 to 30g is genu
 
 ## A Practical Protocol for Getting Magnesium Right on Keto
 
-## Sources
-
-- [Nataliya Vaitkevich](https://www.pexels.com/@n-voitkevich)
-
 If you're dealing with symptoms right now, here's what I'd actually walk through with a client:
 
 1. **Audit your current intake.** Use Cronometer (free version is fine) and log three days of eating. Most people are shocked at how far below target they are.
@@ -116,6 +103,8 @@ If you're dealing with symptoms right now, here's what I'd actually walk through
 ---
 
 Magnesium isn't the most exciting topic in the keto space. It doesn't get the attention that macros and ketone tracking do. It's often the single nutrient most likely to explain why someone feels noticeably better or noticeably worse on a well-formulated low-carb diet. Getting it right won't guarantee results, but getting it wrong creates a drag on everything else you're trying to do. Worth the attention.
+
+---
 
 *Photo: [Nataliya Vaitkevich](https://www.pexels.com/@n-voitkevich) via Pexels*
 

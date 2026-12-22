@@ -132,10 +132,6 @@ Adding [MCT oil](https://www.amazon.com/s?k=mct+oil&tag=contentportfo-20) to a s
 
 ## Smart Snacking Habits That Make Keto Easier
 
-## Sources
-
-- [Tamanna Rumee](https://www.pexels.com/@tamanna-rumee-52377920)
-
 Having the list is half the battle. Using it well is the other half.
 
 **Prep in advance.** The moment you're hungry is the worst time to decide what to eat. Hard-boil eggs at the start of the week. Pre-portion nuts into small bags or containers. Cut vegetables on Sunday. When a ready option is sitting in the fridge, you'll reach for it. When it's not, you'll reach for something you'll regret.
@@ -145,5 +141,7 @@ Having the list is half the battle. Using it well is the other half.
 **Don't use snacks to avoid eating real meals.** Snacking excessively can stall weight loss and mess with your hunger cues. If you find yourself snacking constantly, the real issue is probably that your meals don't have enough fat or protein to keep you full. Our guide to [easy keto meals](/easy-keto-meals/) has plenty of ideas for more satisfying main dishes.
 
 **Stay on top of electrolytes.** When you're eating more fat and protein and fewer carbs, you're likely flushing more sodium, potassium, and magnesium. Snacking on salty foods like olives, cheese, or jerky can actually help with this. But if you're getting muscle cramps, fatigue, or headaches, check out our detailed breakdown of [electrolytes on keto](/electrolytes-on-keto/) to make sure you're not running low.
+
+---
 
 *Photo: [Tamanna Rumee](https://www.pexels.com/@tamanna-rumee-52377920) via Pexels*

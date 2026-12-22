@@ -81,14 +81,6 @@ Some people lose ketosis with their TKD carbs and return to it within a few hour
 | Complexity | Low | Moderate | High |
 | Adaptation period needed | Yes | Yes (4-6 weeks SKD first) | Yes (significant) |
 
-| Feature | Standard Keto | Targeted Keto (TKD) | Cyclical Keto (CKD) |
-|---|---|---|---|
-| Daily carb limit | 20-50g net | 20-50g + 15-50g pre-workout | 20-50g weekdays, 150-300g+ on carb days |
-| Best for | General health, fat loss, low-to-moderate activity | High-intensity training, athletes | Advanced athletes, bodybuilders |
-| Ketosis maintenance | Consistent | Mostly maintained | Interrupted weekly |
-| Complexity | Low | Moderate | High |
-| Adaptation period needed | Yes | Yes (4-6 weeks SKD first) | Yes (significant) |
-
 CKD gets a lot of attention but it's genuinely advanced and most recreational athletes don't need it. TKD hits a practical middle ground for people who train hard but don't want to abandon keto principles.
 
 ## The Electrolyte Issue Nobody Talks About Enough
@@ -101,10 +93,6 @@ Keep sodium intake deliberate, especially on training days. Don't rely on feelin
 
 ## What the Research Actually Shows
 
-## Sources
-
-- Actually Shows
-
 I'll be honest: TKD has less direct research behind it than standard keto. Most of what we know comes from broader research on ketogenic diets and athletic performance, plus the well-established physiology of glycogen use during high-intensity exercise.
 
 What the research does consistently show is that ketogenic diets impair high-intensity exercise performance in the short to medium term, and possibly long term for activities dependent on glycolysis. A 2017 study published in the Journal of Sports Medicine found that athletes on keto showed decreased performance in high-intensity efforts compared to carbohydrate-fed counterparts. The mechanism is understood: glycogen depletion limits power output. TKD attempts to address exactly that mechanism.
@@ -112,5 +100,11 @@ What the research does consistently show is that ketogenic diets impair high-int
 What we don't have are large, controlled trials specifically on TKD protocols. Practitioners, coaches, and athletes have built much of the practical framework from applied experience. That doesn't make it invalid, but it means you should approach it as an experiment on yourself, with realistic expectations and willingness to adjust.
 
 The targeted ketogenic diet won't solve everything, and it's not for everyone. But if you're serious about training and you've been grinding through flat workouts on strict keto, it's a reasonable, physiologically sound adjustment worth trying. Start conservative with the carb dose, keep everything else tight, and give it a few weeks before drawing conclusions. Your gym sessions will tell you whether it's working better than any app or tracker will.
+
+## Sources
+
+- Actually Shows
+
+---
 
 *This article is for general informational purposes only and does not constitute medical or dietary advice. Always consult a licensed healthcare provider or registered dietitian before making significant changes to your diet, especially if you have a medical condition.*

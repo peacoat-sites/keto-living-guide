@@ -69,5 +69,3 @@ The research is genuinely exciting. The mechanistic story is plausible. And the 
 ---
 
 *This article is for general informational purposes only and does not constitute medical or dietary advice. Always consult a licensed healthcare provider or registered dietitian before making significant changes to your diet, especially if you have a medical condition.*
-
----

@@ -32,7 +32,7 @@ You've probably done the research. You know your diagnosis, you've heard that di
 
 Here's what experts explain about a PCOS diagnosis: this is not just a hormone problem. It's a metabolic problem that shows up as a hormone problem.
 
-Up to 70% of women with PCOS have some degree of [insulin resistance](/keto-and-insulin-resistance/), even those who are lean. When your cells don't respond efficiently to insulin, your pancreas compensates by producing more of it. That excess insulin then stimulates the ovaries to produce more androgens, particularly testosterone. Those elevated androgens drive the symptoms most people recognize: irregular cycles, acne, excess facial or body hair, and the kind of stubborn fat storage around the abdomen that doesn't respond the way it should to calorie restriction alone.
+Up to 70% of women with PCOS have some degree of [insulin resistance](/keto-diet-long-term-effects/), even those who are lean. When your cells don't respond efficiently to insulin, your pancreas compensates by producing more of it. That excess insulin then stimulates the ovaries to produce more androgens, particularly testosterone. Those elevated androgens drive the symptoms most people recognize: irregular cycles, acne, excess facial or body hair, and the kind of stubborn fat storage around the abdomen that doesn't respond the way it should to calorie restriction alone.
 
 This is why a low-fat, moderate-carb diet that works fine for a friend without PCOS may leave you spinning your wheels. It's not willpower. It's biology.
 
@@ -92,10 +92,6 @@ A kitchen scale takes the guesswork out of portions, especially for calorie-dens
 
 ## Beyond Diet: What Else Moves the Needle
 
-## Sources
-
-- Actually Shows
-
 Diet is the foundation, but it's not the whole building.
 
 Sleep deprivation worsens insulin resistance directly. That means poor sleep can undermine a solid low-carb diet. If you're sleeping under 7 hours, that's worth addressing alongside your food choices.
@@ -107,6 +103,10 @@ Some women with PCOS also benefit from inositol supplementation (specifically my
 ---
 
 If you take one thing from all of this: the frustration you've felt trying to manage PCOS with generic dietary advice is legitimate. The condition works against standard approaches in real, documented ways. Low-carb and ketogenic eating aren't magic, but they address the right underlying mechanism. Start where you are, track what matters, work with a provider who understands the metabolic side of PCOS, and give it enough time to actually see what your body does. That's not a guarantee of any particular outcome, but it's a reasonable, evidence-informed starting point.
+
+## Sources
+
+- Actually Shows
 
 ---
 

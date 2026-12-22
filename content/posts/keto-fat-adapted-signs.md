@@ -76,14 +76,6 @@ Also: adaptation doesn't mean you can stop worrying about electrolytes. Sodium, 
 | Weeks 4-6 | Enzymatic upregulation accelerating | Clearer thinking, fewer cravings, more consistent energy |
 | Weeks 8-12 | Full fat adaptation for most people | Stable hunger, improved endurance, reduced keto symptoms |
 
-| Timeframe | What's Happening | What You Might Feel |
-|-----------|-----------------|---------------------|
-| Days 1-3 | Glycogen depletion, water loss | Fatigue, headache, irritability |
-| Days 4-7 | Ketone production begins | Brain fog, possible keto flu, some energy return |
-| Weeks 2-3 | Ketosis established, adaptation begins | Inconsistent energy, hunger starting to stabilize |
-| Weeks 4-6 | Enzymatic upregulation accelerating | Clearer thinking, fewer cravings, more consistent energy |
-| Weeks 8-12 | Full fat adaptation for most people | Stable hunger, improved endurance, reduced keto symptoms |
-
 Getting a [kitchen scale](https://www.amazon.com/s?k=food+kitchen+scale&tag=contentportfo-20) to track actual carb intake during this period helps. Most people think they're staying under 20 grams and aren't. Small measurement errors with vegetables, nuts, and dairy add up, and they can stall adaptation. *(Affiliate disclosure applies.)*
 
 ## What Can Slow Down or Stall Fat Adaptation
@@ -100,11 +92,9 @@ Adding [MCT oil](https://www.amazon.com/s?k=MCT+oil&tag=contentportfo-20) during
 
 ## The Bottom Line
 
-## Sources
-
-- [Olga Lazurenko](https://www.pexels.com/@olga-lazurenko-637669623)
-
 The transition to fat adaptation is genuinely interesting metabolically and massively misunderstood. Most people look for dramatic signals when the real one is quieter: fewer cravings, steadier days, hunger that whispers instead of shouts. If you're in the middle of it right now and it's hard, that's normal. Give your body the full eight to twelve weeks before deciding it isn't working. The physiology is real, the timeline is real, and most people who stick it out reach the other side and realize they can't quite remember when things changed.
+
+---
 
 *Photo: [Olga Lazurenko](https://www.pexels.com/@olga-lazurenko-637669623) via Pexels*
 

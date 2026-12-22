@@ -75,7 +75,7 @@ Here's what a realistic day of eating actually looks like when your goal is lowe
 
 **Step 1: Anchor meals to fat and protein, not carbs.**
 
-Breakfast doesn't have to exist if you're not hungry. Many people with insulin resistance do well with [intermittent fasting](/keto-intermittent-fasting/) (a 16:8 window is a good start) because skipping breakfast reduces the total number of daily insulin spikes to two instead of three or four. If you do eat breakfast, think 3-egg scramble cooked in butter with avocado and a handful of spinach. No toast. No fruit. No orange juice.
+Breakfast doesn't have to exist if you're not hungry. Many people with insulin resistance do well with [intermittent fasting](/intermittent-fasting-calculator/) (a 16:8 window is a good start) because skipping breakfast reduces the total number of daily insulin spikes to two instead of three or four. If you do eat breakfast, think 3-egg scramble cooked in butter with avocado and a handful of spinach. No toast. No fruit. No orange juice.
 
 **Step 2: Build lunch around a real food base.**
 
@@ -107,11 +107,6 @@ The Mediterranean diet often wins in long-term adherence studies, and it does pr
 
 ## Common Mistakes That Slow Progress
 
-## Sources
-
-- [Jonathan Borba](https://www.pexels.com/@jonathanborba)
-- Actually Says
-
 The most frequent error I see is swapping carbs for protein without increasing fat enough. This matters because protein, especially in large amounts, can stimulate enough insulin to slow ketosis. Your fat intake should be high enough that you're genuinely satiated between meals. If you're eating mostly chicken breast and salad and feeling miserable, you're doing low-calorie, not keto.
 
 Second mistake: dairy overload. Heavy cream, cheese, and Greek yogurt are popular keto staples, but dairy contains lactose (a sugar) and triggers a surprisingly significant insulin response, particularly cheese and milk. Full-fat hard cheeses are lower in lactose, but if you're stalling, pull back on dairy for two weeks and see what happens.
@@ -121,5 +116,11 @@ Third: hidden carbs in packaged "keto" foods. A lot of commercial keto bars and 
 And finally: not sleeping. Sleep deprivation raises cortisol, which raises blood glucose, which raises insulin. You can eat perfectly and undermine the entire effort with six hours of broken sleep a night.
 
 The relationship between keto and insulin resistance is one of the most well-supported applications of a low-carbohydrate diet in the medical literature. It's not a guarantee, and it's not a permanent solution if treated as a short-term fix. But for someone whose metabolism has been struggling under chronically high insulin, removing the primary dietary trigger for insulin secretion is one of the most logical and effective moves available. Start with real food, get your electrolytes right, track your intake honestly for the first month, and measure what's actually changing in your bloodwork. The numbers will tell you more than any scale.
+
+## Sources
+
+- Actually Says
+
+---
 
 *Photo: [Jonathan Borba](https://www.pexels.com/@jonathanborba) via Pexels*

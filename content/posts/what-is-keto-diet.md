@@ -128,10 +128,6 @@ The key distinguishing feature of keto is the consistent production of ketones. 
 
 ## Honest Caveats: Who Should Approach This Carefully
 
-## Sources
-
-- [Pixabay](https://www.pexels.com/@pixabay)
-
 Keto isn't magic and it's not for everyone.
 
 People with Type 1 diabetes should only attempt keto under close medical supervision because of ketoacidosis risk. People with a history of eating disorders may find the restriction framework counterproductive or harmful. Anyone with gallbladder issues or a history of pancreatitis should talk to a physician first, since the high fat load can be problematic.
@@ -145,5 +141,7 @@ And one more thing: vegetables still matter. It is common for people to interpre
 ---
 
 The ketogenic diet isn't a fad and it isn't a miracle. It's a specific metabolic intervention that works remarkably well for some people and doesn't suit others. The only way to know which camp you're in is to try it properly, with electrolytes, with real food, with a two to four week commitment before you decide. The energy, the mental clarity, the hunger that finally feels manageable: for the people it clicks for, those things feel less like dieting and more like finally eating the way their body wanted to all along.
+
+---
 
 *Photo: [Pixabay](https://www.pexels.com/@pixabay) via Pexels*

@@ -71,10 +71,6 @@ Coconut oil deserves a separate note. It's high in saturated fat (mostly lauric 
 | Eggs | Protein + fat | N/A | Complete nutrient profile | Few per day |
 | Fatty meat cuts | Main protein + fat | N/A | Dual protein-fat source | Cover substantial dietary needs |
 
-## Sources
-
-- [Daniela Elena Tentis](https://www.pexels.com/@daniela-elena-tentis-118658)
-
 Relying too heavily on cheese as a primary fat source can backfire: it's also a significant protein source, and the fat profile is less favorable than what you'd get from olive oil, avocado, or fatty fish. Not a terrible food, but it's also a significant protein source, and the fat profile is less favorable than what you'd get from olive oil, avocado, or fatty fish. Variety matters for both nutritional balance and satiety.
 
 One underrated fat source: macadamia nuts. They're the closest nut to olive oil in fatty acid composition, high in monounsaturated fats, low in omega-6s, and satisfying. They're expensive (usually $15-20 a pound), but a small portion goes a long way.
@@ -84,6 +80,8 @@ One underrated fat source: macadamia nuts. They're the closest nut to olive oil 
 The honest answer to "what are the best fats on keto" is that you want a mix: mostly monounsaturated fats from olive oil and avocado, a reasonable amount of saturated fat from quality animal sources and coconut products, omega-3s from fatty fish or a supplement, and not much from refined seed oils if you can help it. That's not complicated. The complicated part is actually eating that way consistently in a world where most processed food is made with cheap seed oils and most restaurants cook with whatever's cheapest. Focus on what you control at home, and don't stress the rest too hard.
 
 *(This site may earn a commission on purchases made through links in this article.)*
+
+---
 
 *Photo: [Daniela Elena Tentis](https://www.pexels.com/@daniela-elena-tentis-118658) via Pexels*
 

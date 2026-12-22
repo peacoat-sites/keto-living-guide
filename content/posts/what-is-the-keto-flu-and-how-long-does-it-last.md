@@ -141,11 +141,6 @@ Expect symptoms to peak around days 3 through 5 and the acute ones to lift by da
 
 ## When to Talk to a Doctor
 
-## Sources
-
-- [LMNT](https://amzn.to/placeholder)
-- [Doctor's Best High Absorption Magnesium](https://amzn.to/placeholder)
-
 Keto flu is uncomfortable but not dangerous for most healthy adults. That said, several situations warrant a conversation with your doctor before or during the transition.
 
 If you're managing type 1 or type 2 diabetes, especially on insulin or sulfonylureas, carb restriction can require medication adjustments to avoid hypoglycemia. Don't start keto without medical supervision here.
@@ -159,6 +154,11 @@ Anyone with a history of disordered eating should think carefully about any high
 ---
 
 The transition into ketosis is one of the harder parts. People who quit during week one usually do it because nobody told them what was actually happening or what to do. You're not failing. You're in a specific, temporary, and largely addressable metabolic shift. Take electrolytes seriously, keep food intake adequate, and give yourself the 10-14 days this change honestly takes. Most people who get through it say the other side is worth it.
+
+## Sources
+
+- [LMNT](https://amzn.to/placeholder)
+- [Doctor's Best High Absorption Magnesium](https://amzn.to/placeholder)
 
 ---
 

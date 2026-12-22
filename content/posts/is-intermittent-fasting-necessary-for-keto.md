@@ -44,7 +44,7 @@ But potent isn't the same as required. If your carbs are low and your ketones ar
 
 The honest answer: not reliably.
 
-Trials comparing time-restricted eating with ordinary calorie control have generally found similar [weight loss](/keto-for-weight-loss/) when total calories end up similar. The apparent advantage of fasting is mostly that it can make eating less easier to manage. If a shorter eating window helps you skip the 10 p.m. snacking, it works. If it makes you overeat at your two meals, the benefit disappears.
+Trials comparing time-restricted eating with ordinary calorie control have generally found similar [weight loss](/keto-diet-long-term-effects/) when total calories end up similar. The apparent advantage of fasting is mostly that it can make eating less easier to manage. If a shorter eating window helps you skip the 10 p.m. snacking, it works. If it makes you overeat at your two meals, the benefit disappears.
 
 Keto itself already tends to suppress appetite. Protein and fat are satiating, and many people find they naturally drift toward two or three meals without planning it. Adding a deliberate fast on top of that is often redundant, and for some people it backfires: they get too hungry, undereat protein, lose more muscle than they'd like, and then rebound.
 

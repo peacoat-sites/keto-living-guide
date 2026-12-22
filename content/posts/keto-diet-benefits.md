@@ -110,10 +110,6 @@ You don't have to, but it removes guesswork. Blood ketone meters are the gold st
 
 ## Keto Isn't for Everyone: The Honest Part
 
-## Sources
-
-- [Valeria Boltneva](https://www.pexels.com/@valeriya)
-
 I wouldn't be doing you any favors if I skipped this. Keto works well for a lot of people, but it's not a universal solution and there are situations where it requires caution or outright avoidance.
 
 People with type 1 diabetes need close medical supervision due to the risk of diabetic ketoacidosis, which is a different (and dangerous) state from nutritional ketosis. Those with a history of disordered eating may find strict macro tracking counterproductive. Gallbladder issues can flare up with a sudden increase in dietary fat. And some people simply feel terrible on keto for months and never adapt, which is real and not a personal failure.
@@ -123,5 +119,7 @@ There's also the adherence reality. A diet with 25 grams of carbs per day is gen
 Long-term, sustainable nutrition looks different for everyone. The best diet is the one you can actually follow without misery.
 
 Keto isn't magic and it isn't for everyone, but for the right person at the right moment, it can be genuinely transformative in ways that go beyond what the scale shows. Start with the basics, give it at least 30 days before judging it, and pay attention to how your body and your lab work respond. That data is worth more than any headline.
+
+---
 
 *Photo: [Valeria Boltneva](https://www.pexels.com/@valeriya) via Pexels*

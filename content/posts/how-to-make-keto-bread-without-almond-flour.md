@@ -77,10 +77,6 @@ You can make sunflower seed flour at home: pulse raw, unsalted sunflower seeds i
 
 ## Egg White Protein Powder and Flaxseed Meal: The Supporting Cast
 
-## Sources
-
-- [Towfiqu barbhuiya](https://www.pexels.com/@towfiqu-barbhuiya-3440682)
-
 Neither works well as a single-ingredient base, but both punch above their weight when combined with other flours.
 
 Egg white protein powder (not whey, which behaves differently) adds structure and lift without much flavor. Add 2-3 tablespoons to a coconut flour or sunflower seed recipe and the crumb becomes less dense and more sliceable. NOW Sports makes a clean, unflavored version that works well for baking.
@@ -92,6 +88,8 @@ Flaxseed meal brings a nutty flavor and additional binding. It's high in fat, re
 The range of workable options here is wider than most keto content lets on. Sunflower seed flour for nut allergies. Psyllium husk for actual bread texture. Coconut flour for simplicity. Flaxseed for a heartier crumb. Pick the one that fits your constraint, get the ratios right, and bake it long enough. That's the whole job.
 
 *(This site may earn a commission on purchases made through Amazon links.)*
+
+---
 
 *Photo: [Towfiqu barbhuiya](https://www.pexels.com/@towfiqu-barbhuiya-3440682) via Pexels*
 

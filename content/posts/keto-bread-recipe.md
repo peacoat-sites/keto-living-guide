@@ -99,17 +99,6 @@ The apple cider vinegar reacts with the baking soda to give extra lift, which co
 | Sliceability | Good when cooled | Moderate, crumbles easier |
 | Shelf life (room temp) | 3 days | 2-3 days |
 
-| Feature | Almond Flour Bread | Coconut Flour Bread |
-|---|---|---|
-| Net carbs per slice | ~2-3g | ~1-2g |
-| Texture | Moist, tender, denser than white bread | Denser, slightly grainy, drier |
-| Flavor | Mild, slightly nutty | Mildly sweet, coconut undertone |
-| Eggs required | 4 eggs per loaf | 6 eggs per loaf |
-| Nut-free option | No | Yes |
-| Best used for | Sandwiches, toast | Toast, breakfast bread |
-| Sliceability | Good when cooled | Moderate, crumbles easier |
-| Shelf life (room temp) | 3 days | 2-3 days |
-
 Both breads keep well in the fridge for up to a week. Slice them, freeze them, and pull out individual slices to toast straight from the freezer. It actually improves the texture.
 
 ## Troubleshooting: Why Your Keto Bread Isn't Working
@@ -132,10 +121,6 @@ For more ideas on what to actually eat when you're getting started, the [easy ke
 
 ## Flavor Variations to Keep Things Interesting
 
-## Sources
-
-- [Ivan S](https://www.pexels.com/@ivan-s)
-
 Basic keto bread is a foundation. Once you have the base recipe working, you can go anywhere.
 
 **Garlic herb bread:** Add 1 teaspoon of garlic powder and 1 tablespoon of dried rosemary or Italian seasoning to the dry ingredients. Brush the top with garlic butter before baking. Excellent with soups or as a side for keto pasta.
@@ -149,5 +134,7 @@ Basic keto bread is a foundation. Once you have the base recipe working, you can
 ---
 
 Keto bread isn't a compromise. Done right, it's genuinely satisfying, endlessly customizable, and it solves the number one reason people bail on this way of eating. Start with the almond flour recipe, get comfortable with the technique, then play around with flavors. Your sandwich days aren't over.
+
+---
 
 *Photo: [Ivan S](https://www.pexels.com/@ivan-s) via Pexels*

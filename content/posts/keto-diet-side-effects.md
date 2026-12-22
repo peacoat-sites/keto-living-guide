@@ -72,7 +72,7 @@ The palpitations one tends to scare people, and reasonably so. But in otherwise 
 
 Your gut is going to have opinions about keto. Which opinion it expresses depends on what your previous diet looked like.
 
-**Constipation** is common when people cut out grains and fruits without replacing their fiber. [Magnesium deficiency worsens it](/constipation-on-keto-remedies/). Load up on fibrous above-ground vegetables (broccoli, zucchini, asparagus, leafy greens), consider a tablespoon of psyllium husk daily, and make sure your magnesium intake is where it needs to be. Adequate fat intake also keeps things moving; constipation sometimes shows up in people who went low-carb but are still fear eating fat.
+**Constipation** is common when people cut out grains and fruits without replacing their fiber. [Magnesium deficiency worsens it](/). Load up on fibrous above-ground vegetables (broccoli, zucchini, asparagus, leafy greens), consider a tablespoon of psyllium husk daily, and make sure your magnesium intake is where it needs to be. Adequate fat intake also keeps things moving; constipation sometimes shows up in people who went low-carb but are still fear eating fat.
 
 **Diarrhea** is the opposite problem, and it shows up more often than people expect. Adding large amounts of MCT oil or heavy cream quickly can overwhelm your digestive system. MCT oil in particular, start with half a teaspoon and work up over two weeks rather than dumping a tablespoon into your coffee on day one. [Sports Research MCT Oil](https://www.amazon.com/s?k=sports+research+mct+oil&tag=contentportfo-20) comes with a graduated pump that makes dosing easy. *(This site may earn a commission on qualifying purchases.)*
 
@@ -102,10 +102,6 @@ Most keto side effects are front-loaded in the first few weeks. But there are a 
 
 ## Side Effects That Signal You Should Pause and Talk to a Doctor
 
-## Sources
-
-- [Andrea Piacquadio](https://www.pexels.com/@olly)
-
 Keto isn't appropriate for everyone, and some symptoms aren't "just the keto flu." Stop and seek medical advice if you experience:
 
 - Persistent heart palpitations that don't improve after electrolyte correction within 48 hours
@@ -117,5 +113,7 @@ Keto isn't appropriate for everyone, and some symptoms aren't "just the keto flu
 People with Type 2 diabetes on medications that lower blood sugar, particularly SGLT-2 inhibitors or sulfonylureas, should not start keto without medical supervision. Keto lowers blood glucose substantially on its own; combining that with medication can produce dangerous hypoglycemia.
 
 The first two weeks of keto are the roughest part for most people. They're also the most predictable. Fix your electrolytes early, be patient with your digestion, don't expect peak cognitive performance while your brain is still building the machinery to burn ketones, and keep an eye on the longer-term metrics if you plan to stick with this way of eating for months or years. Keto has real benefits for a lot of people. It also has real side effects that deserve honest conversation rather than being dismissed or, equally, used to scare people away from trying. Know what's coming, have a plan, and you're already ahead of most beginners.
+
+---
 
 *Photo: [Andrea Piacquadio](https://www.pexels.com/@olly) via Pexels*

@@ -100,10 +100,6 @@ A few caveats: IF isn't magic, and it doesn't override excessive calorie intake.
 
 ## The Comparison: Common Plateau Fixes at a Glance
 
-## Sources
-
-- [SHVETS production](https://www.pexels.com/@shvets-production)
-
 | Strategy | Time to See Results | Difficulty | Best For |
 |---|---|---|---|
 | Food logging + calorie audit | 1 to 2 weeks | Low | Calorie creep |
@@ -117,5 +113,7 @@ A few caveats: IF isn't magic, and it doesn't override excessive calorie intake.
 ---
 
 Plateaus are frustrating, but they're also informative. They tell you something has shifted, either in your body, your habits, or both, and that it's time to look a little closer. Breaking through a plateau usually comes down to getting honest with your data, making one or two targeted adjustments, and staying consistent long enough to see results. Patience and a willingness to problem-solve rather than chase dramatic interventions tend to work better than drastic measures.
+
+---
 
 *Photo: [SHVETS production](https://www.pexels.com/@shvets-production) via Pexels*

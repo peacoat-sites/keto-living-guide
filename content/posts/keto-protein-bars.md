@@ -70,10 +70,6 @@ If you're using bars regularly, pair them with good electrolytes (I like LMNT pa
 
 ### FAQ
 
-## Sources
-
-- [Towfiqu barbhuiya](https://www.pexels.com/@towfiqu-barbhuiya-3440682)
-
 #### Are protein bars actually keto-friendly?
 
 Some are, but the label alone isn't enough. Check the specific fiber and sugar alcohol sources, not just the net carb total. Bars using erythritol, monk fruit, and chicory root fiber tend to have a lower real-world glycemic impact than bars using maltitol or large amounts of IMOs.
@@ -93,6 +89,8 @@ Usually chicory root/inulin, IMOs, or high doses of erythritol (above 30g tends 
 #### Is the protein in keto bars as good as whole food protein?
 
 Generally, no. Whey isolate is genuinely high-quality protein, but most bars use blends that include lower-quality sources, and the binding agents and processing involved can reduce absorption slightly. For hitting daily protein targets in a pinch, bars are fine. For building the foundation of your protein intake, whole foods are a better investment.
+
+---
 
 *Photo: [Towfiqu barbhuiya](https://www.pexels.com/@towfiqu-barbhuiya-3440682) via Pexels*
 

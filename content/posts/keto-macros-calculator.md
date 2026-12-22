@@ -117,14 +117,12 @@ The calculator is only as useful as the inputs you give it. Here are the errors 
 
 ## What to Do With Your Numbers Once You Have Them
 
-## Sources
-
-- [Markus Spiske](https://www.pexels.com/@markusspiske)
-
 Having macro targets is just the prerequisite. Acting on them consistently is the actual work. A few practical systems make that easier.
 
 Start with a meal template rather than tracking every bite from scratch every day. Once you know your targets, build 2-3 repeatable breakfasts, 2-3 lunches, and a handful of dinner options that hit your numbers. For Sarah in our example above, a breakfast of 3 eggs cooked in a tablespoon of butter plus two strips of bacon covers roughly 25g protein, 28g fat, and 1g net carbs. That's a template she can use without logging from scratch.
 
 Your macros are a starting estimate, not a verdict. The body is adaptive and individual variation is real. Use the calculator to get a solid, evidence-based starting point, track honestly for 3-4 weeks, and then let your actual results (energy, body composition, hunger levels) guide your adjustments. That feedback loop, calculator plus real-world data plus small calibrations, is how sustainable results actually happen.
+
+---
 
 *Photo: [Markus Spiske](https://www.pexels.com/@markusspiske) via Pexels*

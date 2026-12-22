@@ -89,10 +89,6 @@ A kitchen scale matters more than most people expect. Salmon fillets vary wildly
 
 ## Meal Prep: Can You Make Salmon Ahead?
 
-## Sources
-
-- [Ivan S](https://www.pexels.com/@ivan-s)
-
 Cooked salmon keeps in the fridge for up to 3 days, and it's genuinely good cold in a salad or flaked into cauliflower rice. But reheated salmon isn't as good as fresh. The texture gets mealy and the fat can turn.
 
 What I do instead: prep everything but the fish. Make the cream sauce, chop the herbs, have the sides ready. The actual sear takes 7 minutes, which is fast enough for a Tuesday night even when you're tired.
@@ -104,6 +100,8 @@ Here's something most people don't realize: reheating salmon in an air fryer at 
 The brown butter version on a Tuesday night with asparagus on the side is genuinely one of the best quick keto meals I know. It requires almost nothing, it's cheap relative to the quality you get, and it doesn't feel like diet food. That matters more than people admit when you're trying to eat this way long-term.
 
 *(This site may earn a commission on Amazon purchases made through links in this article.)*
+
+---
 
 *Photo: [Ivan S](https://www.pexels.com/@ivan-s) via Pexels*
 

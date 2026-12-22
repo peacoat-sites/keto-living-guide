@@ -53,15 +53,6 @@ The practical reality: net carbs works when the fiber and sugar alcohols in your
 
 ## The Sugar Alcohol Problem (and Why Erythritol Is the Exception)
 
-| Sugar Alcohol | Glycemic Index | Calories/gram | Subtract from carbs? |
-|---|---|---|---|
-| Erythritol | 0 | 0.2 | Yes, fully |
-| Xylitol | 13 | 2.4 | Partially (subtract half) |
-| Sorbitol | 9 | 2.6 | Partially (subtract half) |
-| Maltitol | 35 | 2.1 | No, count fully |
-| Isomalt | 9 | 2.0 | Partially |
-| Mannitol | 0 | 1.6 | Yes, mostly |
-
 Not all sugar alcohols behave the same way, and treating them as interchangeable is where a lot of keto math fails. Here's what matters:
 
 | Sugar Alcohol | Glycemic Index | Calories/gram | Subtract from carbs? |
@@ -112,10 +103,6 @@ If electrolyte issues are part of your early-keto struggles (very common), a qua
 
 ## Which Method Should You Use? An Honest Answer
 
-## Sources
-
-- [Silviu Din](https://www.pexels.com/@silviu-din-1620549)
-
 There's no universal right answer, which can feel unhelpful when a clear rule is what's wanted. But here's how to think about it:
 
 **Count total carbs if:** you're new to keto, you've been stuck for more than two weeks without explanation, you eat a lot of packaged "keto" products, you have type 2 diabetes or insulin resistance and need precise glucose control, or you just want to keep it simple.
@@ -127,5 +114,7 @@ The most common mistake isn't picking the wrong method. It's picking net carbs a
 ---
 
 Carb counting on keto doesn't need to be complicated, and for most people eating mostly real food, it isn't. Meat, fish, eggs, cheese, leafy greens, cruciferous vegetables, nuts, seeds, avocado: none of these require a spreadsheet or fiber debates. The math only gets messy when packaged products show up, which is worth remembering the next time a shiny keto bar claims 2 grams of net carbs. The method that keeps you in ketosis consistently, total or net, is always the right one.
+
+---
 
 *Photo: [Silviu Din](https://www.pexels.com/@silviu-din-1620549) via Pexels*

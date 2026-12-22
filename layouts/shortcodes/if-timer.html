@@ -100,11 +100,11 @@
         </div>
       </div>
       <div class="if-callout" style="margin-top:16px">
-        <b>5:2 Protocol:</b> Eat normally 5 days a week. On 2 non-consecutive days, restrict calories to <b>500–600 kcal</b> (women/men respectively). No specific eating window required on fast days — spread calories however works best for you. Many people find it easier to have one small meal rather than two.
+        <b>5:2 Protocol:</b> Eat normally 5 days a week. On 2 non-consecutive days, restrict calories to <b>500–600 kcal</b> (women/men respectively). No specific eating window required on fast days. Spread calories however works best for you. Many people find it easier to have one small meal rather than two.
       </div>
     </div>
 
-    <p class="if-note">Black coffee, plain tea, and water are generally allowed during the fasting window without breaking a fast. Electrolytes (sodium, potassium, magnesium) can help with keto + IF combined. This calculator is for informational purposes only — consult your healthcare provider before starting an extended fasting protocol.</p>
+    <p class="if-note">Black coffee, plain tea, and water are generally allowed during the fasting window without breaking a fast. Electrolytes (sodium, potassium, magnesium) can help with keto + IF combined. This calculator is for informational purposes only. Consult your healthcare provider before starting an extended fasting protocol.</p>
   </div>
 </div>
 
@@ -130,6 +130,7 @@
   window.ifCalc = function() {
     var proto = document.getElementById('if-protocol').value;
     var startVal = document.getElementById('if-start').value; // "HH:MM"
+    if (!startVal) { document.getElementById('if-callout').textContent = 'Enter the time you start eating.'; return; }
     var parts = startVal.split(':');
     var startH = parseInt(parts[0],10);
     var startM = parseInt(parts[1],10);
@@ -172,10 +173,14 @@
     var seg1 = pctStart * 100;
     var seg2 = pctEat   * 100;
     var seg3 = (1 - pctStart - pctEat) * 100;
+    if (seg3 < 0) { seg1 = -seg3; }
     var barHTML = '';
+    if (seg3 < 0) barHTML += '<div class="if-tl-eat" style="width:' + seg1.toFixed(1) + '%"></div><div class="if-tl-fast" style="width:' + (100 - seg2).toFixed(1) + '%"></div><div class="if-tl-eat" style="width:' + (seg2 - seg1).toFixed(1) + '%"></div>';
+    else {
     if (seg1 > 0) barHTML += '<div class="if-tl-fast" style="width:' + seg1.toFixed(1) + '%"></div>';
     barHTML += '<div class="if-tl-eat" style="width:' + seg2.toFixed(1) + '%"></div>';
     if (seg3 > 0) barHTML += '<div class="if-tl-fast" style="width:' + seg3.toFixed(1) + '%"></div>';
+    }
     document.getElementById('if-tl-bar').innerHTML = barHTML;
     document.getElementById('tl-start-lbl').textContent = '12:00 AM';
     document.getElementById('tl-mid-lbl').textContent   = '12:00 PM';
@@ -183,7 +188,7 @@
 
     // Callout
     document.getElementById('if-callout').innerHTML =
-      '<b>' + proto + ' plan:</b> Your eating window runs from <b>' + eatStart + '</b> to <b>' + eatEnd + '</b> (' + eatHours + ' hours). Outside that window, fast for <b>' + fastHours + ' hours</b>. On a keto diet, your fat-adapted body can efficiently burn stored fat during the fasting window — combining keto and IF can accelerate ketone production.';
+      '<b>' + proto + ' plan:</b> Your eating window runs from <b>' + eatStart + '</b> to <b>' + eatEnd + '</b> (' + eatHours + ' hours). Outside that window, fast for <b>' + fastHours + ' hours</b>. Fasting is not safe for everyone: ask your doctor first if you take insulin or other diabetes medicine, are pregnant, or have had an eating disorder.';
 
     // Countdown — update every minute
     if (countdownInterval) clearInterval(countdownInterval);
@@ -207,13 +212,13 @@
         if (endMin > nowMin) minUntil = endMin - nowMin;
         else minUntil = (24*60) - nowMin + endMin;
         var h = Math.floor(minUntil/60), m = minUntil%60;
-        cd.innerHTML = '🟢 Eating window is <b style="color:var(--accent)">open</b> — closes in <b>' + h + 'h ' + m + 'm</b> at ' + eatEnd;
+        cd.innerHTML = '🟢 Eating window is <b style="color:var(--accent)">open</b>, closes in <b>' + h + 'h ' + m + 'm</b> at ' + eatEnd;
       } else {
         // Time until eating window opens
         if (startMin > nowMin) minUntil = startMin - nowMin;
         else minUntil = (24*60) - nowMin + startMin;
         var hh = Math.floor(minUntil/60), mm = minUntil%60;
-        cd.innerHTML = '⏳ Fasting — eating window opens in <b style="color:var(--accent)">' + hh + 'h ' + mm + 'm</b> at ' + eatStart;
+        cd.innerHTML = '⏳ Fasting: eating window opens in <b style="color:var(--accent)">' + hh + 'h ' + mm + 'm</b> at ' + eatStart;
       }
     }
     updateCountdown();

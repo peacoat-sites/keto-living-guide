@@ -80,10 +80,6 @@ Electrolytes matter more on cycling days, not less. The glycogen/water flux mess
 
 ## The Part Nobody Talks About
 
-## Sources
-
-- [Biel Heinrich](https://www.pexels.com/@biel-heinrich-114407456)
-
 Carb cycling is harder psychologically than strict keto for a lot of people. You'd think more flexibility would be easier to maintain. It often isn't.
 
 Strict rules are cognitively simple. Keto's "under 20g" boundary is unambiguous. Carb cycling asks you to make different decisions on different days, remember which kind of day today is, and stop at a moderate carb intake rather than a zero or unlimited one. For people who've struggled with all-or-nothing eating patterns, that middle ground is genuinely hard to hold.

@@ -92,6 +92,8 @@ Client began keto to manage blood sugar, was already on a blood pressure medicat
 
 The third example matters because it points at something the keto content world often glosses over. Electrolyte supplementation is not one-size-fits-all, especially if you have existing health conditions.
 
+*(This article contains Amazon affiliate links. If you purchase through them, the site may earn a small commission at no extra cost to you.)*
+
 ## Sources
 
 - [Batch et al. (2020), Cureus: Advantages and Disadvantages of the Ketogenic Diet: A Review Article](https://doi.org/10.7759/cureus.9639): Review of the benefits and drawbacks of the ketogenic diet.
@@ -100,10 +102,6 @@ The third example matters because it points at something the keto content world 
 - [USDA FoodData Central](https://fdc.nal.usda.gov/): Nutrient database for checking potassium content of foods.
 
 ---
-
----
-
-*(This article contains Amazon affiliate links. If you purchase through them, the site may earn a small commission at no extra cost to you.)*
 
 *Photo: [Ketut Subiyanto](https://www.pexels.com/@ketut-subiyanto) via Pexels*
 

@@ -104,10 +104,6 @@ Strength trainers on keto often hit a wall around week two they blame on "no car
 
 ## Electrolyte Comparison: Food Sources vs. Supplements
 
-## Sources
-
-- [Ketut Subiyanto](https://www.pexels.com/@ketut-subiyanto)
-
 | Source | Key Electrolyte | Amount | Pros | Cons |
 |---|---|---|---|---|
 | Avocado (1 whole) | Potassium | ~975mg | Whole food, healthy fats | Calorie-dense |
@@ -122,5 +118,7 @@ Strength trainers on keto often hit a wall around week two they blame on "no car
 ---
 
 Electrolytes are unglamorous. Nobody sells a course on drinking broth or salting your eggs. But solving this one issue is genuinely the difference between someone saying keto changed their life and someone saying it was miserable and they quit after a week. Get the sodium, potassium, and magnesium right, and the rest of the adaptation becomes manageable. Your future keto-adapted self will be grateful you paid attention to the boring stuff first.
+
+---
 
 *Photo: [Ketut Subiyanto](https://www.pexels.com/@ketut-subiyanto) via Pexels*

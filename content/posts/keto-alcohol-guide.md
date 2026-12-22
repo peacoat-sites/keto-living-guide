@@ -74,10 +74,6 @@ Salt, potassium, magnesium. These matter even on a normal keto day. After drinki
 
 ## Social Situations Without the Anxiety
 
-## Sources
-
-- [Karolina Grabowska www.kaboompics.com](https://www.pexels.com/@karola-g2)
-
 Bar menus are not your enemy.
 
 At a bar: vodka soda with a lime, gin and soda, tequila on the rocks, or a glass of dry red. Ask if there's added syrup in anything before you order. Most bartenders are completely used to this question now.
@@ -87,6 +83,8 @@ At a dinner party where wine is being poured: dry red or white, accept a smaller
 At a wedding or holiday event: Champagne or brut prosecco is fine for toasts. Club soda with a lime in a rocks glass looks exactly like a cocktail if you'd rather not field questions.
 
 Occasional, intentional drinking is very different from nightly habits. One or two low-carb drinks on a Friday doesn't undo the week. Three cocktails every night, with the usual late-night snacking and poor sleep that follows, absolutely does.
+
+---
 
 *Photo: [Karolina Grabowska www.kaboompics.com](https://www.pexels.com/@karola-g2) via Pexels*
 

@@ -59,7 +59,7 @@ Let's get specific, because "it gives you energy" is not a useful answer.
 
 **Antimicrobial properties.** Caprylic acid (C8) has demonstrated antifungal and antibacterial effects in research settings, particularly against Candida species. This isn't the primary reason most keto dieters use MCT oil, but it's a genuine bonus worth knowing about.
 
-For anyone managing blood sugar alongside their keto efforts, the metabolic effects here are worth understanding alongside our deeper look at [keto and insulin resistance](/keto-and-insulin-resistance/).
+For anyone managing blood sugar alongside their keto efforts, the metabolic effects here are worth understanding alongside our deeper look at [keto and insulin resistance](/keto-diet-long-term-effects/).
 
 ## How to Use MCT Oil: A Practical Protocol
 
@@ -110,13 +110,9 @@ Here's where it gets interesting though. MCTs are metabolized differently than o
 
 Then there's the appetite suppression. If MCT oil at breakfast means you eat 250 fewer calories at lunch because you're genuinely less hungry, the net calorie impact is nearly zero and you've gained energy and clarity on top.
 
-That said, MCT oil isn't magic. If you're already eating at a calorie surplus, adding MCT oil won't override that math. For a clear-eyed picture of what actually drives results on this diet, read about [how fast keto weight loss actually works](/how-fast-keto-weight-loss/).
+That said, MCT oil isn't magic. If you're already eating at a calorie surplus, adding MCT oil won't override that math. For a clear-eyed picture of what actually drives results on this diet, read about [how fast keto weight loss actually works](/keto-diet-long-term-effects/).
 
 ## Common Side Effects and How to Avoid Them
-
-## Sources
-
-- [Polina ⠀](https://www.pexels.com/@polina-kovaleva)
 
 MCT oil has one notorious downside: digestive distress. People call it "disaster pants" and they're not joking.
 
@@ -129,5 +125,7 @@ A few other practical tips: never take MCT oil on an empty stomach in the beginn
 You can read more about managing early keto side effects, including the adjustment period that overlaps with MCT introduction, in the article on [keto flu symptoms](/what-is-the-keto-flu-and-how-long-does-it-last/).
 
 MCT oil earns its place in a serious keto toolkit because it does specific, measurable things: it raises ketones, sharpens focus, reduces hunger, and smooths the transition into fat adaptation. Start small, build slowly, choose a quality C8-forward product, and pair it with a solid foundation of [keto-approved foods](/foods-allowed-on-keto/). That combination is where the real results come from.
+
+---
 
 *Photo: [Polina ⠀](https://www.pexels.com/@polina-kovaleva) via Pexels*

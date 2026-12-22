@@ -69,10 +69,6 @@ Zucchini, asparagus, Brussels sprouts, green beans, cabbage. All low in net carb
 
 ## Practical Assembly: What a Day Actually Looks Like
 
-## Sources
-
-- [Mithul Varshan](https://www.pexels.com/@mithulvarshan)
-
 You might be wondering how to actually do this without spending an hour cooking every meal. Here's what I tell people when they're getting started.
 
 Breakfast doesn't demand effort. Three eggs scrambled in a tablespoon of butter, half an avocado, and coffee with a splash of heavy cream gets you to 35+ grams of fat before 9am. That's not a special occasion meal. It's a ten-minute routine.
@@ -82,6 +78,8 @@ Dinner is the meal most people nail anyway, because it's the one they actually p
 ---
 
 The best high-fat keto foods are also usually the least processed and the most recognizable: eggs, fatty meat, olive oil, avocado, full-fat dairy, oily fish. Not complicated. The work is in making them something you actually want to eat, which is really just cooking, and that's solvable.
+
+---
 
 *Photo: [Mithul Varshan](https://www.pexels.com/@mithulvarshan) via Pexels*
 

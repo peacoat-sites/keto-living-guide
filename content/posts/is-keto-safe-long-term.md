@@ -82,10 +82,6 @@ This is why people considering keto long-term are encouraged to honestly ask the
 
 ## What Good Long-Term Keto Actually Looks Like
 
-## Sources
-
-- [Jess Loiterton](https://www.pexels.com/@jess-vide)
-
 A few things matter more than almost everything else if you're doing this for years:
 
 Regular bloodwork. At minimum: a full lipid panel with LDL-P or ApoB if you can get it, fasting glucose, HbA1c, a metabolic panel to check kidney and liver function, and vitamin D. Every six months for the first two years, then annually if everything looks stable.
@@ -97,6 +93,8 @@ Fiber. This is the biggest nutritional gap in long-term keto eating. Many people
 If you're doing this thoughtfully, with real food, actual monitoring, and a doctor who's willing to engage with what you're doing, the evidence supports keto as a viable long-term approach for many people. The risks are real but manageable. The ones that aren't manageable are usually the ones people don't bother to look for.
 
 Get the bloodwork. Eat the vegetables. And don't let anyone, including this article, make you feel certain about something the science is still working out.
+
+---
 
 *Photo: [Jess Loiterton](https://www.pexels.com/@jess-vide) via Pexels*
 

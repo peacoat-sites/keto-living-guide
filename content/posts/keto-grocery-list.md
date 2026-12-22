@@ -138,10 +138,6 @@ Frozen vegetables are just as nutritious as fresh and dramatically faster on bus
 
 ## A Practical Keto Shopping List Template
 
-## Sources
-
-- [Anna Shvets](https://www.pexels.com/@shvetsa)
-
 Here's a starting framework for one person for one week. Adjust for your household.
 
 | Category | Items |
@@ -156,6 +152,8 @@ Here's a starting framework for one person for one week. Adjust for your househo
 Pre-shredded cheese often has potato starch or cellulose to prevent clumping. It's not a huge deal, but if you're very carb-sensitive or not seeing results, switching to block cheese you shred yourself removes one variable.
 
 The real secret to a good keto grocery list is that it becomes automatic fast. After four or five consistent weekly trips, you'll stop second-guessing yourself in the dairy aisle and move through the store with a pattern you trust. The first few trips are the hardest. Build your list before you leave the house, stick to the perimeter of the store (that's where meat, fish, eggs, and produce live), and don't shop hungry. Your future self, standing at the checkout with a cart that actually makes sense, will thank you. Working with a dietitian or your doctor when making significant dietary changes is a smart move, especially if you're managing a health condition.
+
+---
 
 *Photo: [Anna Shvets](https://www.pexels.com/@shvetsa) via Pexels*
 

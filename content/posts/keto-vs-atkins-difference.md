@@ -76,10 +76,6 @@ The other group who should pay attention: people who get stuck. For example, som
 
 ## The Product Overlap Situation
 
-## Sources
-
-- [Jose Stauffenberg](https://www.pexels.com/@jostauffen)
-
 Atkins-branded products are everywhere. They're slapped with "keto-friendly" labels. They're marketed to both audiences. An Atkins Chocolate Peanut Butter Bar clocks in at 3g net carbs according to the label. It also contains sugar alcohols, specifically maltitol in most versions, which spikes blood sugar harder than other sugar alcohols and can suppress ketones in sensitive people. If you're buying these and assuming they're neutral to ketone levels, test that assumption.
 
 ---

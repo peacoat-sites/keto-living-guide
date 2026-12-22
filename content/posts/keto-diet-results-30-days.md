@@ -87,6 +87,10 @@ For example, someone already at a healthy BMI who starts keto for clarity and en
 
 <div class="stat-chart"><div class="sc-title">Average 30-Day Changes on Ketogenic Diet by Marker</div><div class="sc-row"><span class="sc-label">HDL Cholesterol</span><span class="sc-track"><span class="sc-bar" style="width:80%"></span></span><span class="sc-val">8 % change</span></div><div class="sc-row"><span class="sc-label">LDL Cholesterol</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">10 % change</span></div><div class="sc-src">Source: Virta Health clinical trial data &amp; Nutrients 2021 meta-analysis</div></div>
 
+If you're tracking your own results carefully, a good kitchen scale (such as the OXO Good Grips at around $50) and a basic blood glucose monitor will tell you more about your actual progress than the bathroom scale alone. A box of ketone urine strips (Ketostix run about $10 for 50) won't give you precise readings, but they'll confirm you're in the right zone during the first two weeks. (Disclosure: this site may earn a commission on purchases through product links.)
+
+Thirty days is genuinely enough time to know whether keto is working for you physiologically. It's not enough time to know whether it's sustainable, or whether the results hold at six months. That's a different question, and one the 30-day photos don't answer.
+
 ## Sources
 
 - [Virta Health clinical trial (Hallberg et al., 2018)]: Prospective study tracking metabolic markers in 262 patients on a continuous remote care ketogenic intervention, published in *Diabetes Therapy*.
@@ -96,12 +100,6 @@ For example, someone already at a healthy BMI who starts keto for clarity and en
 - [Journal of the Academy of Nutrition and Dietetics (2020)]: Comparative review of low-carbohydrate vs. low-fat diets for weight loss; found equivalent long-term outcomes when calories are controlled.
 
 ---
-
----
-
-If you're tracking your own results carefully, a good kitchen scale (such as the OXO Good Grips at around $50) and a basic blood glucose monitor will tell you more about your actual progress than the bathroom scale alone. A box of ketone urine strips (Ketostix run about $10 for 50) won't give you precise readings, but they'll confirm you're in the right zone during the first two weeks. (Disclosure: this site may earn a commission on purchases through product links.)
-
-Thirty days is genuinely enough time to know whether keto is working for you physiologically. It's not enough time to know whether it's sustainable, or whether the results hold at six months. That's a different question, and one the 30-day photos don't answer.
 
 *Photo: [Zifeng Xia](https://www.pexels.com/@zifeng-xia-707303) via Pexels*
 

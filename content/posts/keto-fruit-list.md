@@ -116,10 +116,6 @@ One caveat on blueberries: they're frequently lumped in with raspberries and bla
 
 ## Fruit Substitutions That Actually Work
 
-## Sources
-
-- [Ar kay](https://www.pexels.com/@ar-kay-768552413)
-
 Sometimes the issue isn't avoiding fruit entirely. It's replacing what fruit provides: sweetness, freshness, brightness.
 
 For **sweetness in smoothies or yogurt bowls**, frozen raspberries or blackberries plus a drop of liquid stevia gets very close to what a banana or mango gives you, without the carb load.
@@ -129,6 +125,8 @@ For **citrus flavor in cooking**, lemon and lime zest deliver intense flavor wit
 For **texture and bulk in fruit salads**, cucumber (yes) and jicama both have mild sweetness, high water content, and very low carbs. Diced cucumber with lime juice, mint, and a few blackberries tastes refreshing without the carb hit.
 
 The honest version of keto fruit guidance isn't "eat no fruit ever" or "fruit is natural so eat as much as you want." It's "know your numbers, pick your battles, and spend your carb budget where it earns you the most." For most people, a half-cup of raspberries over full-fat yogurt fits keto comfortably and doesn't require any sacrifice worth grieving. That's not deprivation. That's just eating with intention. As always, if you have specific health conditions or are working with a clinician on your diet, loop them in before making significant changes.
+
+---
 
 *Photo: [Ar kay](https://www.pexels.com/@ar-kay-768552413) via Pexels*
 

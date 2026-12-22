@@ -96,7 +96,7 @@ If you're building a shopping list, the [Food List](/foods-allowed-on-keto/) is 
 ## Sources
 
 - [USDA FoodData Central](https://fdc.nal.usda.gov/): Nutrient entries for cream cheese, Neufchâtel, and other cheeses.
-- [U.S. Food and Drug Administration, Nutrition Facts label guidance](https://www.fda.gov/food/nutrition-facts-label): How serving sizes and added sugars are listed.
+- [U.S. Food and Drug Administration, Nutrition Facts label guidance](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label): How serving sizes and added sugars are listed.
 - [American Heart Association](https://www.heart.org/): Guidance on saturated fat and heart health.
 - [Academy of Nutrition and Dietetics](https://www.eatright.org/): Consumer resources, and a way to find a registered dietitian.
 

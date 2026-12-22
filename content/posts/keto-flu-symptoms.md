@@ -127,10 +127,6 @@ If you have a fever, that's not keto flu. See a doctor.
 
 ## What Doesn't Actually Help (Common Mistakes)
 
-## Sources
-
-- [Gustavo Fring](https://www.pexels.com/@gustavo-fring)
-
 **Chasing ketone levels obsessively.** This happens constantly. People buy blood ketone meters or strips and spiral into anxiety when numbers don't look "right." During the transition, your body's ability to use ketones efficiently is still developing. High ketone readings don't guarantee you feel good, and lower readings don't mean you're failing.
 
 **Adding "keto flu cures" that are basically caffeine.** Several products marketed for keto energy are stimulants. They'll temporarily mask fatigue while your nervous system is already stressed. Not helpful.
@@ -140,5 +136,7 @@ If you have a fever, that's not keto flu. See a doctor.
 **Eating too little protein.** Some people get so fat-focused that they eat inadequate protein. On keto, 0.7 to 1.0 grams of protein per pound of lean body mass is a solid target. Protein supports muscle retention and keeps you satiated in ways pure fat does not.
 
 The first ten days of keto are genuinely the hardest part. Not because the diet is hard to follow, but because your body is performing a real biochemical overhaul, and that process has costs. Get your electrolytes dialed in. Eat enough fat. Rest more than feels necessary. Give it the full two weeks before deciding whether this way of eating works for you. Most people who push through that early rough patch are glad they did.
+
+---
 
 *Photo: [Gustavo Fring](https://www.pexels.com/@gustavo-fring) via Pexels*

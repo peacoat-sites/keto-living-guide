@@ -58,17 +58,6 @@ Not all protein on keto is equal. The best sources are the ones that deliver com
 
 ## The Comparison: How Common Keto Proteins Stack Up
 
-| Protein Source | Serving Size | Protein (g) | Fat (g) | Carbs (g) | Notes |
-|---|---|---|---|---|---|
-| Whole eggs | 2 large | 12 | 10 | 1 | Complete amino profile, high choline |
-| Salmon (wild) | 6 oz | 34 | 12 | 0 | High omega-3, prioritize wild-caught |
-| 80/20 ground beef | 6 oz cooked | 28 | 24 | 0 | Satiating, versatile, affordable |
-| Chicken thighs (skin on) | 6 oz | 30 | 16 | 0 | Better fat ratio than breast |
-| Sardines in olive oil | 1 can (3.75 oz) | 23 | 12 | 0 | Omega-3 powerhouse, budget-friendly |
-| Pork belly | 4 oz | 11 | 38 | 0 | High fat, use as complement not main source |
-| Full-fat Greek yogurt | 6 oz | 15 | 8 | 5 | Watch carbs, counts toward daily total |
-| Cottage cheese (full fat) | 1/2 cup | 13 | 5 | 4 | Good for hitting protein targets, moderate carbs |
-
 Here's a practical breakdown to make this concrete:
 
 | Protein Source | Serving Size | Protein (g) | Fat (g) | Carbs (g) | Notes |
@@ -102,10 +91,6 @@ What surprised me when I really looked at the data was how much of the "keto pro
 
 ## How to Build a Practical Keto Protein Strategy
 
-## Sources
-
-- [Jess Loiterton](https://www.pexels.com/@jess-vide)
-
 Here's a simple framework that works in real life:
 
 **Step 1: Calculate your protein target.** Take your goal body weight in pounds and multiply by 0.8. That's a reasonable daily protein target in grams for most moderately active adults. If you're lifting weights regularly, use 1.0. Don't overthink it.
@@ -119,6 +104,8 @@ Here's a simple framework that works in real life:
 Getting protein right on keto isn't about finding a perfect formula. It's about building a sustainable weekly pattern anchored around whole, nutrient-dense sources, tracking honestly for a few weeks until you have an intuitive sense of portions, and adjusting based on how you actually feel and perform. People who thrive long-term on keto aren't the ones who follow the most rigid protocol. They're the ones who figure out what works for their body and stop arguing with the data.
 
 As always, if you have specific health conditions or concerns, working with a registered dietitian or your physician before making significant dietary changes is the right call.
+
+---
 
 *Photo: [Jess Loiterton](https://www.pexels.com/@jess-vide) via Pexels*
 

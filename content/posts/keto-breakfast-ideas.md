@@ -104,11 +104,6 @@ The biggest predictor of keto success at breakfast isn't which specific foods yo
 
 ## Comparison: Common Keto Breakfasts at a Glance
 
-## Sources
-
-- [ROMAN ODINTSOV](https://www.pexels.com/@roman-odintsov)
-
-
 | Breakfast | Net Carbs | Protein | Fat | Prep Time |
 |---|---|---|---|---|
 | 2 scrambled eggs + cheddar | 1g | 16g | 18g | 5 min |
@@ -121,5 +116,6 @@ The biggest predictor of keto success at breakfast isn't which specific foods yo
 
 These numbers are approximate and will vary based on exact portions and specific brands. A kitchen scale helps you stay accurate, especially in the first few weeks. A good digital kitchen scale is inexpensive on Amazon and genuinely changes the guesswork of tracking macros.
 
+---
 
 *Photo: [ROMAN ODINTSOV](https://www.pexels.com/@roman-odintsov) via Pexels*

@@ -59,7 +59,7 @@
 
     <div id="sw-results" class="sw-results"></div>
     <div id="sw-carbs-callout" class="sw-callout" style="display:none"></div>
-    <p class="sw-note">Monk fruit and stevia are highly concentrated — a little goes a long way. Some people find them bitter in large amounts. Start with less and taste-test. Net carb counts are approximate; individual products vary. Always check your product label.</p>
+    <p class="sw-note">Monk fruit and stevia are highly concentrated, so a little goes a long way. Some people find them bitter in large amounts. Start with less and taste-test. Net carb counts are approximate; individual products vary. Always check your product label.</p>
   </div>
 </div>
 
@@ -72,7 +72,7 @@
     monk:       { name:'Monk Fruit (conc.)',   ratio:200,   netCarbs:{cup:0,   tbsp:0,   tsp:0,   g:0}   },
     allulose:   { name:'Allulose',            ratio:0.7,   netCarbs:{cup:0,   tbsp:0,   tsp:0,   g:0}   },
     stevia:     { name:'Stevia Powder',        ratio:300,   netCarbs:{cup:0,   tbsp:0,   tsp:0,   g:0}   },
-    xylitol:    { name:'Xylitol',             ratio:1.0,   netCarbs:{cup:192, tbsp:12,  tsp:4,   g:0.6} },
+    xylitol:    { name:'Xylitol',             ratio:1.0,   netCarbs:{cup:114, tbsp:7.1, tsp:2.4, g:0.6} },
     swerve:     { name:'Swerve',              ratio:1.0,   netCarbs:{cup:0,   tbsp:0,   tsp:0,   g:0}   },
     lakanto:    { name:'Lakanto',             ratio:1.0,   netCarbs:{cup:0,   tbsp:0,   tsp:0,   g:0}   },
     truvia:     { name:'Truvia',              ratio:2.0,   netCarbs:{cup:0,   tbsp:0,   tsp:0,   g:0}   }
@@ -165,9 +165,8 @@
       // Convert to display
       var disp = fromTsp(neededTsp, key, unit);
       var display = fmtUnit(disp.val, disp.unit);
-      var carbNote = sw.netCarbs[unit] !== undefined
-        ? (sw.netCarbs[unit] === 0 ? '0g net carbs' : Math.round(sw.netCarbs[unit] * amt) + 'g net carbs')
-        : '0g net carbs';
+      var grams = neededTsp / 48 * (G_PER_CUP[key] || 200);
+      var carbNote = Math.round(grams * sw.netCarbs.g) + 'g net carbs';
       // For concentrated sweeteners, warn if result is tiny
       var tinyNote = neededTsp < 0.1 ? '<br><small style="color:var(--stone)">Very small — use a pinch</small>' : '';
       html += '<div class="sw-rc"><span class="sw-rl">' + sw.name + '</span><span class="sw-rv">' + display + '</span><span class="sw-rs">' + carbNote + '</span>' + tinyNote + '</div>';

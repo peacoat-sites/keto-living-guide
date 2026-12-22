@@ -85,13 +85,13 @@ Scenario one: you're at a work dinner, the restaurant is fixed, the menu is heav
 
 Action: Order the most protein-forward item on the menu, ask for any starch to be subbed with extra vegetables, and eat quietly without announcing your dietary choices to the table.
 
-Result: Most clients who try this report it works fine. You might end up with a chicken dish that's not ideal, or you budget a little looser that evening (30g instead of 20g), and life continues.
+You might end up with a chicken dish that's not ideal, or you budget a little looser that evening (30g instead of 20g), and life continues.
 
 Scenario two: you've been eating out four nights a week for work travel, and you feel like you're constantly guessing.
 
 Action: Carry a small backup. Good options include a bag of macadamia nuts, a few [Chomps beef sticks](https://www.amazon.com/s?k=chomps+beef+sticks&tag=contentportfo-20), or a couple of individually wrapped cheese portions kept in a bag or laptop case. When dinner runs late or the restaurant is a disaster, eating enough makes for a sensible choice rather than a starving one.
 
-Result: Clients who do this consistently report fewer "blown nights" and less all-or-nothing thinking about restaurant meals.
+The point is to treat one restaurant meal as one meal, not as a reason to give up on the week.
 
 Scenario three: you order carefully, feel good about the meal, then wonder the next morning why your blood glucose or ketones look odd.
 

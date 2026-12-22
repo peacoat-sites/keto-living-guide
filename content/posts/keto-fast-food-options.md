@@ -74,17 +74,6 @@ A food scale helps at home, but in the real world, knowing standard portion size
 
 ## The Hidden Carb Sources Nobody Talks About
 
-| Item | Typical Net Carbs | Keto-Safe? |
-|------|------------------|------------|
-| McDonald's Big Mac Sauce (per serving) | ~3g | Borderline |
-| Subway Honey Mustard Sauce | ~10g | No |
-| Taco Bell Seasoned Beef | ~4g (per serving) | Caution |
-| Chick-fil-A Polynesian Sauce | ~13g | No |
-| Panera Fuji Apple Dressing | ~12g | No |
-| Five Guys Ketchup (one packet) | ~3g | Limit |
-| Chipotle Corn Salsa | ~9g | No |
-| Chipotle Tomatillo Red Salsa | ~2g | Yes |
-
 Here's what actually sneaks past people:
 
 | Item | Typical Net Carbs | Keto-Safe? |
@@ -104,10 +93,6 @@ Electrolytes also matter when you're eating fast food on keto. The sodium conten
 
 ## What to Carry With You So Fast Food Is Never Your Only Option
 
-## Sources
-
-- [Flo Dahm](https://www.pexels.com/@flodahm)
-
 The smartest keto strategy is having backup with you so fast food becomes a choice instead of an emergency. Clients who reduce their drive-through stress keep a few things in their car or bag:
 
 When you're not starving, you make better decisions at the drive-through. That sounds obvious until you realize hunger is the single biggest reason people make food choices they regret.
@@ -115,6 +100,8 @@ When you're not starving, you make better decisions at the drive-through. That s
 ---
 
 Fast food on keto is a solvable problem. Not perfect, not something that disappears entirely, but genuinely manageable once you know where the real carb traps are. The gap between the worst choice and the best choice at any drive-through is enormous. And knowing the difference matters when you're tired, busy, and just need to eat something. As always, if you have specific health conditions or are working with a medical team on your diet, loop them in before making significant changes. But if you're a generally healthy adult navigating the drive-through? You've got more options than you think.
+
+---
 
 *Photo: [Flo Dahm](https://www.pexels.com/@flodahm) via Pexels*
 

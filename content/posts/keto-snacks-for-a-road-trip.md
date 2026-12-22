@@ -40,7 +40,7 @@ Many keto road trip lists skip the practical side of traveling. They tell you to
 
 The foods that don't need refrigeration and won't destroy your macros:
 
-[Beef jerky](/keto-beef-jerky/) and meat sticks are the obvious one, but the carb count range is enormous. Epic brand meat bars run 1-2g net carbs and about 8-9g protein per bar. Jack Link's Original beef jerky clocks in at 5g net carbs per serving, which is higher than most people realize. Chomps sticks are a strong pick: 0g net carbs, 9g protein, $2.49 per stick at Target (as of July 2026). Check every label. Don't assume.
+[Beef jerky](/keto-food-database/) and meat sticks are the obvious one, but the carb count range is enormous. Epic brand meat bars run 1-2g net carbs and about 8-9g protein per bar. Jack Link's Original beef jerky clocks in at 5g net carbs per serving, which is higher than most people realize. Chomps sticks are a strong pick: 0g net carbs, 9g protein, $2.49 per stick at Target (as of July 2026). Check every label. Don't assume.
 
 Macadamia nuts are the most keto-friendly nut by fat-to-carb ratio, and Mauna Loa sells a 1.5oz snack bag with 21g fat and only 2g [net carbs](/net-carbs-vs-total-carbs/). Walnuts and pecans are solid backup options. Cashews are best avoided on keto road trips specifically: they have 8-9g net carbs per ounce, which adds up fast when you're bored and driving.
 

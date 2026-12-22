@@ -73,7 +73,7 @@ If your numbers are moving in a direction that concerns you or your doctor, ther
 
 ## The Triglyceride-HDL Ratio: Your Underrated Risk Signal
 
-If there's one number pair I'd want you to understand, it's this one. The triglyceride-to-HDL ratio (TG:HDL) is a proxy for [insulin resistance](/keto-and-insulin-resistance/) and small LDL particle prevalence. A ratio under 2.0 is generally considered favorable. Above 3.5 is concerning.
+If there's one number pair I'd want you to understand, it's this one. The triglyceride-to-HDL ratio (TG:HDL) is a proxy for [insulin resistance](/keto-diet-long-term-effects/) and small LDL particle prevalence. A ratio under 2.0 is generally considered favorable. Above 3.5 is concerning.
 
 Keto, when it's working metabolically, tends to drive the triglyceride-to-HDL ratio down substantially. Many people see ratios drop from 4 or 5 to under 1.5 within three to six months. That shift, independent of what total cholesterol is doing, represents a meaningful improvement in metabolic risk profile. If your doctor is focused on total cholesterol or LDL while your TG:HDL improved from 4.2 to 1.4, it's worth having a fuller conversation about the whole picture.
 

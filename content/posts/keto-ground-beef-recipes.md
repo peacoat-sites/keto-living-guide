@@ -50,7 +50,7 @@ These aren't filler recipes. Each one's been chosen because it's genuinely satis
 
 **1. Korean-Style Ground Beef Bowls**
 
-This takes 15 minutes, start to finish. Brown one pound of 80/20 ground beef in a hot skillet, breaking it into crumbles. Add 3 cloves of minced garlic, 1 tablespoon of grated ginger, 3 tablespoons of coconut aminos (a soy sauce substitute with far fewer carbs, around 1g net carb per teaspoon versus 1g per teaspoon for soy sauce but without the wheat), a teaspoon of sesame oil, and a pinch of red pepper flakes. Serve over [cauliflower rice](/keto-cauliflower-recipes/). Top with sliced green onions and sesame seeds. The result is savory, slightly sweet, and deeply satisfying.
+This takes 15 minutes, start to finish. Brown one pound of 80/20 ground beef in a hot skillet, breaking it into crumbles. Add 3 cloves of minced garlic, 1 tablespoon of grated ginger, 3 tablespoons of coconut aminos (a soy sauce substitute with far fewer carbs, around 1g net carb per teaspoon versus 1g per teaspoon for soy sauce but without the wheat), a teaspoon of sesame oil, and a pinch of red pepper flakes. Serve over [cauliflower rice](/). Top with sliced green onions and sesame seeds. The result is savory, slightly sweet, and deeply satisfying.
 
 **2. Keto Taco Meat**
 
@@ -100,10 +100,6 @@ People tend to make the same errors, and they're all easy to fix.
 
 ## Meal Prep with Ground Beef: Make It Once, Eat It Four Times
 
-## Sources
-
-- [Angele J](https://www.pexels.com/@angele-j-35172)
-
 Ground beef is one of the best ingredients for keto meal prep. Cook a large batch on Sunday and repurpose it across the week.
 
 Here's a realistic four-meal plan from a single 2-pound batch of browned, seasoned ground beef:
@@ -120,5 +116,7 @@ For more structured meal ideas that require minimal daily effort, our collection
 ---
 
 Ground beef isn't a compromise on a ketogenic diet. It's a genuine asset. With the right techniques and a handful of reliable recipes in your back pocket, one pound of beef can become something completely different every night of the week. Start with whatever recipe caught your attention above, get comfortable with the basic framework, and you'll spend less time stressed about dinner and more time actually enjoying it.
+
+---
 
 *Photo: [Angele J](https://www.pexels.com/@angele-j-35172) via Pexels*

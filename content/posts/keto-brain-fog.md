@@ -90,11 +90,6 @@ This is where I see people get truly stuck. First week's done, electrolytes are 
 
 ## What the Research Actually Shows About Ketones and Cognition
 
-## Sources
-
-- [Timur Weber](https://www.pexels.com/@timur-weber)
-- Actually Shows About Ketones and Cognition
-
 I'll be straight with you: the research on ketogenic diets and cognitive performance in healthy adults is mixed, and the improvements aren't huge.
 
 There are genuinely interesting findings in clinical populations. People with Alzheimer's or epilepsy show real neurological benefits from ketones. Henderson and colleagues published a 2012 study in Neurobiology of Aging showing cognitive improvements in older adults with mild cognitive impairment after MCT supplementation. Reger's team found similar effects in 2004. But jumping from "people with cognitive decline got better" to "keto makes sharp people sharper" is a bigger leap than the data supports.
@@ -108,6 +103,12 @@ MCT oil deserves a mention. It converts to ketones quickly, even if you're not i
 ---
 
 The adaptation period is genuinely rough for some people. That's real, and it's okay to say so without making it a bigger deal than it is. Most keto brain fog is fixable. The answer is almost always boring: more salt, better sleep, more time, sometimes more food. People who get through it and give their body a full six weeks usually don't regret it.
+
+## Sources
+
+- Actually Shows About Ketones and Cognition
+
+---
 
 *Photo: [Timur Weber](https://www.pexels.com/@timur-weber) via Pexels*
 

@@ -82,6 +82,8 @@ A few things I'd skip. Coconut flour tortillas are typically chalky and stiff un
 
 Also, any tortilla marketed specifically as "zero carb" that lists chicory root fiber as the first ingredient deserves a skeptical second look. Chicory root (inulin) is fermentable fiber and generally fine, but a few people experience meaningful GI distress with large amounts. If you've had issues with keto products causing bloating, that's often the culprit.
 
+The best keto tortilla is the one you'll actually use consistently, without feeling like you're eating a compromise. That sounds simple, but it matters. A client who eats 12 Mission Carb Balance tortillas a week and stays on track is doing better than someone who buys almond flour with good intentions and ends up ordering pizza by Thursday. Start with what's at your grocery store, test it for a week, and adjust from there.
+
 ## Sources
 
 - Dahl WJ et al. (2020). *Journal of the Academy of Nutrition and Dietetics*: Glycemic response to soluble corn fiber in healthy adults.
@@ -91,10 +93,6 @@ Also, any tortilla marketed specifically as "zero carb" that lists chicory root 
 - Nuttall FQ (2015). *Nutrition Today*: "Body mass index: Obesity, BMI, and health" (referenced for carbohydrate glycemic framework).
 
 ---
-
----
-
-The best keto tortilla is the one you'll actually use consistently, without feeling like you're eating a compromise. That sounds simple, but it matters. A client who eats 12 Mission Carb Balance tortillas a week and stays on track is doing better than someone who buys almond flour with good intentions and ends up ordering pizza by Thursday. Start with what's at your grocery store, test it for a week, and adjust from there.
 
 *Photo: [Los Muertos Crew](https://www.pexels.com/@cristian-rojas) via Pexels*
 

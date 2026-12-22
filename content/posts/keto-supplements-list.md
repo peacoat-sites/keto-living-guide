@@ -48,7 +48,7 @@ Here's why. When you cut carbohydrates, insulin levels drop. Lower insulin signa
 
 **Potassium:** Target 3,000 to 4,500 mg daily. Avocados (about 900 mg each), salmon, leafy greens, and pork all help here. Supplemental potassium in pill form is capped at 99 mg per tablet in the US due to safety regulations around cardiac risk at high doses, so food sources are genuinely your best route. That said, a quality electrolyte drink that includes potassium can bridge the gap on days when your diet is lighter.
 
-**Magnesium:** This one is almost universally underdone, even outside of keto. Roughly 45 to 50 percent of Americans don't meet daily magnesium needs from food, and keto dieters lose even more through urine. Supplementing 300 to 400 mg daily is reasonable for most adults. The form matters a lot here. [Magnesium glycinate and magnesium malate](/magnesium-on-keto/) absorb well and are gentle on digestion. Magnesium oxide (the cheap stuff in most drugstore multivitamins) absorbs poorly and can cause diarrhea. Magnesium citrate absorbs decently but has a mild laxative effect, which some people find useful and others find annoying.
+**Magnesium:** This one is almost universally underdone, even outside of keto. Roughly 45 to 50 percent of Americans don't meet daily magnesium needs from food, and keto dieters lose even more through urine. Supplementing 300 to 400 mg daily is reasonable for most adults. The form matters a lot here. [Magnesium glycinate and magnesium malate](/) absorb well and are gentle on digestion. Magnesium oxide (the cheap stuff in most drugstore multivitamins) absorbs poorly and can cause diarrhea. Magnesium citrate absorbs decently but has a mild laxative effect, which some people find useful and others find annoying.
 
 A good electrolyte supplement that combines sodium, potassium, and magnesium can simplify all of this. [LMNT](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20) is popular in the keto community for a reason: it's unsweetened, has solid sodium ratios, and doesn't contain the sugars or artificial dyes you'll find in most sports drinks. *(This site may earn a commission on purchases.)*
 
@@ -110,7 +110,3 @@ A lot of keto beginners experience digestive issues in the first few weeks. Cons
 The real story about supplements is simple. They're genuinely useful, but they work in service of the diet, not instead of it. Get your food right first: quality protein, plenty of fat, green vegetables, and real salt. Then use this list as a targeted toolkit to address specific gaps and smooth out the transition. You don't need to buy everything at once. Start with a good electrolyte blend and some magnesium glycinate, pay attention to how you feel, and add from there. Most keto journeys that end in frustration end because the basics weren't in place, not because someone forgot to buy exogenous ketones.
 
 *Photo: [Atlantic Ambience](https://www.pexels.com/@freestockpro) via Pexels*
-
-## Sources
-
-- [Atlantic Ambience](https://www.pexels.com/@freestockpro)

@@ -52,7 +52,3 @@ Calories overrun consistently will slow or stop weight loss even if carbs are lo
 This tracker is intentionally lightweight. It has no food database, so you need to look up macro values on your own. For daily tracking with a searchable database of hundreds of thousands of foods, **Cronometer** and **Carb Manager** are the two most accurate options for keto. Cronometer is especially good for micronutrient tracking (electrolytes, vitamins). Carb Manager has a larger community recipe database.
 
 Use this tracker when you want something fast and private that requires no signup, no app download, and no account.
-
----
-
-*Natalie Rowe is the Nutrition and Keto Research Editor at Keto Living Guide. She has followed and researched the ketogenic diet for over six years.*

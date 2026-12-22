@@ -132,10 +132,6 @@ Sugar alcohols are trickier. Erythritol has minimal impact on blood sugar and ca
 
 ## The Fat Adaptation Phase: When Things Get Good
 
-## Sources
-
-- [Andrea Piacquadio](https://www.pexels.com/@olly)
-
 Most beginners want results in week one. Realistically, the first two weeks are mostly about getting your electrolytes balanced and your body used to running without constant carb intake. Fat adaptation, the deeper metabolic shift where your mitochondria become genuinely efficient at oxidizing fat for fuel, takes 4 to 8 weeks for most people.
 
 What changes when you're fat-adapted:
@@ -152,5 +148,7 @@ If you want to accelerate fat adaptation, adding MCT oil to your morning coffee 
 ---
 
 Starting keto is genuinely simple, even if it doesn't feel that way when you're staring at a label trying to do carb math in the grocery store aisle. Eat real food, keep carbs under 20 grams, take your electrolytes seriously, and give your body a full four to six weeks before you decide whether this works for you. The first week is almost always the hardest. Thousands of people who felt miserable on day three are thriving on month three. You might be one of them.
+
+---
 
 *Photo: [Andrea Piacquadio](https://www.pexels.com/@olly) via Pexels*

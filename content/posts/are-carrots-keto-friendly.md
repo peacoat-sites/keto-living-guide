@@ -73,6 +73,8 @@ A fair look at carrots on keto covers what they provide as well as what they cos
 
 The fiber in carrots (2.8g per 100g) also feeds beneficial gut bacteria, specifically Bifidobacterium species, which some research has associated with improved insulin sensitivity. This should not be overstated, because the gut microbiome research is still messy and it is impossible to say what a few carrots will do for any specific person's gut. But it's a real nutritional argument for not treating them as purely a carb delivery vehicle.
 
+Carrots sit in that uncomfortable middle zone: too many carbs to eat freely on strict keto, but too nutritious and too portion-manageable to dismiss entirely. The people who do best are those who weigh their food, know their actual daily target, and treat carrots as a planned ingredient rather than an afterthought. A kitchen scale and five minutes of planning do more for this than any rule about which vegetables are "allowed."
+
 ## Sources
 
 - [USDA FoodData Central](https://fdc.nal.usda.gov): Nutritional data for raw and cooked carrots, accessed 2026.
@@ -80,10 +82,6 @@ The fiber in carrots (2.8g per 100g) also feeds beneficial gut bacteria, specifi
 - [Virta Health Clinical Research](https://www.virtahealth.com/research): Outcomes data from large ketogenic diet interventions, used here for context on carb thresholds.
 
 ---
-
----
-
-Carrots sit in that uncomfortable middle zone: too many carbs to eat freely on strict keto, but too nutritious and too portion-manageable to dismiss entirely. The people who do best are those who weigh their food, know their actual daily target, and treat carrots as a planned ingredient rather than an afterthought. A kitchen scale and five minutes of planning do more for this than any rule about which vegetables are "allowed."
 
 *Photo: [Leandro Bezerra](https://www.pexels.com/@leandrobez) via Pexels*
 

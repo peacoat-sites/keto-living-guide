@@ -18,12 +18,12 @@ faqs:
   - q: "Why are my ketones higher in the afternoon than in the morning?"
     a: "This is normal and has to do with cortisol and blood glucose patterns. Cortisol peaks in the morning, which slightly raises blood sugar and suppresses ketone production. By afternoon, especially if you haven't eaten carbs, BHB tends to rise. Test at the same time each day so you're comparing apples to apples."
   - q: "Can too many ketones be dangerous?"
-    a: "For people with a functioning pancreas, nutritional ketosis tops out well below dangerous levels. BHB above 10 mmol/L combined with high blood glucose is the hallmark of diabetic ketoacidosis, a medical emergency that requires insulin deficiency to occur. If you don't have type 1 diabetes or severe pancreatic insufficiency, you're not at risk for DKA from a ketogenic diet."
+    a: "Yes. Ketoacidosis is an emergency, and doctors can diagnose it from 3.0 mmol/L when the blood has turned acidic. It is not limited to type 1 diabetes. People with type 2 diabetes, people taking SGLT2 drugs such as Jardiance or Farxiga, and people who are pregnant or breastfeeding are also at risk, sometimes with normal blood sugar. Talk to a doctor before starting keto if any of these apply to you."
   - q: "Do I need to test blood ketones at all?"
     a: "Probably not, unless you're doing keto for a specific therapeutic reason (epilepsy management, cancer metabolic therapy) or you're troubleshooting a stall. Plenty of people do keto effectively by tracking carbs and paying attention to how they feel. Testing is a tool, not a requirement."
   - q: "Why did my ketones drop after I started exercising more?"
     a: "High-intensity exercise burns through ketones quickly and can temporarily drop your BHB reading. Paradoxically, this is a sign things are working: your muscles are using the ketones you're producing. Lower readings post-exercise don't mean you're out of ketosis; they mean your body is actually consuming what it makes."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-22T12:00:00Z
 ---
 Most people testing ketones for the first time have no idea what number they're looking at. They prick their finger, get a reading of 0.4 mmol/L, and either panic that it's too low or assume they've failed keto entirely. This confusion is fixable with just a little context.
 
@@ -41,11 +41,11 @@ Here's the framework most clinicians and researchers use:
 
 **1.5 to 3.0 mmol/L:** The "optimal" range you'll see cited everywhere, especially in work from Dr. Stephen Phinney and Jeff Volek. Deeper ketosis, faster adaptation for some people, and the range most often linked with appetite suppression and mental clarity.
 
-**3.0 to 5.0 mmol/L:** High nutritional ketosis. This shows up during extended fasting, heavy exercise, or very strict dietary restriction. It's safe, but not necessarily better than 1.5 to 3.0 for most people doing this for weight loss or metabolic health.
+**3.0 mmol/L and above:** High. Long fasts and very strict restriction can push a healthy person here, but this is also the level doctors use, together with acidic blood and diabetes or high blood sugar, to [diagnose diabetic ketoacidosis](https://www.ccjm.org/content/92/3/152). There is no weight loss reason to aim for it. If you have diabetes, take an SGLT2 drug, are pregnant or breastfeeding, or feel unwell, call a doctor now. If none of that applies, eat something, drink water, test again, and call a doctor if it stays high.
 
-**Above 5.0 mmol/L:** Still safe in non-diabetic individuals, but it warrants attention. Prolonged fasting or extreme carb restriction can push numbers this high. Consulting a doctor is advisable if readings are consistently above 5 without an intentional protocol reason.
+**Above 6.0 mmol/L:** In someone with ketoacidosis, this level [counts as severe](https://www.ccjm.org/content/92/3/152). Get medical help the same day, even if you don't have diabetes.
 
-**Above 10 mmol/L, especially combined with high blood glucose:** This is diabetic ketoacidosis territory, a serious medical emergency. To be clear: this essentially can't happen in a person with a functioning pancreas. Nutritional ketosis and DKA are physiologically distinct. People confuse them constantly, including some physicians who should know better. If you're a type 1 diabetic or have unclear pancreatic function, get proper medical supervision. Full stop.
+**Go to an emergency room at any reading** if you also have vomiting, belly pain, fast or deep breathing, confusion, or fruity-smelling breath. Normal blood sugar does not rule ketoacidosis out, especially with SGLT2 drugs (canagliflozin, dapagliflozin, empagliflozin).
 
 ## Why "Optimal" Is More Personal Than the Chart Suggests
 
@@ -80,9 +80,13 @@ You've been strict for two weeks and you're reading 0.2 mmol/L. Most likely culp
 
 You ate something off-plan and your ketones tanked to 0.1 mmol/L. This happens fast. A single high-carb meal can drop you out of measurable ketosis within hours. The good news: you can often get back to 0.5+ within 24-48 hours if you return to your protocol. It's not a disaster.
 
-You're fasting and your reading is 4.8 mmol/L. Unless you're diabetic or have relevant medical history, this is just what extended fasting looks like. Your body is producing ketones faster than it's using them. Eat a fat-focused keto meal and it'll come down.
+You're fasting and your reading is 4.8 mmol/L. Long fasts can do this, but don't wave it away. End the fast, eat a meal that includes some carbs, drink water, and test again in a few hours. Call a doctor if it doesn't fall. If you have diabetes, take an SGLT2 drug, are pregnant or breastfeeding, or feel sick, get medical help right away instead of waiting.
 
 The chart is a starting point, not a scorecard. Some people obsess over hitting 2.0 mmol/L and adjust macros endlessly, while others lose 30 pounds staying casually between 0.6 and 1.0. Use the numbers to learn your patterns, then step back and let the diet do what it does.
+
+## Sources
+
+- [Hyperglycemic crises in adults: A look at the 2024 consensus report](https://www.ccjm.org/content/92/3/152), Cleveland Clinic Journal of Medicine
 
 *Photo: [Polina Tankilevitch](https://www.pexels.com/@polina-tankilevitch) via Pexels*
 

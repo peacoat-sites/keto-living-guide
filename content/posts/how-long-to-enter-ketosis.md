@@ -95,10 +95,6 @@ If you want to get into ketosis as fast as safely possible, here's a practical s
 
 ## How to Know You're Actually in Ketosis
 
-## Sources
-
-- [Nataliya Vaitkevich](https://www.pexels.com/@n-voitkevich)
-
 Testing is reliable. Symptoms are less so.
 
 The subjective signs people report: a metallic or slightly fruity taste in the mouth (from acetone exhaled through breath), decreased appetite and hunger, increased urine output in the early days, and a temporary dip in energy followed by a clear-headed calm around days 3 to 5. Some notice their urine smells different. But these aren't specific to ketosis. Fatigue could be keto flu or just fatigue. Decreased appetite could be from eating more fat and protein.
@@ -112,5 +108,7 @@ For real confirmation:
 | Breath meter | Acetone | Moderate | High upfront (~$150 to $200) |
 
 Your timeline into ketosis is yours. It won't look exactly like your friend's or some influencer's transformation post. What matters is that you're measuring, adjusting, and giving your body enough time to make a real metabolic shift before drawing conclusions. Two weeks of honest, consistent effort is a fair test. Most people who "tried keto and it didn't work" quit during the exact window when things were about to change.
+
+---
 
 *Photo: [Nataliya Vaitkevich](https://www.pexels.com/@n-voitkevich) via Pexels*

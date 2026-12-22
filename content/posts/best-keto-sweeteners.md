@@ -94,10 +94,6 @@ Beyond the bulking agent issue, there's ongoing debate about whether sucralose a
 
 ## How to Substitute Sweeteners in Real Recipes
 
-## Sources
-
-- [Leeloo The First](https://www.pexels.com/@leeloothefirst)
-
 Swapping sweeteners isn't always a one-to-one trade. Here's how to approach it practically.
 
 **Step 1: Identify the role sugar plays in your recipe.** Is it just sweetness? Or does the recipe also need browning, bulk, moisture retention, or the crystallization properties of sugar? This determines which substitutes will work.
@@ -113,6 +109,8 @@ Swapping sweeteners isn't always a one-to-one trade. Here's how to approach it p
 ---
 
 The sweetener landscape is crowded with products designed to look good on a shelf rather than work well in your body. Allulose and monk fruit extract are the strongest options for most people right now, erythritol is a reasonable workaround with known trade-offs, and maltitol belongs back in 2003 where it came from. Start with the basics, test your own tolerance, and treat the fancy blends as something to earn after you know how your body handles the components separately. Your keto brownie will taste better for it.
+
+---
 
 *Photo: [Leeloo The First](https://www.pexels.com/@leeloothefirst) via Pexels*
 

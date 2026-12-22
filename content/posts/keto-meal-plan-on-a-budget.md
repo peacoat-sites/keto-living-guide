@@ -119,10 +119,6 @@ If you want a convenient electrolyte option, [electrolyte supplements formulated
 
 ## Shopping Smarter: Strategies That Actually Move the Needle
 
-## Sources
-
-- [Rulo Davila](https://www.pexels.com/@rulomx)
-
 Buying the right foods is one thing. Getting them at the best price is another. A few strategies I consistently recommend:
 
 **Shop the sales cycle, not the recipe.** Instead of finding a recipe and then buying ingredients, check what's on sale at your store that week and build your meals around that. Pork shoulder on sale this week? Great, your plan just got cheaper.
@@ -136,6 +132,8 @@ Buying the right foods is one thing. Getting them at the best price is another. 
 **Discount grocery stores and ethnic markets are underused.** Asian and Latin grocery stores often have significantly cheaper produce and proteins than mainstream chains, and they tend to stock exactly the kind of ingredients that work well on keto: ginger, bok choy, pork belly, cabbage, canned fish.
 
 Eating keto on a tight budget is genuinely possible. But it requires you to let go of the version of keto you see in glossy food photography. The version that works in real life looks like chicken thighs and eggs and a head of cabbage and a slow cooker doing its thing while you're at work. It's less photogenic and considerably more sustainable. As with any significant dietary change, if you have underlying health conditions or take medications, it's worth checking in with your doctor or a registered dietitian before making major shifts. But if you've been held back by the assumption that keto has to be expensive, I hope this makes it a little easier to take the first practical step.
+
+---
 
 *Photo: [Rulo Davila](https://www.pexels.com/@rulomx) via Pexels*
 

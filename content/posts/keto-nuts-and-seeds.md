@@ -85,10 +85,6 @@ Sesame seeds are worth mentioning: about 1 gram net carb per tablespoon, high in
 
 ## On Nut Butters
 
-## Sources
-
-- [AI25.Studio Studio](https://www.pexels.com/@ai25studioai)
-
 Most of the same logic applies, with one additional complication: additives. Natural almond or peanut butter (two ingredients: nuts, maybe salt) is fine. The commercial "natural" versions that have added sugar, palm oil, or honey are not keto-friendly in any meaningful quantity, regardless of what the packaging implies.
 
 Peanut butter is technically a legume butter, not a nut butter, which keto purists sometimes use to argue against it. I find this argument uncompelling. About 4 grams net carbs per 2 tablespoons, good fat content, cheap, widely available. If it fits your macros, it fits your macros.
@@ -98,6 +94,8 @@ Macadamia nut butter is the cleanest option carb-wise, but it runs about $15 for
 ---
 
 Nuts and seeds are genuinely useful on keto. They're also the category where portion discipline matters most, because the gap between a smart snack and a carb overrun is about forty-five seconds of inattention. Pick the lower-carb varieties, weigh your portions at least occasionally, and be skeptical of anything that comes in a flavored bag with a keto badge on the front.
+
+---
 
 *Photo: [AI25.Studio Studio](https://www.pexels.com/@ai25studioai) via Pexels*
 

@@ -114,10 +114,6 @@ Non-alcoholic beverages aren't innocent either. Fruit juices, sweetened iced tea
 
 ## A Quick-Reference: Common Foods Ranked by Keto-Friendliness
 
-## Sources
-
-- [Towfiqu barbhuiya](https://www.pexels.com/@towfiqu-barbhuiya-3440682)
-
 | Food | Net Carbs (typical serving) | Keto-Friendly? |
 |---|---|---|
 | Banana (1 medium) | 24g | No |
@@ -136,5 +132,7 @@ Non-alcoholic beverages aren't innocent either. Fruit juices, sweetened iced tea
 ---
 
 Keto works when you're honest about what's going in your mouth. Not punishing yourself, not obsessing. Just paying attention. The foods on this list aren't forbidden in a moral sense. They just don't fit the metabolic goal you're working toward right now. Once you know where the hidden carbs live, grocery shopping gets easier, eating out gets less stressful, and those two-week plateaus start making sense. The information is the shortcut.
+
+---
 
 *Photo: [Towfiqu barbhuiya](https://www.pexels.com/@towfiqu-barbhuiya-3440682) via Pexels*

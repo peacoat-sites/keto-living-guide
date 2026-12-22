@@ -90,6 +90,8 @@ The more important long-term question is adherence. And this is where keto loses
 | Low-glycemic index | 130g+, quality focus | 60-70% | Long-term maintenance, broad population |
 | Mediterranean | Variable, typically 150-250g | 65-75% | Cardiovascular outcomes, longevity data |
 
+As of July 2026, the research on ketogenic diets is genuinely more nuanced than either the enthusiasts or the critics tend to admit. The best version of keto is a real, carefully designed diet that works for specific people with specific goals. The worst version is a mythology about butter coffee curing everything. Most people are somewhere in between, trying to make good decisions with bad information. Hopefully this helps close that gap a little.
+
 ## Sources
 
 - Nutrients (2020): Meta-analysis of 41 ketogenic diet trials examining lipid panel changes across diverse populations.
@@ -99,10 +101,6 @@ The more important long-term question is adherence. And this is where keto loses
 - Virta Health longitudinal outcomes data (2018, updated through 2022): Real-world clinical outcomes for supervised ketogenic intervention in type 2 diabetic patients.
 
 ---
-
----
-
-As of July 2026, the research on ketogenic diets is genuinely more nuanced than either the enthusiasts or the critics tend to admit. The best version of keto is a real, carefully designed diet that works for specific people with specific goals. The worst version is a mythology about butter coffee curing everything. Most people are somewhere in between, trying to make good decisions with bad information. Hopefully this helps close that gap a little.
 
 *Photo: [Nadin Sh](https://www.pexels.com/@nadin-sh-78971847) via Pexels*
 

@@ -55,18 +55,6 @@ A common assumption is that feeling energized and losing weight means you're in 
 
 ## The Real Differences in Practice
 
-| Factor | Low Carb (50-130g net carbs/day) | Ketogenic (20-50g net carbs/day) |
-|---|---|---|
-| **Daily carb target** | 50-130g net | Under 50g net (often under 20g) |
-| **Fat intake** | Moderately high | Very high (typically 65-75% of calories) |
-| **Protein** | Flexible | Often moderate (excess protein can raise glucose) |
-| **Ketone production** | Unlikely or minimal | Primary fuel source when sustained |
-| **Food flexibility** | More (some fruit, legumes, dairy) | Less (very limited fruit, no legumes for most) |
-| **Adaptation period** | Shorter, milder | 2-6 weeks, often with "keto flu" |
-| **Requires tracking** | Often no | Yes, at least initially |
-| **Best studied for** | Weight loss, blood sugar management | Epilepsy, weight loss, type 2 diabetes management, some neurological conditions |
-| **Long-term sustainability** | Generally higher | Varies widely by person |
-
 Here's where it gets concrete.
 
 | Factor | Low Carb (50-130g net carbs/day) | Ketogenic (20-50g net carbs/day) |

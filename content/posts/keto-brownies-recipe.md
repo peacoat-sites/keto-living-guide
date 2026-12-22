@@ -113,14 +113,14 @@ Nut butter swirl: drop tablespoons of almond butter or peanut butter on top befo
 
 Check out [Lily's sugar-free chocolate chips](https://www.amazon.com) as a steady pantry staple since they're widely available and the most consistent in keto baking.
 
+One last thing: don't refrigerate them in a sealed container with other foods. Almond flour baked goods absorb odors faster than you'd expect. Airtight container, kept separate, and they hold well for five days or freeze for up to two months.
+
 ## Sources
 
 - [Accurso et al. (2008), Nutrition & Metabolism: Dietary carbohydrate restriction in type 2 diabetes mellitus and metabolic syndrome: time for a critical appraisal](https://doi.org/10.1186/1743-7075-5-9): Review of carbohydrate restriction in type 2 diabetes and metabolic syndrome.
 - [Westman et al. (2007), American Journal of Clinical Nutrition: Low-carbohydrate nutrition and metabolism](https://doi.org/10.1093/ajcn/86.2.276): Review of low-carbohydrate nutrition and its metabolic effects.
 
 ---
-
-One last thing: don't refrigerate them in a sealed container with other foods. Almond flour baked goods absorb odors faster than you'd expect. Airtight container, kept separate, and they hold well for five days or freeze for up to two months.
 
 *Photo: [Kawê Rodrigues](https://www.pexels.com/@kawerodriguess) via Pexels*
 

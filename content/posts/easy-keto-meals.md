@@ -145,11 +145,6 @@ If you're just starting out, understanding [how long it typically takes to enter
 
 ## Batch Cooking: Making Easy Meals Even Easier
 
-## Sources
-
-- [cottonbro studio](https://www.pexels.com/@cottonbro)
-
-
 One of the smartest moves in a keto kitchen is batch cooking once or twice a week. Spend 60 to 90 minutes on a Sunday afternoon and you'll have the building blocks for meals that take under 5 minutes to assemble on weeknights.
 
 Here's what to batch cook most efficiently:
@@ -164,10 +159,12 @@ Here's what to batch cook most efficiently:
 
 Good meal prep containers make a real difference here. Look for glass containers with locking lids on Amazon (affiliate link), which stack cleanly and go straight from fridge to microwave. The investment is small and the weekly payoff in reduced cooking stress is significant.
 
-Batch cooking also works hand-in-hand with understanding [what to expect in terms of keto weight loss](/how-fast-keto-weight-loss/). When your meals are prepped and consistent, your results tend to be more consistent too.
+Batch cooking also works hand-in-hand with understanding [what to expect in terms of keto weight loss](/keto-diet-long-term-effects/). When your meals are prepped and consistent, your results tend to be more consistent too.
 
 ---
 
 Easy keto meals aren't about complicated recipes or expensive specialty products. They're about learning a small set of reliable building blocks, keeping your pantry and fridge stocked intelligently, and trusting that simple is often better. Once you have a rotation of 8 to 10 meals you genuinely enjoy, the whole thing stops feeling like a restrictive diet and starts feeling like just the way you eat. That's exactly where you want to be.
+
+---
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*

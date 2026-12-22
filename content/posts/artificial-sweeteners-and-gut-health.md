@@ -80,7 +80,7 @@ Also, the glucose-response concern is the one that bites keto folks hardest. If 
 Don't overhaul everything at once. Elimination only works if you change one variable.
 
 {{< ib "steps" >}}
-1. **Baseline for a week.** Note your current sweetener intake: diet soda, drops, packets, bars, [protein powders](/keto-protein-powder/). Check labels, because sweeteners hide in flavored waters, supplements, and sugar-free syrups.
+1. **Baseline for a week.** Note your current sweetener intake: diet soda, drops, packets, bars, [protein powders](/keto-macro-calculator/). Check labels, because sweeteners hide in flavored waters, supplements, and sugar-free syrups.
 2. **Cut to near zero for 1 to 2 weeks.** Keep everything else the same. Track bloating, stool consistency, and (if you measure) fasting glucose.
 3. **Reintroduce one sweetener.** Use a normal amount for several days. Add a second only after you've judged the first.
 4. **Judge by your own data.** Symptoms returning within hours points to a polyol. Subtler or slower changes, like cravings or glucose readings, are harder to attribute and may need longer.

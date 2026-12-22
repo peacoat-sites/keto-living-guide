@@ -118,10 +118,6 @@ Here's where keto gets specific to women, and where generic advice breaks down.
 
 ## What a Realistic Keto Week Looks Like for a Woman Over 40
 
-## Sources
-
-- [Pavel Danilyuk](https://www.pexels.com/@pavel-danilyuk)
-
 This is a template, not gospel. It shows eating keto doesn't mean subsisting on bacon:
 
 | Day | Breakfast | Lunch | Dinner | Snack |
@@ -135,5 +131,7 @@ This is a template, not gospel. It shows eating keto doesn't mean subsisting on 
 ---
 
 Keto isn't a miracle. But it does align unusually well with how your body actually works after 40. It tackles insulin resistance directly. It provides stable fuel for a brain adjusting to shifting estrogen. It can ease inflammation that's been quietly building for years. Start with the setup above, test your ketones, keep protein high, and commit to 90 days before deciding either way. Your 40s can be the decade you feel best in your body. This might be the tool that gets you there.
+
+---
 
 *Photo: [Pavel Danilyuk](https://www.pexels.com/@pavel-danilyuk) via Pexels*

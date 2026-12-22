@@ -114,7 +114,7 @@ If you want a ready list organized by aisle, the [keto grocery list](/keto-groce
 ## Sources
 
 - [USDA FoodData Central](https://fdc.nal.usda.gov/): searchable nutrient data for canned vegetables, including carbohydrate and fiber values.
-- [U.S. Food and Drug Administration, Nutrition Facts Label guidance](https://www.fda.gov/food/nutrition-facts-label): how to read serving sizes, total carbohydrates, and sodium.
+- [U.S. Food and Drug Administration, Nutrition Facts Label guidance](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label): how to read serving sizes, total carbohydrates, and sodium.
 - [American Heart Association](https://www.heart.org/): guidance on sodium intake and canned foods.
 - [National Kidney Foundation](https://www.kidney.org/): potassium and sodium guidance for people with kidney disease.
 

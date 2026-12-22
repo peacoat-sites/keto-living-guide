@@ -24,7 +24,7 @@ The study was led by Zhaoyue Zhang, a postdoctoral fellow in the Friedman lab at
 
 ## What the researchers actually did
 
-After four weeks on a ketogenic diet with just 5 percent of calories from protein, C57Bl/6J mice ate roughly 40 percent less food and lost weight. Mice on a [keto diet](/what-is-keto-diet/) with 10 percent protein behaved differently: they ate more and gained weight. Same strict carb restriction, opposite outcomes, which is the point. If ketosis alone were driving appetite loss, both groups should have looked similar.
+After four weeks on a ketogenic diet with just 5 percent of calories from protein, C57Bl/6J mice ate roughly 40 percent less food and lost weight. Mice on a [keto diet](/) with 10 percent protein behaved differently: they ate more and gained weight. Same strict carb restriction, opposite outcomes, which is the point. If ketosis alone were driving appetite loss, both groups should have looked similar.
 
 | Diet (ketogenic, 4 weeks) | Protein share | Food intake | Body weight |
 | --- | --- | --- | --- |

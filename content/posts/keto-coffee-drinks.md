@@ -93,10 +93,6 @@ Honest take: most RTD keto coffees are overpriced. Making a cold brew at home an
 
 ### FAQ
 
-## Sources
-
-- [Picas Joe](https://www.pexels.com/@picasjoe)
-
 **Question?**
 Still need to be added by client.
 

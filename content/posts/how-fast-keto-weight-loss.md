@@ -109,10 +109,6 @@ Getting electrolytes right doesn't just stop the symptoms. It actually supports 
 
 ## Step-by-Step: How to Troubleshoot a Keto Weight Loss Stall
 
-## Sources
-
-- [www.kaboompics.com](https://www.pexels.com/@karola-g)
-
 Stalled for more than three to four weeks? Something needs to change. Here's how to work through it systematically.
 
 **Step 1: Recount your carbs.** Fire up a tracking app like Cronometer or Carb Manager and log everything you've eaten for three days. Look for hidden carbs in sauces, dressings, nut butters, and dairy. Many people are eating 40-60g net carbs without realizing it and can't figure out why ketosis isn't happening.
@@ -130,5 +126,7 @@ Stalled for more than three to four weeks? Something needs to change. Here's how
 ---
 
 Keto weight loss isn't magic, and it isn't a scam either. It's a real physiological approach with a distinct mechanism, real advantages for appetite control, and some genuine learning curves around electrolytes, hidden carbs, and realistic expectations. If you came here discouraged because the scale stopped moving, know that a plateau at week four isn't failure. Adjust one variable, give it time, and keep your protein up. The people who get lasting results on keto are almost never the ones who lost the fastest. They're the ones who figured out how to make it work with their actual life.
+
+---
 
 *Photo: [www.kaboompics.com](https://www.pexels.com/@karola-g) via Pexels*

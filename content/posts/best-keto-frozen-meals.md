@@ -19,7 +19,7 @@ faqs:
  - q: "Are Atkins frozen meals actually keto?"
    a: "Most of them, yes. Atkins has more accountability around their carb counts than generic 'keto-friendly' brands because it's core to their company identity. Individual meals vary, so still check the label, but their products are generally reliable in the 4 to 10g net carb range."
  - q: "Can you lose weight eating keto frozen meals every day?"
-   a: "You can, but the research here is mixed on whether the dietary quality of heavily processed frozen meals affects outcomes beyond the macros themselves. Practically, clients who rely entirely on frozen meals often hit a wall with satisfaction and variety within a few weeks. Using them 3 to 4 times per week alongside real food cooking seems to be the sustainable middle ground for most people."
+   a: "You can, but the research here is mixed on whether the dietary quality of heavily processed frozen meals affects outcomes beyond the macros themselves. In practice, eating only frozen meals gets repetitive. Using a few each week alongside home cooking is easier to keep up."
  - q: "Is Factor worth the cost for keto?"
    a: "If you're comparing it to buying ingredients and cooking every night, probably not on a pure cost basis. If you're comparing it to eating out or ordering delivery regularly, it can actually be cheaper and significantly better for your macros. The meal quality is genuinely higher than shelf-stable frozen options."
  - q: "Why do so many frozen meals say 'keto-friendly' but have high carbs?"

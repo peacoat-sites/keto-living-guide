@@ -77,12 +77,6 @@ If you're not seeing results and your carbs are genuinely low, cutting diet soda
 
 ## Keto-Friendly Drinks Worth Knowing About
 
-## Sources
-
-- [This one from LMNT](https://amzn.to/3example)
-- [MCT oil like this one from Sports Research](https://amzn.to/3example)
-- [Dovinda Rd](https://www.pexels.com/@dovinda-rd-993674313)
-
 Beyond the basics:
 
 **Bone broth:** Around 1 to 2 grams of carbs per cup, high in sodium and collagen. Excellent for electrolytes, especially in the first few weeks. Warm and savory, it's useful for people who struggle with late-night snack cravings.
@@ -94,6 +88,13 @@ Beyond the basics:
 **Kombucha:** This surprises people. Traditional kombucha can have 6 to 8 grams of carbs per bottle. Some brands have introduced lower-sugar options around 2 to 4 grams. Possible in small amounts if you're not strict, but track it carefully.
 
 Once you have a short mental list of go-to drinks, ordering at a coffee shop, shopping at a gas station, or unwinding becomes less stressful. You're not white-knuckling through restriction. You're making informed choices. That's a different feeling entirely, and it's one that tends to stick.
+
+## Sources
+
+- [This one from LMNT](https://amzn.to/3example)
+- [MCT oil like this one from Sports Research](https://amzn.to/3example)
+
+---
 
 *Photo: [Dovinda Rd](https://www.pexels.com/@dovinda-rd-993674313) via Pexels*
 

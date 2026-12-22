@@ -66,7 +66,7 @@ Roasted seaweed, pumpkin seeds, and sunflower seeds fill in the gaps. Seeds are 
 
 ## Jerky, meat sticks, and the sugar trap
 
-Jerky is where labels matter most. Plain [beef jerky](/keto-beef-jerky/) or meat sticks can be 1-3 g carbs per serving. Teriyaki, sweet and spicy, and honey barbecue versions can reach 6-10 g of sugar per serving, and a serving is often just an ounce or so. That's a lot of sugar for a snack that looks like pure protein.
+Jerky is where labels matter most. Plain [beef jerky](/keto-food-database/) or meat sticks can be 1-3 g carbs per serving. Teriyaki, sweet and spicy, and honey barbecue versions can reach 6-10 g of sugar per serving, and a serving is often just an ounce or so. That's a lot of sugar for a snack that looks like pure protein.
 
 Decision rule: flip the bag and find "Total Sugars" and "Added Sugars." If added sugars are above 2 g per serving, leave it. Also check sodium. Jerky is salty, and if you're eating it daily alongside cheese and cured meats, it adds up quickly.
 
@@ -93,7 +93,7 @@ Not everyone needs the same snacks. If you take insulin or medications that lowe
 ## Sources
 
 - [USDA FoodData Central](https://fdc.nal.usda.gov): searchable nutrient database for nuts, cheeses, eggs, and meats.
-- [FDA, Nutrition Facts Label guide](https://www.fda.gov/food/nutrition-facts-label): how serving sizes, total carbohydrate, and added sugars are listed.
+- [FDA, Nutrition Facts Label guide](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label): how serving sizes, total carbohydrate, and added sugars are listed.
 - [Academy of Nutrition and Dietetics (eatright.org)](https://www.eatright.org): guidance on low-carb eating and finding a registered dietitian.
 - [American Diabetes Association](https://diabetes.org): information on carbohydrate intake and blood sugar management.
 

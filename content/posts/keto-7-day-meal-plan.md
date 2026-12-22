@@ -97,7 +97,7 @@ This targets roughly 1,600-1,800 calories per day with net carbs under 25 grams.
 - Dinner: Roast chicken thighs with sautéed garlic spinach and half an avocado
 - Snack: Deviled eggs (2 halves), a few olives
 
-For more options beyond this week, our [keto chicken recipes](/keto-chicken-recipes/) collection has dozens of ways to keep things interesting without going over your carb limit.
+For more options beyond this week, our [keto chicken recipes](/) collection has dozens of ways to keep things interesting without going over your carb limit.
 
 ---
 
@@ -167,7 +167,7 @@ Weight loss and maintenance look different on keto, and so does this meal plan d
 
 **For weight loss:** Keep portions controlled, especially with nuts, cheese, and fat bombs. These are keto-friendly but calorie-dense. Eating 400 calories of macadamia nuts thinking they're "free" because they're low-carb is how most people get stuck. Aim for a 300-500 calorie deficit below your maintenance level.
 
-**For metabolic health or insulin resistance:** The carb limit matters more than calories. Keep net carbs consistently under 20 grams and avoid anything spiking blood sugar, including most artificial sweeteners. Our [article on keto and insulin resistance](/keto-and-insulin-resistance/) goes much deeper.
+**For metabolic health or insulin resistance:** The carb limit matters more than calories. Keep net carbs consistently under 20 grams and avoid anything spiking blood sugar, including most artificial sweeteners. Our [article on keto and insulin resistance](/keto-diet-long-term-effects/) goes much deeper.
 
 **For high activity levels:** You'll likely need more protein and more total calories. Add an extra serving of protein at dinner or include a post-workout shake with whey protein isolate (check the carb count).
 

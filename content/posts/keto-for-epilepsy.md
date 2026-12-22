@@ -95,6 +95,8 @@ Scenario: Adult, 34 years old, GLUT1 deficiency misdiagnosed for years as genera
 
 <div class="stat-chart"><div class="sc-title">50%+ seizure reduction rates by diet type</div><div class="sc-row"><span class="sc-label">Classical 4:1 (children)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">54%</span></div><div class="sc-row"><span class="sc-label">Classical 3:1 (children)</span><span class="sc-track"><span class="sc-bar" style="width:89%"></span></span><span class="sc-val">48%</span></div><div class="sc-row"><span class="sc-label">Modified Atkins (adults)</span><span class="sc-track"><span class="sc-bar" style="width:80%"></span></span><span class="sc-val">43%</span></div><div class="sc-row"><span class="sc-label">LGIT</span><span class="sc-track"><span class="sc-bar" style="width:78%"></span></span><span class="sc-val">42%</span></div><div class="sc-row"><span class="sc-label">MCT Diet</span><span class="sc-track"><span class="sc-bar" style="width:93%"></span></span><span class="sc-val">50%</span></div><div class="sc-src">Source: Pooled data from Cochrane 2020 review and Lancet Neurology 2008 MAD trial</div></div>
 
+If there's one thing I want you to take away from all of this, it's that the ketogenic diet for epilepsy is a legitimate medical therapy backed by serious clinical evidence, and it deserves to be discussed with your neurology team early, not as a last resort, but as a real option worth weighing. It's not easy. It's not right for everyone. But for the families and patients it does help, sometimes dramatically so, it's the kind of thing that changes lives in ways no pill has managed to.
+
 ## Sources
 
 - Kossoff EH, et al. "Optimal clinical management of children receiving dietary therapies for epilepsy: Updated recommendations of the International Ketogenic Diet Study Group." *Epilepsia Open*, 2018.
@@ -104,10 +106,6 @@ Scenario: Adult, 34 years old, GLUT1 deficiency misdiagnosed for years as genera
 - Neal EG, et al. "The ketogenic diet for the treatment of childhood epilepsy: a randomised controlled trial." *The Lancet Neurology*, 2008.
 
 ---
-
----
-
-If there's one thing I want you to take away from all of this, it's that the ketogenic diet for epilepsy is a legitimate medical therapy backed by serious clinical evidence, and it deserves to be discussed with your neurology team early, not as a last resort, but as a real option worth weighing. It's not easy. It's not right for everyone. But for the families and patients it does help, sometimes dramatically so, it's the kind of thing that changes lives in ways no pill has managed to.
 
 *Photo: [Gustavo Fring](https://www.pexels.com/@gustavo-fring) via Pexels*
 

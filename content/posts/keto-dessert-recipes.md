@@ -78,15 +78,6 @@ A peanut butter chocolate version: mix 1/2 cup of natural peanut butter, 4 oz so
 
 ## A Comparison of Keto Sweeteners for Baking
 
-| Sweetener | Net Carbs | Sweetness vs Sugar | Best Used For | Watch Out For |
-|---|---|---|---|---|
-| Erythritol | 0g | 70% | Cookies, crusts | Cooling sensation, crystallizes |
-| Allulose | 0g | 70% | Caramel, brownies, cookies | Slight browning at high heat |
-| Monk Fruit | 0g | 150-200% | Drinks, frostings | Can be bitter in large amounts |
-| Swerve (blend) | 0g | 100% | Most baking | Similar to erythritol |
-| Stevia | 0g | 200-300% | Drinks, light baking | Very bitter at high amounts |
-| Xylitol | 0g net (but 2.4 cal/g) | 100% | Most baking | Toxic to dogs, GI issues |
-
 Pick the wrong sweetener and you'll ruin the recipe. Here's what actually matters:
 
 | Sweetener | Net Carbs | Sweetness vs Sugar | Best Used For | Watch Out For |

@@ -71,12 +71,7 @@ What I'd skip: using them as a daily supplement with no specific purpose, buying
 
 ## A Note on Quality and Cost
 
-## Sources
-
-- [www.kaboompics.com](https://www.pexels.com/@karola-g)
-- Actually Shows
-
-The supplement space here is messy. A lot of BHB salt products contain more [sodium than the label emphasizes](/magnesium-on-keto/), which matters if you're already getting plenty from food. Some products use cheap blends where the BHB content per serving is lower than it looks. And the GI distress from higher doses of BHB salts is real. Working up to full servings gradually can help reduce GI distress, though some people don't tolerate BHB salts well regardless.
+The supplement space here is messy. A lot of BHB salt products contain more [sodium than the label emphasizes](/), which matters if you're already getting plenty from food. Some products use cheap blends where the BHB content per serving is lower than it looks. And the GI distress from higher doses of BHB salts is real. Working up to full servings gradually can help reduce GI distress, though some people don't tolerate BHB salts well regardless.
 
 Ketone esters, if you want to explore them, HVMN currently makes one of the more accessible versions at around $3 to $4 per serving in bulk. It's still expensive for regular use, but the dose-response is more reliable than salts.
 
@@ -84,9 +79,13 @@ If you're going to try BHB salts, start with a half serving. Drink plenty of wat
 
 ---
 
----
-
 None of this means exogenous ketones are worthless. They're just a specific tool with a specific, narrower set of uses than the marketing suggests. If you go in with clear expectations, they might be worth keeping around. If you're hoping they'll replace the hard work of actually adapting to a low-carb diet, they'll disappoint you.
+
+## Sources
+
+- Actually Shows
+
+---
 
 *Photo: [www.kaboompics.com](https://www.pexels.com/@karola-g) via Pexels*
 

@@ -76,10 +76,6 @@ Here's what works:
 
 ## What about "dirty keto" and planned flexibility?
 
-## Sources
-
-- [taha balta](https://www.pexels.com/@taha-balta-3031128)
-
 Some people do loose low-carb without obsessing over exact macros. A moderate meal hitting 60-80 grams of carbs is less disruptive for them than for someone tracking strictly.
 
 If your goal is general metabolic health and gradual weight loss rather than therapeutic ketosis, that flexibility might work fine. For many people, aiming for "low carb most of the time" lands them in a better, more sustainable place than chasing perfect ketone numbers daily.
@@ -93,5 +89,7 @@ The most useful thing I can tell you about cheat days on keto: the people who su
 Make the plan. Eat the cake if you want it. Then come right back.
 
 *(This article is for general informational purposes. If you're using a ketogenic diet to manage a medical condition, please work with your healthcare provider before making changes to your approach. This site may earn a commission on qualifying Amazon purchases.)*
+
+---
 
 *Photo: [taha balta](https://www.pexels.com/@taha-balta-3031128) via Pexels*

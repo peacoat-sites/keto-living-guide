@@ -118,10 +118,6 @@ If your primary goal is fat loss and you're not a high-level athlete, standard k
 
 ## Adding Movement to Accelerate Your Results
 
-## Sources
-
-- [Annushka Ahuja](https://www.pexels.com/@annushka-ahuja)
-
 Keto works solo. But pair it with the right movement and everything accelerates.
 
 Resistance training is the highest-value exercise to combine with keto for weight loss. Building or maintaining muscle keeps your resting metabolic rate higher, so you burn more calories at rest. A 2019 *Journal of Strength and Conditioning Research* study found that subjects in ketosis maintained muscle during resistance training while losing significantly more fat than controls.
@@ -133,5 +129,7 @@ One practical note: your first two to four weeks combining keto with intense exe
 ---
 
 Keto isn't perfect, and it's not right for everyone. But for people who've struggled with hunger-driven dieting, chronic insulin spikes, or stubborn plateaus, it offers a genuinely different metabolic approach backed by real research. Start with the basics: drop carbs hard, eat real food, fix your electrolytes, give your body at least a month to adapt. The results possible in 8 to 12 weeks can be pretty remarkable when you execute it well.
+
+---
 
 *Photo: [Annushka Ahuja](https://www.pexels.com/@annushka-ahuja) via Pexels*

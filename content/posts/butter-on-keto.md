@@ -68,10 +68,6 @@ A [kitchen scale](https://www.amazon.com/s?k=kitchen+scale+grams&tag=contentport
 
 ### FAQ
 
-## Sources
-
-- [Felicity Tai](https://www.pexels.com/@felicity-tai)
-
 #### Is butter actually a good fat source for keto, or just a neutral one?
 
 It's genuinely good. High in saturated and monounsaturated fat, essentially zero carbs, and a reasonable source of fat-soluble vitamins. It's not as nutritionally dense as fatty fish or avocado, but as a cooking fat and flavor base it earns its place.
@@ -91,6 +87,8 @@ Ghee has a higher fat percentage, no milk solids, and a higher smoke point. For 
 #### Should I add butter to my coffee?
 
 Only if it's replacing a meal. Bulletproof-style coffee works well as a fat-based breakfast for people with low morning appetite. Adding it on top of a meal you're already eating just piles on calories without any specific metabolic benefit.
+
+---
 
 *Photo: [Felicity Tai](https://www.pexels.com/@felicity-tai) via Pexels*
 

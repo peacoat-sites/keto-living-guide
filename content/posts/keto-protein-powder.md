@@ -74,10 +74,6 @@ The MCT oil powder addition is worth knowing about. Some keto protein powders in
 
 ## Timing and Practical Use
 
-## Sources
-
-- [Towfiqu barbhuiya](https://www.pexels.com/@towfiqu-barbhuiya-3440682)
-
 Post-workout is the obvious window, and for good reason. Muscle protein synthesis is elevated after resistance training and dietary protein takes advantage of that. But the "anabolic window" research has gotten less dramatic over the years. If you miss the 30-minute post-workout window, the world doesn't end.
 
 A common misuse of protein powder is relying on it as a meal replacement while already in a low-calorie deficit. A 130-calorie protein shake is not a meal. Eating twice a day with one being only a shake risks under-eating fat and calories overall, which typically leads to fatigue and cravings by week three. Use shakes to supplement whole food meals, not replace them.
@@ -85,6 +81,8 @@ A common misuse of protein powder is relying on it as a meal replacement while a
 ---
 
 A quality protein powder genuinely earns its place in a keto diet when you choose it carefully and use it as the tool it is. Read the full label, not just the front panel. Know what protein type fits your digestion and goals. Stop paying a premium for "keto" branding on products that are just standard low-carb whey with extra marketing copy.
+
+---
 
 *Photo: [Towfiqu barbhuiya](https://www.pexels.com/@towfiqu-barbhuiya-3440682) via Pexels*
 

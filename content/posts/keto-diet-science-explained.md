@@ -82,8 +82,6 @@ Where people genuinely waste money is on keto specialty products. Exogenous keto
 
 ---
 
----
-
 The science here is genuinely interesting, and the diet works for a lot of people. But it works because of specific mechanisms that have limits and trade-offs, not because someone cracked a secret code that the nutrition establishment is hiding. Understanding the actual biology, including where it's messy and uncertain, is what lets you use it intelligently rather than just hoping for the best.
 
 *Photo: [Nadin Sh](https://www.pexels.com/@nadin-sh-78971847) via Pexels*
