@@ -56,7 +56,7 @@ Practically, it's a nudge against extreme versions of any diet. Protein is a nut
 
 ## Questions worth bringing to a clinician
 
-Anyone with existing liver conditions, diabetes medications, or a history of disordered eating should talk with a physician or registered dietitian before making major diet changes. Reasonable things to ask about include whether liver enzymes should be checked [before and after](/keto-before-and-after/) starting, how to monitor muscle mass or strength, and what protein range makes sense for your age and health. Human trials, not mouse studies, are what should settle the details, and this one doesn't claim to.
+Anyone with existing liver conditions, diabetes medications, or a history of disordered eating should talk with a physician or registered dietitian before making major diet changes. Reasonable things to ask about include whether liver enzymes should be checked before and after starting, how to monitor muscle mass or strength, and what protein range makes sense for your age and health. Human trials, not mouse studies, are what should settle the details, and this one doesn't claim to.
 
 The takeaway is modest but useful. A diet can move the numbers you're watching for reasons that aren't healthy, and in mice, a very low-protein keto diet seems to have done just that. Until human data say otherwise, treat unusually low appetite and fast weight loss as questions to investigate, not victories to bank.
 

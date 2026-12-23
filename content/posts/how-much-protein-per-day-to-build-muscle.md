@@ -80,7 +80,7 @@ Total daily intake matters most. Distribution is a secondary lever, but a sensib
 
 Roughly 0.3 to 0.4 g/kg per meal (about 25 to 40 g for most people) across three to five meals is a practical pattern. Meals with 20 to 40 g of high-quality protein appear to maximize the muscle-building response in younger adults, though the idea of a hard "absorption cap" per meal is a myth. Your body digests what you eat; it just may not build proportionally more muscle from a huge single serving.
 
-The "anabolic window" is mostly folklore. If you eat protein within a few hours [before or after](/keto-before-and-after/) training, you're fine. Panicking over a 30-minute shake deadline isn't worthwhile.
+The "anabolic window" is mostly folklore. If you eat protein within a few hours before or after training, you're fine. Panicking over a 30-minute shake deadline isn't worthwhile.
 
 A simple order of operations:
 
