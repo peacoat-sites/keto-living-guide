@@ -89,11 +89,11 @@ The people who suffer longest usually share one pattern: they don't address elec
 
 This is what actually works. Not willpower. Electrolytes.
 
-**Step 1: Sodium first.** Aim for 3,000-5,000mg daily during adaptation. This is way more than standard recommendations, and it's right here because your kidneys are actively dumping it. Salting food aggressively won't cut it for most people. Adding 1-2 cups of bone broth daily is one of the easiest ways to hit this target. Some people use electrolyte supplements like [LMNT](https://amzn.to/placeholder) or similar sodium-forward options. (The site may earn a commission on purchases made through links.)
+**Step 1: Sodium first.** Aim for 3,000-5,000mg daily during adaptation. This is way more than standard recommendations, and it's right here because your kidneys are actively dumping it. Salting food aggressively won't cut it for most people. Adding 1-2 cups of bone broth daily is one of the easiest ways to hit this target. Some people use electrolyte supplements like LMNT or similar sodium-forward options.
 
 **Step 2: Potassium.** Target 2,000-3,500mg from food: avocado (roughly 700mg per fruit), leafy greens, salmon, mushrooms. Potassium supplements require caution since high doses can affect heart rhythm. Get it from food where you can.
 
-**Step 3: Magnesium.** Most people don't get enough even before keto, and the deficit deepens with fluid loss. Start with 200-400mg of magnesium glycinate or malate at night. This form absorbs better and causes less GI disruption than magnesium oxide. Magnesium glycinate also helps sleep, which keto can initially wreck. [Doctor's Best High Absorption Magnesium](https://amzn.to/placeholder) is well-formulated. (The site may earn a commission.)
+**Step 3: Magnesium.** Most people don't get enough even before keto, and the deficit deepens with fluid loss. Start with 200-400mg of magnesium glycinate or malate at night. This form absorbs better and causes less GI disruption than magnesium oxide. Magnesium glycinate also helps sleep, which keto can initially wreck. Doctor's Best High Absorption Magnesium is well-formulated.
 
 **Step 4: Hydrate, but don't overdo plain water.** Drinking plain water when you're already depleted can dilute sodium further. Drink to thirst and make sure electrolytes are in the mix.
 
@@ -154,11 +154,6 @@ Anyone with a history of disordered eating should think carefully about any high
 ---
 
 The transition into ketosis is one of the harder parts. People who quit during week one usually do it because nobody told them what was actually happening or what to do. You're not failing. You're in a specific, temporary, and largely addressable metabolic shift. Take electrolytes seriously, keep food intake adequate, and give yourself the 10-14 days this change honestly takes. Most people who get through it say the other side is worth it.
-
-## Sources
-
-- [LMNT](https://amzn.to/placeholder)
-- [Doctor's Best High Absorption Magnesium](https://amzn.to/placeholder)
 
 ## Further reading
 
