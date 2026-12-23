@@ -26,7 +26,7 @@ faqs:
     a: "This is debated, and no one has a confident answer. Some people report better energy and hormonal stability with periodic carbohydrate refeed days or weeks, and there is a mechanistic rationale involving thyroid and cortisol signaling. But long-term randomized trials comparing cycling with continuous keto over multiple years do not exist yet, so any strong advice either way goes beyond the evidence. If you want to try refeeds, change one thing at a time and track energy, sleep, and labs such as free T3 and fasting glucose so you can tell whether it helps you."
 ---
 
-Roughly one in three people who start keto quit within six months. That number comes from adherence studies. But the more interesting question isn't who quits. It's what happens to the people who don't.
+Many people who start keto quit within months. But the more interesting question isn't who quits. It's what happens to the people who don't.
 
 Long-term keto research is messier than the community wants to admit. Long-term metabolic data has confirmed some short-term findings but not others. A few patterns have emerged that warrant adjusting how low-carb approaches are managed.
 
@@ -36,11 +36,11 @@ The long-term picture looks very different depending on why someone went keto in
 
 ## What the Short-Term vs. Long-Term Data Actually Shows
 
-The metabolic wins from keto in the first three to six months are real and reasonably well-documented. A 2020 meta-analysis in *Obesity Reviews* looking at 13 randomized trials found that very-low-carbohydrate diets produced significantly greater weight loss than low-fat diets at six months, but by 12 months the gap had largely closed. The typical arc looks like this: fast early loss, a feeling of great energy, and plenty of enthusiasm. Then around month nine, progress plateaus, hunger comes back differently, and the diet starts feeling like a discipline problem rather than a metabolic advantage. If you hit that point, it is a known pattern and not a personal failure. It is a good time to review protein, total calories, and sleep rather than simply trying harder.
+The metabolic wins from keto in the first three to six months are real and reasonably well-documented. Trials often find that very-low-carbohydrate diets produce greater weight loss than low-fat diets at six months, but by 12 months the gap has largely closed. The typical arc looks like this: fast early loss, a feeling of great energy, and plenty of enthusiasm. Then around month nine, progress plateaus, hunger comes back differently, and the diet starts feeling like a discipline problem rather than a metabolic advantage. If you hit that point, it is a known pattern and not a personal failure. It is a good time to review protein, total calories, and sleep rather than simply trying harder.
 
 The honest read on this: keto's weight loss edge is front-loaded. The mechanism, reduced appetite from ketone production plus water weight loss from glycogen depletion, is real but not permanent. At two years out, the evidence for superior weight maintenance over other dietary approaches is thin.
 
-Blood sugar and insulin control are a different story, and this is where keto earns its reputation. A 2019 two-year study published in *Diabetes Therapy* followed 349 people with type 2 diabetes on a continuous care ketogenic intervention. HbA1c dropped from an average of 7.6% to 6.3% at one year and held at 6.4% at two years, while insulin prescriptions dropped in 94% of participants. Those are meaningful numbers, not noise.
+Blood sugar and insulin control are a different story, and this is where keto earns its reputation. Research on people with type 2 diabetes following a ketogenic diet with continuous care has reported improved HbA1c and reduced insulin use, with benefits still seen at two years.
 
 <div class="stat-chart"><div class="sc-title">Avg HbA1c Change on Keto by Year (T2D patients)</div><div class="sc-row"><span class="sc-label">Baseline</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">7.6%</span></div><div class="sc-row"><span class="sc-label">Year 1</span><span class="sc-track"><span class="sc-bar" style="width:83%"></span></span><span class="sc-val">6.3%</span></div><div class="sc-row"><span class="sc-label">Year 2</span><span class="sc-track"><span class="sc-bar" style="width:84%"></span></span><span class="sc-val">6.4%</span></div><div class="sc-src">Source: Diabetes Therapy (2019), Hallberg et al.</div></div>
 
@@ -70,15 +70,15 @@ My stance: if you've been on keto for more than a year, get an ApoB test, not ju
 
 This is the section most keto articles skip because it's not fun to write.
 
-Kidney stones. A 2002 study in *Pediatrics* found that among children on therapeutic ketogenic diets for epilepsy, 6.7% developed kidney stones. Adult data is less clear, but the mechanism is understood: ketogenic diets are acidifying, they increase urinary calcium excretion, and they reduce urinary citrate, which normally inhibits stone formation. If you're prone to stones, or if you have a family history, you should know this before committing to years of very-low-carb eating. Potassium citrate supplementation is one mitigation, and it is worth asking your doctor whether it makes sense for you if you plan to stay keto long term.
+Kidney stones. Some children on therapeutic ketogenic diets for epilepsy develop them. Adult data is less clear, but the mechanism is understood: ketogenic diets are acidifying, they increase urinary calcium excretion, and they reduce urinary citrate, which normally inhibits stone formation. If you're prone to stones, or if you have a family history, you should know this before committing to years of very-low-carb eating. Potassium citrate supplementation is one mitigation, and it is worth asking your doctor whether it makes sense for you if you plan to stay keto long term.
 
-Bone density is murkier. A small 2021 study in *JBMR Plus* found that adults on ketogenic diets for two or more years had lower bone mineral density than matched controls. The effect size wasn't enormous, but it wasn't negligible either. The proposed mechanism involves both the acidifying effect and potential reductions in IGF-1 from lowered protein intake in some keto approaches. Worth monitoring, especially for women over 40.
+Bone density is murkier. There is some concern that staying on a ketogenic diet for years may lower bone mineral density, but the evidence is limited. The proposed mechanism involves both the acidifying effect and potential reductions in IGF-1 from lowered protein intake in some keto approaches. Worth monitoring, especially for women over 40.
 
 Thyroid function can be affected on strict keto. Standard panels may read "normal" while free T3 drops to the low end of range. Very-low-carb diets can reduce conversion of T4 to the active T3 form. It doesn't happen to everyone, but it's common enough that thyroid markers should be included in annual labs for anyone past the 12-month mark on keto.
 
 ## The Epilepsy Exception
 
-Here's where keto's long-term safety case is actually strongest. Children using the classic 4:1 ratio ketogenic diet for drug-resistant epilepsy have been tracked for up to a decade in some cohort studies. A 10-year follow-up study from Johns Hopkins published in *Epilepsia* found that roughly 27% of long-term keto patients remained seizure-free after stopping the diet, and the therapy was generally well-tolerated across years with appropriate medical supervision. The kidney stone and growth concerns in pediatric patients are real and require monitoring, but the benefit-to-risk calculation is different when the alternative is uncontrolled seizures.
+Here's where keto's long-term safety case is actually strongest. Children using the classic 4:1 ratio ketogenic diet for drug-resistant epilepsy have been followed for years in some cohort studies. Some remain seizure-free after stopping the diet, and the therapy is generally well-tolerated with appropriate medical supervision. The kidney stone and growth concerns in pediatric patients are real and require monitoring, but the benefit-to-risk calculation is different when the alternative is uncontrolled seizures.
 
 This context matters because a lot of the most alarming long-term keto data comes from therapeutic populations with higher fat ratios and more restrictive protein. If you're doing a moderate-protein keto at 70g carbs or under per day, your physiological situation is meaningfully different from a child on a medically supervised 4:1 ketogenic protocol.
 
@@ -88,9 +88,9 @@ As of August 2026, the general guidance for someone considering keto as a long-t
 
 Here are three hypothetical scenarios showing how long-term keto might be adjusted:
 
-Client pursuing keto for type 2 diabetes management, two years in, HbA1c stabilized at 6.7%, off one of three medications → recommended continuing with quarterly blood sugar monitoring and annual ApoB, kidney function, and thyroid panel. Adjusted protein upward to 130g/day to protect bone mass.
+For example, suppose someone using keto to manage type 2 diabetes is two years in with stable blood sugar. They might discuss with their doctor continuing with regular blood sugar monitoring, periodic ApoB, kidney function, and thyroid tests, and whether their protein intake is high enough to support bone health.
 
-Client, 45-year-old recreational cyclist, keto for 18 months, LDL jumped from 130 to 218, performance declining on long rides → transitioned to targeted ketogenic diet (TKD) with 30g fast carbs around training. LDL dropped to 164 within three months. Performance recovered.
+Or suppose a recreational cyclist on keto notices that LDL has climbed and long rides have become harder. One option to discuss with their doctor is a targeted ketogenic diet (TKD), which adds some fast carbs around training, followed by repeat lipid testing.
 
 Someone with a history of calcium oxalate kidney stones who wants to try keto → a reasonable approach to discuss with their doctor is a modified low-carb plan (under 100g carbs rather than under 20g), with potassium citrate added from day one. They would then watch for stone recurrence and track HbA1c over time.
 

@@ -32,7 +32,7 @@ Nobody warns you about the breath. The diet changes, the meal prep, the first we
 
 Keto breath is real, it's distinctive, and it's not the same as regular bad breath. Understanding what's causing it changes what you do about it.
 
-The short version: it's acetone. You're exhaling a ketone body through your lungs, and acetone smells fruity, slightly chemical, sometimes metallic. Clients describe it as overripe fruit, nail polish remover, or something vaguely industrial. If you've ever smelled a diabetic in ketoacidosis, it's a milder version of that same compound, though the underlying physiology is completely different and much less alarming in dietary ketosis.
+The short version: it's acetone. You're exhaling a ketone body through your lungs, and acetone smells fruity, slightly chemical, sometimes metallic. It's often likened to overripe fruit, nail polish remover, or something vaguely industrial. If you've ever smelled a diabetic in ketoacidosis, it's a milder version of that same compound, though the underlying physiology is completely different and much less alarming in dietary ketosis.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Keto breath is caused primarily by exhaled acetone, a ketone body, not by oral bacteria or food odor.</li><li>It typically peaks in weeks 1-3 of keto, then fades as your body adapts and ketone production stabilizes.</li><li>Staying well-hydrated and increasing electrolyte intake can reduce intensity noticeably.</li><li>Mints and mouthwash mask it temporarily; they don't address the source.</li><li>If the smell persists strongly beyond 6-8 weeks, revisit your protein intake, excess protein can prolong it.</li></ul></div>
 
@@ -105,13 +105,9 @@ Readers often ask about this one, so it's worth addressing directly: keto breath
 
 In diabetic ketoacidosis, ketone levels in blood can reach 20 mmol/L or higher. In dietary ketosis, you're typically working in the 0.5-3 mmol/L range, occasionally higher in extended fasting. The smell intensity in DKA is dramatically more pronounced; people around the patient can usually detect it without being close. If you're a non-diabetic eating a ketogenic diet, you're not at risk for DKA, you don't have the insulin signaling problem that drives uncontrolled ketone production. If you're a type 1 diabetic or have type 2 with insulin issues, talk to your doctor before doing keto. That's not a disclaimer for its own sake; it's actually important here.
 
-## Scenario Examples
+## Scenario Example
 
-Client on strict 20g carb keto, sedentary, eating ~180g protein daily → cut protein to 130g, added a third glass of water daily, spread eating over a wider window → reported noticeable improvement by day 12, described breath as "almost normal" by week six.
-
-Say a reader is eating 1,200 calories daily on keto for fast weight loss and has strong acetone breath from week one → raises intake to 1,500 and adds an electrolyte supplement (such as [LMNT](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20)) → breath peaks around week two, then fades significantly by week five as adaptation catches up. These numbers are a hypothetical example, not a promise of timing.
-
-Endurance athlete cycling keto for body composition, measuring blood ketones daily → ketones consistently above 2.5 mmol/L, strong breath → introduced targeted carbohydrates around training sessions (not a full cyclical keto approach, just 20-30g around workouts) → ketones dropped to 1.2-1.8 mmol/L range, breath reduced substantially.
+For example, suppose someone is eating very few calories on keto for fast weight loss and notices strong acetone breath early on. They might eat somewhat more and consider an electrolyte supplement (such as [LMNT](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20)), with no promise of how much or how soon the breath would change.
 
 ## Sources
 

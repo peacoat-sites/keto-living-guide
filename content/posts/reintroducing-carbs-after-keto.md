@@ -60,8 +60,6 @@ There are several ways to reintroduce carbs, but a graduated approach tends to p
 
 The goal isn't to stay at the lowest possible carb intake forever. It's to find your personal threshold where you feel well, maintain your results, and aren't constantly white-knuckling through social dinners.
 
-A concrete example of how this plays out: A client, let's call her Mara, had been strict keto for seven months and lost 34 pounds. She wanted to reintroduce carbs before a two-week trip to Italy. We started four weeks out, using the graduated protocol above. She landed in Rome at around 90g net carbs per day, ate pasta twice without anxiety, came back with no net weight change (she did gain 2 lbs on the trip, lost it within four days). That's a success story. The structure made it feel manageable instead of binary.
-
 ---
 
 ## Which Carbs to Bring Back First
@@ -92,7 +90,7 @@ What this means practically: don't do a glucose tolerance test (the kind used to
 
 The fear is that you'll "break" your metabolism or lose all your keto adaptations. Here is what the evidence actually shows.
 
-Metabolic flexibility, the ability to shift between fat and glucose burning, does improve on keto. Some of that persists. A 2020 paper published in *Cell Metabolism* (Petersen et al.) found that metabolic adaptations from low-carb eating, particularly improved mitochondrial function and fat oxidation capacity, don't simply vanish when carbs return. They attenuate over time, especially if you go back to a high-carb, low-fat diet permanently, but the gains aren't erased overnight.
+Metabolic flexibility, the ability to shift between fat and glucose burning, does improve on keto. Some of that may persist. Adaptations from low-carb eating, such as a greater capacity to burn fat, don't necessarily vanish the moment carbs return. They tend to fade over time, especially if you go back to a high-carb, low-fat diet permanently, but the gains aren't likely to be erased overnight.
 
 Where things do change quickly: ketone production obviously drops within 24-48 hours of significant carbohydrate intake. If you were using keto specifically for cognitive effects or seizure management, that's the metric that matters and it's the one most sensitive to reintroduction. For weight management specifically, the evidence is more forgiving.
 

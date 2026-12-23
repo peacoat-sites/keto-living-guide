@@ -87,9 +87,7 @@ Where timing does matter: eating berries alongside fat and protein, like in plai
 
 To be direct, the keto community sometimes treats all plant foods as suspect or optional. Berries are one of the better nutritional choices available within a keto framework.
 
-Raspberries and blackberries are high in manganese, vitamin C, and a class of polyphenols called anthocyanins. A 2022 study published in the American Journal of Clinical Nutrition found that higher anthocyanin intake was associated with improved insulin sensitivity and reduced inflammatory markers in adults with metabolic syndrome. That's the population most likely to be doing keto in the first place. You're not just getting a sweet treat, you're getting something that may actively support the metabolic goals you're chasing.
-
-A person following keto for blood sugar management might eliminate all fruit based on podcast advice, even while maintaining stable glucose readings. If A1c plateaus and diet variety suffers, adding 70g of blackberries three or four times a week could shift results. Polyphenols in blackberries may contribute to improvements, with net carb addition under 15g per week total. This approach has resulted in A1c improvements from 5.9 to 5.6 over three months, alongside better diet adherence.
+Raspberries and blackberries are high in manganese, vitamin C, and a class of polyphenols called anthocyanins. Some research has linked higher anthocyanin intake with lower insulin resistance and inflammation. Those are concerns for many people who try keto. You're not just getting a sweet treat, you're getting something that may support the metabolic goals you're chasing.
 
 ## Sources
 

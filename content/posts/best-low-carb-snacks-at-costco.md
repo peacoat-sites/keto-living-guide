@@ -1,5 +1,5 @@
 ---
-title: "Best Low Carb Snacks at Costco: 10 Grab-and-Go Options"
+title: "Best Low Carb Snacks at Costco: Grab-and-Go Options"
 date: 2026-12-18T17:53:47.873810+00:00
 draft: false
 description: "Stock up on satisfying low carb snacks at Costco. Discover keto-friendly options that are convenient, affordable, and actually taste good."

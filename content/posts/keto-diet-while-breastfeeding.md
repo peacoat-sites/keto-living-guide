@@ -48,7 +48,7 @@ There's one thing the research does support clearly: caloric restriction in brea
 
 Most healthy adults doing keto don't develop ketoacidosis. Their bodies maintain enough insulin response to keep ketones in a safe range. But lactation changes the metabolic picture.
 
-There are documented case reports, including one published in the journal *Diabetes Care*, of non-diabetic breastfeeding women developing starvation ketoacidosis. It's rare, but it's not theoretical. The mechanism makes sense: breastfeeding already places a significant glucose demand on the body, and when you combine that with very low carbohydrate intake and caloric restriction, some women tip into a state their non-lactating counterparts wouldn't.
+There are documented case reports of non-diabetic breastfeeding women developing starvation ketoacidosis. It's rare, but it's not theoretical. The mechanism makes sense: breastfeeding already places a significant glucose demand on the body, and when you combine that with very low carbohydrate intake and caloric restriction, some women tip into a state their non-lactating counterparts wouldn't.
 
 Symptoms to take seriously: nausea, vomiting, rapid breathing, confusion, and extreme fatigue that feels different from ordinary new-mom tired. If you experience those together, that's a call your doctor or an ER visit. Not a "wait and see."
 
@@ -74,9 +74,7 @@ Here is a practical framework for breastfeeding women who want to reduce carbs p
 
 **Don't cut calories aggressively.**
 
-*Client is 8 weeks postpartum, wants to lose weight, starts keto. Appetite drops. She's eating 1,400 calories. Supply starts dropping at week 3. She doesn't connect the two. Panics, quits keto entirely, feels like she failed.* 
-
-The solution wasn't to quit low-carb. It was to eat more. Aim for at least 1,800-2,000 calories, and some women need more depending on body size and output.
+Appetite can drop on low-carb, and eating too little can reduce milk supply. The solution may not be to quit low-carb but to eat more. Aim for at least 1,800-2,000 calories, and some women need more depending on body size and output.
 
 **Electrolytes matter more than usual.** The increased fluid demands of breastfeeding, combined with the diuretic effect of low-carb eating, can tank your sodium, potassium, and magnesium fast. Fatigue and headaches during breastfeeding on low-carb are often blamed on sleep deprivation when electrolyte depletion is at least partly responsible. A good electrolyte supplement without sugar (LMNT is a convenient option, though you can DIY it cheaper with No-Salt and table salt) can make a real difference. (The site may earn a small commission on purchases through links here.)
 

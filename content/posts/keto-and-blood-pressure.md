@@ -38,7 +38,7 @@ Let's fix that.
 
 The most reliable pathway is insulin and water weight. High insulin levels signal the kidneys to retain sodium. Lower insulin (which happens quickly on keto, usually within days) means the kidneys start excreting sodium instead of hoarding it. More sodium out, less fluid retained, less pressure on vessel walls.
 
-A 2020 meta-analysis in *Nutrients* looking at low-carb diets across 17 trials found average systolic reductions of around 4-5 mmHg and diastolic reductions of 3-4 mmHg. That's modest but real. For someone sitting at 138/88, that can mean the difference between "watch and wait" and "here's your prescription."
+Studies of low-carb diets often find reductions in both systolic and diastolic pressure. They tend to be modest but real. For someone sitting at 138/88, even a modest drop can matter in the choice between "watch and wait" and "here's your prescription."
 
 Weight loss adds to this. And keto tends to produce faster early weight loss than most other approaches, partly because of that water loss, partly because of genuine appetite suppression from ketones. Losing 10 pounds tends to reduce systolic pressure by roughly 5-7 mmHg on average, according to data from multiple hypertension trials. Stack that on top of the insulin effect and you can get meaningful movement.
 
@@ -52,15 +52,11 @@ This is where standard keto advice often fails.
 
 When the kidneys shift into sodium-excretion mode, they don't just lose sodium. Potassium and magnesium follow. If you're not replacing those minerals, several things go wrong: heart palpitations, muscle cramps, fatigue. But also, paradoxically, blood pressure can spike or become erratic.
 
-Electrolyte loss can push blood pressure up in the first week of a strict ketogenic diet. Say you start keto, eat no more salt than before, and by day four your home readings climb to 147/92 (an example, not a measurement). The likely cause is that you are losing electrolytes faster than you replace them, and your body is compensating. A common fix is adding 2-3g of sodium, 1-2g of potassium, and 300-400mg of magnesium daily, then rechecking within 48 hours. If readings stay high, call your doctor.
+Electrolyte loss can push blood pressure up in the first week of a strict ketogenic diet. For example, suppose you start keto, eat no more salt than before, and see your home readings climb within a few days. A likely cause is that you are losing electrolytes faster than you replace them, and your body is compensating. A common fix is adding 2-3g of sodium, 1-2g of potassium, and 300-400mg of magnesium daily, then rechecking within 48 hours. If readings stay high, call your doctor.
 
 ![A plate of grilled salmon with spinach, almonds and half an avocado beside a small bowl of pumpkin seeds](/img/heroes/z2-keto-and-blood-pressure.jpg)
 
 If you're tracking this at home, a good kitchen scale and a reliable electrolyte supplement make a real difference. [LMNT electrolytes](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20) is one option worth a look because the sodium:potassium:magnesium ratios are sensible (unlike most sports drinks that are mostly sugar and sodium). Check the label for your own numbers against the daily targets above. (Full disclosure: this site may earn a commission on purchases made through these links.)
-
-The scenario plays out like this more than people realize:
-
-**Client starts keto, cuts processed food, drinks more water → electrolytes drop → blood pressure spikes at day 5 → client panics and quits → blamed "keto" when the real issue was under-replacement.**
 
 ---
 
@@ -70,11 +66,11 @@ Pay attention here, because this is where things get medically significant.
 
 If you're taking an ACE inhibitor, ARB, or diuretic, and you start keto, your blood pressure may drop faster than expected. That's not a win if your medication dose was calibrated for your pre-keto physiology. The combination of dietary sodium loss plus a diuretic can push people into hypotension (dizziness, fainting, dangerous falls in older adults).
 
-Picture a hypothetical reader who starts keto while on lisinopril. Within two weeks he gets dizzy when he stands up. His doctor checks his blood pressure and finds it running 98/62. He needs his dose adjusted down, not because something went wrong, but because keto was working. If you take blood pressure medication, dizziness on standing is a sign to measure your pressure and call your prescriber.
+For example, suppose someone taking lisinopril starts keto and begins to feel dizzy when standing up. That is a sign to measure blood pressure and call the prescriber, who may need to lower the dose.
 
 This is the right problem to have. But you need to be monitoring, and your prescribing physician needs to know you've changed your diet. "I started keto" is a clinically relevant piece of information, not just a lifestyle update.
 
-The worked example here is consistent: **Patient on antihypertensive starts keto → blood pressure drops 15-20 mmHg over 3-4 weeks → original medication dose now overshoots → requires downward adjustment or discontinuation under physician supervision.** This happens often enough that it should be standard counseling, and mostly it isn't.
+The pattern to watch for: **blood pressure falls after starting keto, the original medication dose now overshoots, and it requires downward adjustment or discontinuation under physician supervision.** This should be standard counseling.
 
 ---
 
@@ -90,7 +86,7 @@ The worked example here is consistent: **Patient on antihypertensive starts keto
 
 The evidence base as of July 2026 is positive for keto's effect on blood pressure, but it comes with caveats that the popular coverage consistently glosses over.
 
-The strongest data comes from studies combining low-carb eating with meaningful weight loss. When you can't separate the two, it's hard to know how much is "keto specifically" versus "losing 15 pounds." A few well-designed trials have tried to control for this, and the results suggest keto has some blood-pressure benefit beyond weight loss alone, probably through the insulin-sodium pathway. But the effect size is smaller in those controlled studies, maybe 2-3 mmHg systolic.
+The strongest data comes from studies combining low-carb eating with meaningful weight loss. When you can't separate the two, it's hard to know how much is "keto specifically" versus "losing 15 pounds." A few well-designed trials have tried to control for this, and the results suggest keto has some blood-pressure benefit beyond weight loss alone, probably through the insulin-sodium pathway. But the effect size is smaller in those controlled studies.
 
 The saturated fat concern is real but nuanced. Some people on poorly designed keto diets see LDL climb significantly, and while the blood pressure picture might improve, the overall cardiovascular risk picture gets more complicated. Clean numbers on how often this matters clinically are not available, so it is best not to overstate the case. If your LDL is jumping and your blood pressure is dropping, you need someone looking at the full picture, not just celebrating one number.
 

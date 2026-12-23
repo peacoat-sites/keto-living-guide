@@ -36,7 +36,7 @@ So the strip is measuring the metabolite you're using less of, not more of.
 
 The color chart on the Ketostix packaging (the most common brand, currently around $10-12 for 50 strips) runs from beige through pink to deep purple, representing trace, small, moderate, and large ketone concentrations. Most people think deeper purple means they're doing better. That's the first mistake. Ketone levels in urine reflect overflow, not efficiency. Your kidneys dump excess ketones they can't reuse. As your body becomes keto-adapted, it gets better at using ketones rather than excreting them, so urine readings often go down even as metabolic ketosis is humming along perfectly.
 
-This pattern comes up constantly with longer-term keto practitioners. Someone's been strict keto for six weeks, feeling great, losing fat, sleeping well. They test and get a trace reading. They panic. They haven't cheated. Nothing's wrong. Their mitochondria just got better at the job.
+For example, suppose someone has followed strict keto for several weeks and then tests and gets only a trace reading. That reading alone wouldn't mean they had cheated or that something was wrong. It could simply mean their body had become better at using ketones and was excreting fewer of them.
 
 ## The Hydration Problem Nobody Talks About Enough
 

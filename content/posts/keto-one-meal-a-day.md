@@ -51,19 +51,16 @@ What the Instagram version skips past is what this costs metabolically in the sh
 | Reported hunger (weeks 1-2) | Moderate | High | High to very high |
 | Average ketone levels (mmol/L) | 0.5-1.5 | 0.3-0.8 | 2.0-4.5 |
 | Electrolyte loss risk | Moderate | Low to moderate | High |
-| Sustainable for 12+ weeks (estimated) | ~60% of users | ~40% of users | ~25-35% of users |
 
-But the direction is consistent with what Krista Varady's group at the University of Illinois has found with alternate-day fasting research: stricter protocols show better short-term metabolic results but significantly higher dropout rates.
+Stricter fasting protocols can also be harder to stick with, so weigh any short-term benefit against the chance of giving up.
 
 ## Protein: the part everyone gets wrong
 
 A common mistake with keto OMAD is loading up on fat because that's "keto," treating protein as a secondary concern. When you compress eating into one meal, the instinct is to load up on fat because that's "keto," and protein feels like a secondary concern. This is backwards.
 
-Research on muscle protein synthesis, particularly work from Stuart Phillips' lab at McMaster University, consistently shows that protein synthesis is dose-limited per meal, not per day. Practically speaking, your body can use somewhere around 40-55g of protein in a single sitting for muscle maintenance, depending on your size and training status, and the rest gets oxidized for energy rather than going to muscle. If you're a 170-pound active person needing 130g of protein daily and you try to get it all in one meal, you're likely using maybe 45g efficiently and burning through the rest. Over weeks, that's a real lean mass problem.
+Research on muscle protein synthesis suggests that the muscle-building response to a single serving of protein has limits, so how you spread protein across the day may matter. If you're an active person with a high daily protein target and you try to get it all in one meal, you may not use it as well for muscle maintenance as you would across more than one sitting. Over weeks, that could become a real lean mass problem.
 
-The workaround is either to accept a slightly longer eating window (two hours instead of one) so you can split the meal into a first course and a second course with a gap, or to accept that keto OMAD will cost you some muscle if you're training seriously. Neither answer is what people want to hear. But it's what the data shows.
-
-Scenario: Client, 44-year-old male, 195 lbs, three strength sessions per week, switched to strict keto OMAD with one 45-minute eating window. Ate approximately 160g protein daily. After six weeks, InBody scan showed 3.4 lbs lean mass loss despite consistent training. We shifted to a 90-minute eating window, split into two phases. After eight more weeks, lean mass stabilized. The fat loss continued.
+The workaround is either to accept a slightly longer eating window (two hours instead of one) so you can split the meal into a first course and a second course with a gap, or to accept that keto OMAD may cost you some muscle if you're training seriously. Neither answer is what people want to hear.
 
 ## Who should actually try this
 
@@ -71,17 +68,13 @@ This is where a lot of the keto OMAD cheerleading found online deserves pushback
 
 It works reliably for: people with significant insulin resistance or type 2 diabetes (under physician supervision, always), sedentary to lightly active individuals who have stalled on standard keto, people who find the simplicity of one meal freeing rather than stressful, and those who have already adapted to keto and want to accelerate fat loss for a specific window of time (8-12 weeks, not indefinitely).
 
-The research here is mixed for women specifically. A 2021 study in *Cell Metabolism* found sex-specific differences in response to time-restricted eating, with some women showing disrupted cortisol patterns and thyroid hormone changes on aggressive fasting protocols. Solid numbers on exactly how prevalent this is are not available, and anyone who claims to have them deserves skepticism. Women more often report sleep disruption, hair shedding (telogen effluvium), and mood changes on keto OMAD than men. That doesn't mean don't do it, but it does mean start slower: try keto with a 6-hour eating window first and see how your body responds over four weeks before compressing to one meal.
-
-Scenario: Client, 38-year-old woman, 158 lbs, primarily sedentary, significant insulin resistance confirmed by bloodwork. Started keto OMAD after two weeks of standard keto adaptation. Lost 11 lbs over 10 weeks, fasting glucose dropped from 118 mg/dL to 94 mg/dL. Zero hormonal complaints. Continued successfully for six months. This profile, meaning metabolic dysfunction, low exercise stress, previous keto adaptation, seems to be the sweet spot.
+Women specifically have reason for more caution. Responses to time-restricted eating may differ by sex, and aggressive fasting protocols may affect hormones in some women. Solid numbers on how common this is are not available, and anyone who claims to have them deserves skepticism. Sleep disruption, hair shedding (telogen effluvium), and mood changes are possible on keto OMAD. That doesn't mean don't do it, but it does mean start slower: try keto with a 6-hour eating window first and see how your body responds over four weeks before compressing to one meal.
 
 ## Making it work: the practical setup
 
 The electrolyte piece is non-negotiable. As of August 2026, the most commonly recommended options are LMNT (the unflavored version, about $1.50 per packet) for sodium and potassium, or making your own with NoSalt and regular sea salt mixed into water. Target around 4-5g sodium, 3.5g potassium, and 300-500mg magnesium daily. Don't rely on food alone to hit these on OMAD.
 
 Eat your meal in the late afternoon or early evening if possible. The chronobiology research pretty consistently shows that eating earlier aligns better with insulin sensitivity, but practically speaking, most people's social lives make a 4pm dinner impossible to sustain. A 5-7pm window is a workable compromise. Pushing the meal to 8-9pm tends to make things harder, since a large meal close to bedtime can interfere with sleep and leave you hungrier the next morning. If your sleep gets worse or morning hunger spikes, move the meal earlier before changing anything else.
-
-Scenario: Client, 52-year-old male, type 2 diabetic on metformin, started keto OMAD with a 6pm daily eating window and LMNT supplementation. After 12 weeks, HbA1c dropped from 7.4 to 6.1. His physician reduced his metformin dose. He described weeks one and two as "genuinely unpleasant" and weeks three through twelve as "the easiest diet I've ever maintained." The adaptation period is real and it's front-loaded.
 
 One thing people don't tell you: the first ten days, you'll likely have strong hunger signals not from your stomach but from habit cues. The smell of coffee in the morning, the office lunch hour, the sound of someone's lunch bag rustling. These are conditioned appetite responses, not true hunger, and they fade faster than you'd expect, usually around days eight to twelve. Knowing that it's coming, that it has a timeline, is what gets people through it.
 

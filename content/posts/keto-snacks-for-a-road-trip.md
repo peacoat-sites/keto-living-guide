@@ -93,7 +93,7 @@ Quest bars earn their place here. Twenty-one grams of protein and 4g net carbs (
 
 ## The Electrolyte Thing People Skip
 
-This matters more than most people realize, and the point may be surprising: the fatigue and "foggy" feeling people attribute to hunger on long drives is sometimes just dehydration plus electrolyte imbalance. A ketogenic diet already causes faster sodium and potassium excretion than a standard diet (your kidneys excrete more sodium when insulin is low, per research published in the American Journal of Clinical Nutrition). Add a long drive where you're not moving, probably not drinking enough water, and maybe having a coffee or two, and you can end up depleted without realizing it.
+This matters more than most people realize, and the point may be surprising: the fatigue and "foggy" feeling people attribute to hunger on long drives is sometimes just dehydration plus electrolyte imbalance. A ketogenic diet already causes faster sodium and potassium excretion than a standard diet (your kidneys excrete more sodium when insulin is low). Add a long drive where you're not moving, probably not drinking enough water, and maybe having a coffee or two, and you can end up depleted without realizing it.
 
 LMNT single-serve packets are $1.50 each or about $45 for a 30-pack on their site. Each packet has 1,000mg sodium, 200mg potassium, and 60mg magnesium, which is meaningfully different from most "electrolyte drinks" that are mostly sugar. The watermelon salt flavor specifically tastes fine in plain water, which matters when you're drinking it out of a car cup holder for six hours. Liquid I.V. is popular but the standard version has 11g of sugar per packet; they do make a keto version, but the label is worth checking before assuming.
 

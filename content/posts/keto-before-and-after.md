@@ -56,7 +56,7 @@ What you'll probably notice:
 
 Clothes fit differently before the scale moves much. This surprises people. Visceral fat (the kind around your organs) responds faster than subcutaneous fat (the kind under your skin). Your waist can drop meaningfully while the scale barely budges. A good [body tape measure](https://www.amazon.com/s?k=body+measuring+tape&tag=contentportfo-20) is more useful than most people think at this stage.
 
-Blood markers often improve significantly in this window. Triglycerides drop. HDL usually rises. Fasting glucose and insulin come down for most people, sometimes sharply. A 2022 paper in *Frontiers in Nutrition* found that people on well-formulated ketogenic diets saw average triglyceride reductions of around 20% after 12 weeks. That kind of metabolic shift doesn't photograph well, but it's arguably the more meaningful transformation.
+Blood markers often improve significantly in this window. Triglycerides drop. HDL usually rises. Fasting glucose and insulin come down for many people, sometimes sharply. That kind of metabolic shift doesn't photograph well, but it's arguably the more meaningful transformation.
 
 LDL is the tricky one. It goes up for some people, down for others, and nowhere for plenty more. If your LDL rises on keto, don't panic. Don't dismiss it either. Talk to your doctor. Particle size matters here, so get a proper lipid panel rather than just a standard cholesterol number.
 
@@ -68,7 +68,7 @@ People who see the most striking transformations on keto share a few things. The
 
 If you're already metabolically healthy, relatively lean, and eating reasonably whole foods, keto might help you, but the physical transformation won't be dramatic. That doesn't mean it's not working. It means you weren't starting from the same place.
 
-Some people respond better to fat restriction than carb restriction. Individual dietary variability means that people eating keto perfectly by every metric may still see no results. The research on individual dietary variability is still catching up. A 2020 Stanford follow-up (part of the DIETFITS trial) suggested that predicting who'll respond to low-carb versus low-fat based on genetics or insulin secretion isn't reliable yet. We're not there.
+Some people respond better to fat restriction than carb restriction. Individual dietary variability means that people eating keto perfectly by every metric may still see no results. The research on individual dietary variability is still catching up. Stanford's DIETFITS trial suggested that predicting who'll respond to low-carb versus low-fat based on genetics or insulin secretion isn't reliable yet. We're not there.
 
 ## What Sustainable "After" Actually Looks Like
 

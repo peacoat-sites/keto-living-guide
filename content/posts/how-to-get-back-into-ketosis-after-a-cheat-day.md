@@ -79,8 +79,6 @@ Exogenous ketones give your body a fuel source without requiring you to deplete 
 
 Where BHB salts might actually help: managing the cognitive fog or low energy during the first 12-24 hours back. Using them as a bridge while you're depleting glycogen is reasonable if you respond well to them. Just don't use the resulting ketone reading as evidence you're "back." Test after 24+ hours without supplementing to get a clean read.
 
-Scenario: A client in her late 40s had a carb-heavy weekend at a family reunion (her estimate: around 350g of carbs per day for two days, so basically two full cheat days). She took BHB salts Monday morning, saw 0.8 mmol/L on her meter, and thought she'd bounced back in 16 hours. When she tested again Tuesday morning without supplementing, she was at 0.2 mmol/L. Still not back. She got there by Wednesday afternoon, after a long Monday evening walk and two clean keto days. Total re-entry: about 54 hours from when she stopped eating carbs. That tracks.
-
 ## The MCT Oil Angle
 
 Medium-chain triglycerides (MCTs) do get converted to ketones faster than other fats, and there's reasonable evidence that MCT supplementation can mildly elevate blood ketones even in the absence of full glycogen depletion. This is different from exogenous ketones: MCT oil is being metabolized and converted, not just directly consumed. The [Bulletproof Brain Octane C8 MCT Oil](https://www.amazon.com/dp/B00P8E0R2C?tag=contentportfo-20) (currently around $23-25 for 16 oz as of August 2026) is a solid option if you want to add MCT to your re-entry protocol.

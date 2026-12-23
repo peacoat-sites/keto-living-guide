@@ -61,8 +61,6 @@ Here's a rough guide to what the research supports on daily targets for people a
 
 The potassium number is intentionally a range. Some people on keto eat enough greens and salmon to hit 3,500mg from food alone and do fine. Others, especially those eating very meat-forward keto with minimal vegetables, fall closer to 1,500mg and feel it in their legs within weeks.
 
-For example: someone eating carnivore-adjacent keto (mostly beef, eggs, and cheese) experiences nightly cramps for six weeks. Magnesium glycinate at 400mg before bed helps slightly. Adding a teaspoon of No Salt to water daily (roughly 1,300mg potassium) stops the cramps within five days. A food journal shows potassium intake had been around 1,700mg, likely too low for their needs.
-
 ## Magnesium: The Form Actually Matters
 
 This deserves its own section because the number of people taking magnesium oxide is too high. Oxide is the cheapest form, it's what's in most grocery store supplements, and it has about 4% bioavailability. You're essentially paying for something your body mostly ignores.
@@ -96,8 +94,6 @@ One is that the person simply isn't maintaining their electrolyte intake consist
 Another is exercise intensity. Someone who ramps up their training three months in is sweating more and losing more sodium and magnesium through sweat than their current intake replaces. Magnesium loss through sweat is real and measurable, roughly 4-8mg per liter of sweat depending on the individual.
 
 The third cause is trickier: very low carbohydrate intake combined with inadequate calorie intake. Very low calorie keto diets accelerate muscle protein breakdown, and muscle that is being broken down is more prone to cramping. There is no solid data on how common this is among keto dieters specifically. If your cramps persist despite good electrolyte intake and you are also eating well below your needs, try raising calories toward maintenance for a couple of weeks and see whether the cramps ease.
-
-Scenario: Client, three months into strict keto, began training for a half marathon. Cramps started appearing mid-run around week two of training. Was taking 300mg magnesium glycinate nightly. Increased sodium to 4,500mg daily, added 400mg potassium pre-run via Nu-Salt, bumped magnesium to 400mg. Cramps resolved within 10 days and didn't return through the rest of her training cycle.
 
 ## Sources
 

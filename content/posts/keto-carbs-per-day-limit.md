@@ -53,7 +53,7 @@ This is where people accidentally sabotage themselves.
 
 My advice for beginners: track total carbs and stay under 20 to 25 grams. After a few weeks of confirmed ketosis, you can experiment with net carbs. Don't jump straight to net carbs and an aggressive food list simultaneously.
 
-If you're serious about tracking, get a kitchen scale. Eyeballing portions is where carb creep happens 90% of the time. (We may earn a small commission on products linked on this site.)
+If you're serious about tracking, get a kitchen scale. Eyeballing portions is often where carb creep happens. (We may earn a small commission on products linked on this site.)
 
 ---
 

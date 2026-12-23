@@ -40,7 +40,7 @@ What happens next is the mechanism most people miss: your adrenal glands release
 
 The result is a characteristic pattern: falling asleep okay, then waking around 2 or 3 a.m. with a racing heart and a wired feeling that makes no sense given how tired you are.
 
-There's also a structural sleep change that the research documents pretty clearly. A 2008 study published in *Sleep* found that very low carbohydrate diets significantly decreased REM sleep, at least in the short term, while increasing slow-wave (deep) sleep. For some people that trade-off feels fine, maybe even better, you wake up feeling rested even on fewer hours. For others, reduced REM correlates with more fragmented sleep and vivid, disruptive dreams. The research here is mixed on whether this is a problem long-term, because most studies don't follow subjects past a few weeks.
+There's also a structural sleep change that research has noted. A 2008 study found that very low carbohydrate diets significantly decreased REM sleep, at least in the short term, while increasing slow-wave (deep) sleep. For some people that trade-off feels fine, maybe even better, you wake up feeling rested even on fewer hours. For others, reduced REM correlates with more fragmented sleep and vivid, disruptive dreams. The research here is mixed on whether this is a problem long-term, because most studies don't follow subjects past a few weeks.
 
 ## The Electrolyte Problem (Which Is Bigger Than You Think)
 
@@ -65,11 +65,7 @@ Potassium is tricky because you can't just supplement your way to adequate level
 
 A common mistake is eating a big fatty meal close to bedtime because "fat doesn't spike insulin, so it's fine." Technically true about insulin. Not true about sleep. High-fat meals delay gastric emptying significantly, which means your digestive system is working hard at midnight, your core temperature stays elevated longer, and sleep onset gets pushed back. If you're wakeful at night, try finishing your largest, fattiest meal at least three hours before bed.
 
-The other timing issue is protein. Protein does raise glucagon and has a modest cortisol-stimulating effect. Eating a large protein meal in the evening isn't a disaster, but if you're already wrestling with cortisol-driven early morning waking, front-loading your protein earlier in the day (before 6 p.m. if possible) can make a real difference. A few clients have tried this and reported their 3 a.m. waking either stopped or became much less frequent within a week.
-
-One concrete example that illustrates this well:
-
-A client, mid-40s, two weeks into strict keto, waking at 2:30 a.m. nightly, total sleep around five hours → Moved dinner from 8:30 p.m. to 6:30 p.m., added 300mg magnesium glycinate before bed, added a small amount of carbs (roughly 15-20g from berries) at dinner → Within nine days, sleep onset improved, 2:30 a.m. wakings dropped to twice a week, then stopped entirely by day fourteen.
+The other timing issue is protein. Protein does raise glucagon and has a modest cortisol-stimulating effect. Eating a large protein meal in the evening isn't a disaster, but if you're already wrestling with cortisol-driven early morning waking, front-loading your protein earlier in the day (before 6 p.m. if possible) may help.
 
 The small carb addition is controversial in strict keto circles, but it's worth addressing honestly: a targeted 15-20g of carbs with dinner, specifically to blunt the overnight cortisol response, does not necessarily knock you out of ketosis if your overall daily intake stays under your threshold. This is an individual call. But dismissing it categorically because "keto means no carbs" is dogma, not nutrition science.
 

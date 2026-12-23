@@ -28,7 +28,7 @@ faqs:
 
 Most keto advice about eating out is written by someone who cooked every meal at home for six months straight and then declared restaurants "totally manageable." The reality is messier. Say you order a "bunless burger with extra lettuce." What can arrive is a pile of iceberg with a patty balanced on top, plus a side of fries "because those come with it." Plenty of people eat the burger, pick at the fries, and tell themselves they were mostly keto. The fix is to spell out every part of the order: no bun, no fries, and name the side you want instead, such as a side salad or steamed vegetables.
 
-That was years ago. Much of the difficulty with restaurant eating happens before anyone looks at the menu.
+Much of the difficulty with restaurant eating happens before anyone looks at the menu.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Ask for sauces and dressings on the side; hidden sugars in sauces are the #1 keto-restaurant pitfall.</li><li>Swapping a starchy side for double vegetables or a side salad works at roughly 90% of casual dining restaurants.</li><li>Carbs in restaurant food run 30-60% higher than menu estimates due to portion creep and batch sauces.</li><li>Ethnic cuisines (Mexican, Thai, Chinese) have good keto options but require specific, confident ordering.</li><li>Calling ahead or checking the online menu takes 4 minutes and eliminates most of the guesswork.</li></ul></div>
 

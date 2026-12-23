@@ -40,7 +40,7 @@ Here's the short version: carbohydrates cause your body to hold onto sodium by r
 
 The downstream effects read like a list of things people commonly blame on keto itself: fatigue, brain fog, muscle cramps (especially at night), heart palpitations, constipation, and mood dips. Many people who struggle with keto initially find the real culprit isn't the diet itself. The problem is usually that they need to actively replace electrolytes every single day, not just during [keto flu](/what-is-the-keto-flu-and-how-long-does-it-last/).
 
-The research backs this up. A 2021 review in *Nutrients* examining low-carbohydrate diet adherence found that electrolyte imbalance was one of the most commonly reported early side effects and one of the most manageable when addressed directly. This is, honestly, not complicated once you know what you're looking for.
+Electrolyte imbalance is a commonly reported early side effect of low-carbohydrate diets, and it is often manageable when addressed directly. This is, honestly, not complicated once you know what you're looking for.
 
 ## What to Actually Look For in a Keto Electrolyte Drink
 
@@ -84,13 +84,9 @@ People just starting keto should front-load their electrolytes in the first two 
 
 After the initial adaptation phase (roughly weeks three and four), most people find they can dial back. This is individual. Some people, especially those who exercise heavily or sweat a lot, continue needing aggressive sodium supplementation indefinitely.
 
-Three illustrative examples:
+For example, suppose someone starting keto develops muscle cramps and heart palpitations in the first week. Replacing sodium, potassium, and magnesium may be worth considering for the cramps, but palpitations deserve a call to a doctor rather than self-treatment, since they can have causes other than electrolytes.
 
-Example: say a 38-year-old starts keto and develops severe cramping and heart palpitations by day 5 → he starts an LMNT-style sodium, potassium, and magnesium drink twice daily plus magnesium glycinate 400mg at night → cramping often eases within a couple of days as intake catches up. Palpitations deserve a call to a doctor rather than self-treatment, since they can have causes other than electrolytes.
-
-Client began keto to manage blood sugar, was already on a blood pressure medication → we went with Ultima (lower sodium) plus food-based potassium sources rather than supplements → she avoided the electrolyte problems without disrupting her medication regimen
-
-The third example matters because it points at something the keto content world often glosses over. Electrolyte supplementation is not one-size-fits-all, especially if you have existing health conditions.
+The keto content world often glosses over something important: electrolyte supplementation is not one-size-fits-all, especially if you have existing health conditions. If you take blood pressure medication, talk with your doctor before adding sodium or potassium supplements.
 
 *(This article contains Amazon affiliate links. If you purchase through them, the site may earn a small commission at no extra cost to you.)*
 

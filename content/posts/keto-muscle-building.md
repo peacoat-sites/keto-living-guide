@@ -38,7 +38,7 @@ Lean mass gains on keto depend heavily on execution. Common mistakes include und
 
 The standard keto advice is 20–25% of calories from protein. At 2,000 calories, that's 100–125g. For a 180-pound person trying to build muscle, that's probably not enough.
 
-A 2022 meta-analysis in the *British Journal of Sports Medicine* examined protein dose and lean mass gains across resistance-trained adults, finding that intakes up to 1.6g per kg of bodyweight (roughly 0.73g per pound) produced meaningfully better outcomes than lower intakes. Some individual studies suggest benefits up to 2.2g/kg for hard trainers in a slight deficit. On keto, where the anabolic signaling environment is somewhat reduced compared to a higher-carb diet, aim toward the higher end of that range.
+A 2018 meta-analysis in the *British Journal of Sports Medicine* examined protein supplementation during resistance training in healthy adults, finding that gains in lean mass improved with protein intake up to about 1.6g per kg of bodyweight (roughly 0.73g per pound) per day. The same analysis suggested some people may benefit from up to 2.2g/kg. On keto, where the anabolic signaling environment is somewhat reduced compared to a higher-carb diet, aim toward the higher end of that range.
 
 Practically: if you weigh 180 lbs, aim for 130–160g of protein daily. That's not "high protein by keto standards," that's just adequate for the goal.
 
@@ -52,13 +52,9 @@ Building muscle requires energy. Consistently. A caloric deficit optimized for f
 
 A modest surplus works. Something in the 200–400 kcal/day range above your maintenance is enough to support muscle protein synthesis without burying you in fat gain. On keto, that surplus comes almost entirely from fat (since carbs are minimal and protein is fixed). More butter, more olive oil, more fatty cuts of meat.
 
-Scenario: Client, 34-year-old male, 175 lbs, 6 months of serious lifting. He'd been eating 2,100 calories on keto and wondering why he wasn't progressing. We bumped him to 2,450 with protein at 155g. Over 12 weeks: 6 lbs of lean mass gained, body fat percentage dropped slightly (likely a measurement artifact, but the tape measure confirmed real size changes). The surplus was the lever.
-
 ## The Carb Timing Question
 
-Targeted keto (small carb doses around workouts) and cyclical keto (carb refeeds on training days or weekends) both work for muscle building, and both outperform strict keto in most controlled comparisons for hypertrophy.
-
-A 2020 study in the *Journal of the International Society of Sports Nutrition* found that athletes doing cyclical keto with carbohydrate refeeds maintained performance better and gained slightly more lean mass than those on strict keto, though fat loss was comparable. The difference wasn't dramatic, but it was consistent.
+Targeted keto (small carb doses around workouts) and cyclical keto (carb refeeds on training days or weekends) are both options for muscle building, and either may support hypertrophy training better than strict keto.
 
 If you're dogmatically committed to staying in ketosis 24/7 for therapeutic or metabolic reasons, that's a valid personal choice. If you're just doing keto because you feel good on it and you want to maximize muscle gains, targeted or cyclical keto is worth considering.
 
@@ -77,7 +73,7 @@ The practical version of targeted keto: 25–50g of fast carbs (white rice, dext
 
 The exogenous ketone industry is worth calling out here. BHB salts, marketed aggressively at $60–80 per month in mid-2026, don't meaningfully accelerate muscle gain. They may help cognitive performance during keto adaptation. For lifting, they're not where your money should go.
 
-Creatine, on the other hand, has somewhere north of 500 peer-reviewed studies behind it. It's also $15–20 for a month's supply of plain monohydrate. Optimum Nutrition and BulkSupplements both sell reliable versions. Skip the fancy "keto-branded" creatine with added ketones. You're paying for the label.
+Creatine, on the other hand, has a large body of peer-reviewed research behind it. It's also $15–20 for a month's supply of plain monohydrate. Optimum Nutrition and BulkSupplements both sell reliable versions. Skip the fancy "keto-branded" creatine with added ketones. You're paying for the label.
 
 ## Training Structure on Keto
 
@@ -91,7 +87,7 @@ Volume tolerance: Keto can blunt your ability to handle very high training volum
 
 Recovery: Glycogen depletion on keto means your muscles are running leaner. Sleep becomes more important, not less. Seven to nine hours is the target; anything under six will compromise both muscle protein synthesis and the hormonal environment for growth.
 
-Scenario: Experienced female lifter, 29, switching from a standard diet to strict keto mid-training block. She kept her program identical. Over 8 weeks: performance dropped on all compound lifts by 8–15%, then partially recovered. By week 12, she was back to baseline but not beyond it. Lesson: keto adaptation takes time, and you probably shouldn't switch diets in the middle of a peaking block.
+Timing the switch matters too: keto adaptation takes time and performance can dip along the way, so you probably shouldn't change diets in the middle of a peaking block.
 
 ## What the Research Actually Shows (Current as of July 2026)
 

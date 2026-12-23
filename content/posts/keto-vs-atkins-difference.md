@@ -68,7 +68,7 @@ A common complaint is that keto "stopped working," when the person has actually 
 
 ## Who Should Actually Care About the Difference
 
-If you want weight loss and aren't pursuing keto for a specific reason (epilepsy management, cognitive benefits, athletic fat adaptation), this distinction might not matter much. Solid research shows carb-restricted diets beat low-fat diets for weight loss short-term, regardless of whether you're strictly in ketosis. A meta-analysis in the *British Journal of Nutrition* shows this pattern repeatedly. Worth noting though: the long-term research gets messier. Beyond a year out, results tend to equalize.
+If you want weight loss and aren't pursuing keto for a specific reason (epilepsy management, cognitive benefits, athletic fat adaptation), this distinction might not matter much. Research often finds that carb-restricted diets beat low-fat diets for weight loss short-term, and strict ketosis may not be required for that. Worth noting though: the long-term research gets messier. Beyond a year out, results tend to equalize.
 
 But if you're doing keto for epilepsy, brain fog, or because you're deliberately experimenting with ketosis as a metabolic tool, Atkins isn't an adequate replacement. They're not interchangeable for those purposes.
 

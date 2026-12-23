@@ -49,7 +49,7 @@ As of August 2026, the USDA FoodData Central database lists raw carrots at 9.6 g
 | 1 cup cooked/boiled | ~156g | ~11.4g | Pushes limits hard |
 | Carrot juice, 8 oz | ~240ml | ~21g | Avoid on keto |
 
-Cooked carrots deserve a separate mention. Boiling or roasting doesn't meaningfully reduce the carb content, but it does increase the glycemic index (GI). Raw carrots score around 35 on the GI scale. Cooked carrots jump to somewhere between 47 and 85, depending on how long they're cooked. A 2008 study in the European Journal of Clinical Nutrition showed that cooking method significantly affects the glycemic response of carrots, with longer cooking times producing more gelatinized starch and faster glucose spikes. That matters if you're eating keto specifically for blood sugar control or insulin resistance, not just weight loss.
+Cooked carrots deserve a separate mention. Boiling or roasting doesn't meaningfully reduce the carb content, but it does increase the glycemic index (GI). Raw carrots score around 35 on the GI scale. Cooked carrots jump to somewhere between 47 and 85, depending on how long they're cooked. Cooking method can significantly affect the glycemic response, with longer cooking times often producing more gelatinized starch and faster glucose spikes. That matters if you're eating keto specifically for blood sugar control or insulin resistance, not just weight loss.
 
 ## The Part Most Keto Advice Gets Wrong
 
@@ -59,13 +59,13 @@ A common mistake is treating glycemic index as the main test for whether a food 
 
 Glycemic load corrects for this. It accounts for both the GI and the realistic portion size. Raw carrots have a glycemic load of only 3 for a typical 80-gram serving, which the Harvard T.H. Chan School of Public Health classifies as "low." The carrot's reputation as a blood-sugar spiker is, for practical portions, mostly undeserved. This won't make carrots a "free food" on keto. But it does mean a few baby carrots with hummus (if you're doing low-carb rather than strict keto) isn't going to torpedo your metabolism.
 
-## Three Real-World Scenarios
+## Three Portion Scenarios
 
 For example, someone doing strict keto at 20g net carbs per day could eat a small side salad with shredded carrots most nights (roughly 30g worth) for only 2 grams of net carbs and stay in ketosis consistently. A modest serving size is often the whole answer.
 
 A beef stew with three large carrots divided into six portions contains about half a carrot per serving, around 2.2g net carbs from carrots alone. But eyeballing portions rather than weighing them can lead to eating closer to two servings at a time without realizing it. A kitchen scale makes the difference between thinking you're eating one portion and discovering you've actually consumed more.
 
-A person on a strict keto diet who starts a morning habit of 16-oz fresh-pressed carrot juice may find their ketone levels drop. That single juice delivers approximately 42 grams of net carbs, which is more than double a strict keto daily limit before breakfast. Switching to a small green juice made from cucumber, celery, lemon, and ginger instead can help ketone levels recover within a week.
+Juice is a different story. A 16-oz glass of fresh-pressed carrot juice delivers approximately 42 grams of net carbs, which is more than double a strict keto daily limit of 20 grams and can lower ketone levels. A small green juice made from cucumber, celery, lemon, and ginger is a lower-carb swap.
 
 ## What About the Nutritional Case for Keeping Them?
 

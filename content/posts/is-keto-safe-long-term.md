@@ -29,7 +29,7 @@ Most people who ask this question have already been doing keto for three to six 
 
 That's a reasonable concern. Not paranoia.
 
-Here's the honest answer: we don't have decades of rigorous long-term data on ketogenic diets the way we do for, say, the Mediterranean diet. A 2022 review in *Nutrients* pulled together the best available long-term keto studies and found most of them topped out at two years. That's not nothing, but it's not a 30-year cohort study either. Anyone who tells you keto is definitively safe (or definitively dangerous) for the long haul is overreading the evidence.
+Here's the honest answer: we don't have decades of rigorous long-term data on ketogenic diets the way we do for, say, the Mediterranean diet. Long-term keto studies tend to be far shorter than a 30-year cohort study. Anyone who tells you keto is definitively safe (or definitively dangerous) for the long haul is overreading the evidence.
 
 The research shows certain risks that don't always match where people focus their concerns.
 
@@ -39,14 +39,14 @@ The research shows certain risks that don't always match where people focus thei
  <div class="vm-head">Keto Monitoring: When to Test What</div>
  <div class="vm-body">
  <p class="vm-intro">Since supervised programs show better outcomes than unsupervised keto, here's a practical lab monitoring schedule based on clinical protocols from published long-term studies.</p>
- <table><caption>Recommended Lab Tests for Long-Term Keto (Illustrative Schedule)</caption><thead><tr><th>Test</th><th>Baseline</th><th>3 Months</th><th>6 Months</th><th>Annually</th><th>Why It Matters on Keto</th></tr></thead><tbody><tr><td>Lipid panel (LDL, HDL, triglycerides)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>~25% of people see LDL rise significantly; triglycerides typically improve</td></tr><tr><td>Fasting glucose + HbA1c</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>Tracks insulin sensitivity improvements or rebounds</td></tr><tr><td>Basic metabolic panel (kidney function)</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Higher protein intake warrants monitoring in at-risk individuals</td></tr><tr><td>Uric acid</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>Can spike early (gout/kidney stone risk); usually normalizes by 6 months</td></tr><tr><td>Electrolytes (sodium, potassium, magnesium)</td><td>✓</td><td>✓</td><td></td><td>As needed</td><td>Keto increases excretion; deficiencies cause fatigue, cramps, arrhythmia risk</td></tr><tr><td>Thyroid panel (TSH, free T3)</td><td>✓</td><td></td><td></td><td>✓</td><td>Some evidence T3 decreases on very low carb; clinical significance debated</td></tr></tbody></table>
+ <table><caption>Recommended Lab Tests for Long-Term Keto (Illustrative Schedule)</caption><thead><tr><th>Test</th><th>Baseline</th><th>3 Months</th><th>6 Months</th><th>Annually</th><th>Why It Matters on Keto</th></tr></thead><tbody><tr><td>Lipid panel (LDL, HDL, triglycerides)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>Some people see LDL rise significantly; triglycerides typically improve</td></tr><tr><td>Fasting glucose + HbA1c</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>Tracks insulin sensitivity improvements or rebounds</td></tr><tr><td>Basic metabolic panel (kidney function)</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Higher protein intake warrants monitoring in at-risk individuals</td></tr><tr><td>Uric acid</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>Can spike early (gout/kidney stone risk); usually normalizes by 6 months</td></tr><tr><td>Electrolytes (sodium, potassium, magnesium)</td><td>✓</td><td>✓</td><td></td><td>As needed</td><td>Keto increases excretion; deficiencies cause fatigue, cramps, arrhythmia risk</td></tr><tr><td>Thyroid panel (TSH, free T3)</td><td>✓</td><td></td><td></td><td>✓</td><td>Some evidence T3 decreases on very low carb; clinical significance debated</td></tr></tbody></table>
  <p class="vm-note">General information for comparison, confirm specifics for your situation.</p>
  </div>
 </div>
 
 ## What the Research Actually Shows
 
-The data we do have is mostly encouraging. Two-year clinical trials, including some funded by the NIH, show that well-formulated ketogenic diets don't wreck lipids for most people, improve insulin sensitivity, and don't appear to damage kidney function in people without pre-existing kidney disease. A 2020 study in *Frontiers in Endocrinology* followed 349 patients through a medically supervised ketogenic program for two years and found sustained improvements in weight, HbA1c, and triglycerides, with no significant adverse events.
+The data we do have is mostly encouraging. Clinical research suggests that well-formulated ketogenic diets don't wreck lipids for most people, can improve insulin sensitivity, and don't appear to damage kidney function in people without pre-existing kidney disease. Medically supervised ketogenic programs have also reported improvements in weight, HbA1c, and triglycerides.
 
 For people with type 2 diabetes, the evidence actually holds up pretty well. Virta Health published follow-up data out to five years showing that many participants maintained substantial weight loss and reduced their medication burden significantly.
 
@@ -62,7 +62,7 @@ Kidney stones. This shows up in the research often enough that anyone with a sto
 
 Bone density gets murkier. Some studies suggest ketogenic diets may affect bone mineral density over time, possibly through calcium absorption or through the acidity load of high protein. The research is mixed. It is not proven, but it is worth monitoring, especially for women over 40.
 
-Cholesterol response is where things get personal. Most people on keto see triglycerides drop and HDL rise, which looks good. But roughly 5-10% of people are what researchers call "lean mass hyper-responders": their LDL can skyrocket into the 300s. Dave Feldman and Nick Norwitz have been researching this phenotype specifically. If you're in that group, "keto is fine for cholesterol" doesn't apply to you, and you need close monitoring.
+Cholesterol response is where things get personal. Most people on keto see triglycerides drop and HDL rise, which looks good. But some people are what researchers call "lean mass hyper-responders": their LDL can skyrocket. Dave Feldman and Nick Norwitz have been researching this phenotype specifically. If you're in that group, "keto is fine for cholesterol" doesn't apply to you, and you need close monitoring.
 
 Electrolytes are underrated. Chronic low-grade depletion of sodium, potassium, and magnesium is probably the most common reason people feel terrible after the initial keto honeymoon wears off. And feeling terrible leads to quitting. Consistent electrolyte tracking can resolve years of fatigue, muscle cramps, and brain fog. Something like [LMNT](https://www.amazon.com/s?k=LMNT+electrolytes&tag=contentportfo-20) or [Redmond Re-Lyte](https://www.amazon.com/s?k=Redmond+Re-Lyte+electrolytes&tag=contentportfo-20) runs about $30-45 a month and is worth it. *(This site may earn a commission on purchases made through these links.)*
 
@@ -72,7 +72,7 @@ Electrolytes are underrated. Chronic low-grade depletion of sodium, potassium, a
 
 Here's the pattern that matters most: the biggest long-term risk of keto isn't metabolic. It's restriction fatigue.
 
-Keto is one of the most restrictive dietary patterns with mainstream adoption. And restriction, held rigidly over years, tends to produce one of two outcomes: you become extremely good at it and prefer eating that way, or you eventually blow past your limits and rebound hard. The second scenario is common: someone maintains keto strictly for 18 months, loses 50 pounds, hits a frustrating stall, then deviates at a social event and never fully recovers their momentum.
+Keto is one of the most restrictive dietary patterns with mainstream adoption. And restriction, held rigidly over years, tends to produce one of two outcomes: you become extremely good at it and prefer eating that way, or you eventually blow past your limits and rebound hard. For example, suppose someone keeps strict keto for a long stretch, hits a frustrating stall, then deviates at a social event and struggles to get back on track.
 
 That's not a character flaw. That's just psychology.
 

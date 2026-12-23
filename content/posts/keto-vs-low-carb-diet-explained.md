@@ -33,7 +33,7 @@ Keto and low carb aren't enemies, and they're not the same thing either. They ex
 
 ## What "Low Carb" Actually Means (And Why No One Agrees)
 
-The frustrating truth is that "low carb" doesn't have a universally accepted clinical definition. Depending on who you ask, it can mean anything from 20 grams of net carbs per day to 150 grams. A 2022 review published in *Nutrients* defined low-carbohydrate diets as those providing less than 130 grams of carbohydrates per day, or less than 26% of total daily calories from carbs. By that standard, a lot of people eating what they'd call a "normal healthy diet" are already technically low carb.
+The frustrating truth is that "low carb" doesn't have a universally accepted clinical definition. Depending on who you ask, it can mean anything from 20 grams of net carbs per day to 150 grams. One commonly used definition sets the line at less than 130 grams of carbohydrates per day, or less than 26% of total daily calories from carbs. By that standard, a lot of people eating what they'd call a "normal healthy diet" are already technically low carb.
 
 Most low carb approaches land somewhere between 50 and 130 grams of net carbs per day. You're cutting out the obvious stuff: sugar, bread, pasta, most grains, liquid calories from juice and soda. You're eating more protein and fat. You may lose weight. You may feel better. But you're probably not in ketosis, and that's completely fine if ketosis isn't your goal.
 
@@ -93,7 +93,7 @@ This is the question that actually matters.
 - Have tried moderate low carb and hit a plateau without reaching their health goals
 - Find that a very clear, strict rule set is actually easier to stick to than a flexible one
 
-People differ in what approach works for them. Some thrive with the flexibility of staying under 100 grams of carbs daily. Others prefer the clarity of strict keto: if it might knock them out of ketosis, they don't eat it. Neither approach is superior in all situations. Research comparing the two directly shows that both produce meaningful weight loss and metabolic improvements over standard Western diets, with keto often showing faster short-term results that tend to converge with low carb by the 12-month mark.
+People differ in what approach works for them. Some thrive with the flexibility of staying under 100 grams of carbs daily. Others prefer the clarity of strict keto: if it might knock them out of ketosis, they don't eat it. Neither approach is superior in all situations. Both can lead to weight loss and metabolic improvements, and while keto often shows faster short-term results, the difference tends to narrow over time.
 
 If you're trying to decide, talk it through with a healthcare provider or registered dietitian, especially if you have an existing metabolic condition or take medications that interact with blood sugar changes.
 

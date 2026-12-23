@@ -79,13 +79,11 @@ Spread into the pan, smooth the top, and bake 20-25 minutes. The edges should lo
 
 Macros per square (estimate based on these exact ingredients): approximately 5-6g net carbs, 14g fat, 4g protein.
 
-**Worked examples:**
+**Substitution notes:**
 
-Batch baked at 350°F vs. 325°F: at the higher temp, edges were overdone and pulling from the pan after 22 minutes while the center was still wet. At 325°F, even bake across the whole pan in 23 minutes.
+Swapping the butter for coconut oil is possible, but expect a greasier texture, a less pronounced chocolate flavor, and squares that may not hold together as cleanly.
 
-Reader substitution test: swapped butter for coconut oil, kept everything else identical. Texture was greasier, the chocolate flavor was less pronounced, and the squares didn't hold together as cleanly when refrigerated. Not unusable, just inferior.
-
-Erythritol-only sweetener vs. Lakanto blend: erythritol produced a noticeably cooling, slightly chemical aftertaste on the back of the palate. Lakanto version tasted significantly more like actual brownies to three out of four people who tried both blind.
+Erythritol on its own can leave a noticeable cooling aftertaste. A blend such as Lakanto may taste closer to a conventional brownie.
 
 Get a [kitchen scale](https://www.amazon.com) if you're measuring almond flour by cup, since volume measurements for nut flours vary by as much as 20% depending on how packed the bag is, which throws off your texture.
 
@@ -95,9 +93,9 @@ The most common failure mode is overbaking. Almond flour doesn't signal "done" t
 
 Second most common: too much coconut flour. Even one tablespoon over the 2-3 tablespoon ceiling creates a dry, almost crumbly result that absorbs moisture from the air and gets worse over two days.
 
-As Dr. Sarah Hallberg, who spent years studying nutritional ketosis at Indiana University Health before her passing, observed in her clinical work: people underestimate how differently low-carb baked goods respond to heat and moisture compared to conventional ones. The margin for error is narrower because there's no gluten network to provide structure.
+Low-carb baked goods respond differently to heat and moisture compared to conventional ones. The margin for error is narrower because there's no gluten network to provide structure.
 
-Maria Emmerich, author of "Simply Keto" and one of the more technically rigorous keto recipe developers working today, recommends chilling batter-based keto baked goods for 10 minutes before baking to let nut flours absorb liquid more completely. Chilling batter helps texture, though it adds a step most people skip.
+Chilling batter-based keto baked goods for 10 minutes before baking can let nut flours absorb liquid more completely. It helps texture, though it adds a step most people skip.
 
 Test your sweetener in a small trial batch before committing to a full recipe if you're switching brands, because the sweetness intensity varies more than you'd expect between monk fruit ratios.
 

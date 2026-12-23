@@ -64,7 +64,7 @@ It helps to keep both on hand, since they do different jobs. For baking, allulos
 
 That said, erythritol has a noticeable cooling sensation, especially in unbaked or no-heat applications like frosting or mousse. Some people don't mind it. Others find it unpleasant. And a small subset of people get digestive issues even with erythritol, particularly at higher amounts.
 
-There's also been a 2023 study from the Cleveland Clinic suggesting a possible association between high erythritol blood levels and cardiovascular events. The research is preliminary, the methodology involved feeding people large boluses of erythritol rather than typical dietary amounts, and the scientific community hasn't reached consensus. Still, it's worth knowing about. If you're eating erythritol-heavy products daily in large quantities, it's a reasonable thing to discuss with your doctor.
+There's also been a 2023 study from the Cleveland Clinic suggesting a possible association between high erythritol blood levels and cardiovascular events. The research is preliminary, and the scientific community hasn't reached consensus. Still, it's worth knowing about. If you're eating erythritol-heavy products daily in large quantities, it's a reasonable thing to discuss with your doctor.
 
 **Stevia** is familiar, widely available, and zero-glycemic. The problem is the taste. Pure stevia has a distinct bitterness and licorice-adjacent aftertaste that many people find difficult to work around, especially in larger amounts or baked goods. Liquid stevia in small doses, say, two drops in coffee, works fine. Trying to bake a cheesecake sweetened primarily with stevia is an exercise in frustration.
 

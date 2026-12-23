@@ -81,11 +81,11 @@ Cook for about 90 seconds on the first side until the bottom is golden. Golden h
 | --- | --- | --- | --- | --- | --- |
 | Almond flour | Neutral, slightly buttery | Best consistency | Retains moisture well | ~$0.25 | Recommended; prevents dryness |
 | Coconut flour | Varies | Chalky if too much used | Absorbs excess moisture | Lower | Requires half the amount; creates thin pancakes |
-| Flax | - | - | - | - | Tested but not recommended |
-| Keto-specific blend | - | - | - | - | Tested but not recommended |
+| Flax | - | - | - | - | Not recommended |
+| Keto-specific blend | - | - | - | - | Not recommended |
 | Crushed pork rinds | - | - | - | - | Not recommended |
 
-Common keto flours include almond, coconut, flax, and commercial keto-specific blends. Crushed pork rinds are sometimes used but aren't recommended. Almond flour gave the best taste and texture consistency. It has a neutral, slightly buttery flavor, and the fat content keeps the pancakes from drying out like they do with coconut flour, which absorbs way too much moisture and turns them chalky.
+Common keto flours include almond, coconut, flax, and commercial keto-specific blends. Crushed pork rinds are sometimes used but aren't recommended. Almond flour is the recommended choice for taste and consistent texture. It has a neutral, slightly buttery flavor, and the fat content keeps the pancakes from drying out like they can with coconut flour, which absorbs way too much moisture and can turn them chalky.
 
 Coconut flour looks good on paper because it's cheap and has more fiber, but you have to use way less of it (usually around half a tablespoon instead of two), which means either changing the whole ratio or dealing with ultra-thin pancakes that are basically scrambled eggs with structure.
 
