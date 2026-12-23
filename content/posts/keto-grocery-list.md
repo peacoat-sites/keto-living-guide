@@ -153,6 +153,12 @@ Pre-shredded cheese often has potato starch or cellulose to prevent clumping. It
 
 The real secret to a good keto grocery list is that it becomes automatic fast. After four or five consistent weekly trips, you'll stop second-guessing yourself in the dairy aisle and move through the store with a pattern you trust. The first few trips are the hardest. Build your list before you leave the house, stick to the perimeter of the store (that's where meat, fish, eggs, and produce live), and don't shop hungry. Your future self, standing at the checkout with a cart that actually makes sense, will thank you. Working with a dietitian or your doctor when making significant dietary changes is a smart move, especially if you're managing a health condition.
 
+## Further reading
+
+- [Diet Review: Ketogenic Diet for Weight Loss (Harvard T.H. Chan School of Public Health)](https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/ketogenic-diet/)
+- [Dietary Fats (MedlinePlus)](https://medlineplus.gov/dietaryfats.html)
+- [Aspartame and Other Sweeteners in Food (FDA)](https://www.fda.gov/food/food-additives-petitions/aspartame-and-other-sweeteners-food)
+
 ---
 
 *Photo: [Anna Shvets](https://www.pexels.com/@shvetsa) via Pexels*

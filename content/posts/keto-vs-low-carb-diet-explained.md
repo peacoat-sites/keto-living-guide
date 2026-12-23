@@ -113,6 +113,12 @@ Once you've thought through your goals, here's how to actually move forward with
 
 Both approaches have genuine value. The difference between them isn't just a number on a nutrition label. It's about metabolic state, flexibility, the therapeutic applications you're targeting, and what you can realistically maintain. Start with honest self-assessment about your goals, run a proper trial, track what's actually happening in your body, and give yourself permission to adjust. No single approach works perfectly for everyone, and the most useful thing you can do is treat this as an experiment with yourself as the subject, not a moral test you pass or fail.
 
+## Further reading
+
+- [Diet Review: Ketogenic Diet for Weight Loss (Harvard T.H. Chan School of Public Health)](https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/ketogenic-diet/)
+- [Batch et al. (2020), Cureus: Advantages and Disadvantages of the Ketogenic Diet: A Review Article](https://doi.org/10.7759/cureus.9639)
+- [Paoli et al. (2013), European Journal of Clinical Nutrition: Beyond weight loss: a review of the therapeutic uses of very-low-carbohydrate (ketogenic) diets](https://doi.org/10.1038/ejcn.2013.116)
+
 ---
 
 *This article is for general informational purposes only and does not constitute medical or dietary advice. Always consult a licensed healthcare provider or registered dietitian before making significant changes to your diet, especially if you have a medical condition.*

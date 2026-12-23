@@ -188,6 +188,11 @@ Salad dressings are one of the easiest places to pick up hidden carbs. "Low-fat"
 
 The foods allowed on keto aren't a restricted, joyless list. They're a framework that, once you internalize it, makes grocery shopping and cooking feel intuitive rather than stressful. Start with the staples: eggs, fatty meat, leafy greens, avocado, butter, cheese, and olive oil. Build meals from those building blocks. Check labels on anything processed. Give yourself two to three weeks to adapt before judging how you feel. The learning curve is real but short, and what's on the other side of it, steady energy, reduced hunger, and a pantry full of satisfying food, is worth the effort.
 
+## Further reading
+
+- [Diet Review: Ketogenic Diet for Weight Loss (Harvard T.H. Chan School of Public Health)](https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/ketogenic-diet/)
+- [Aspartame and Other Sweeteners in Food (FDA)](https://www.fda.gov/food/food-additives-petitions/aspartame-and-other-sweeteners-food)
+
 ---
 
 *Photo: [Ivan Vi](https://www.pexels.com/@juanvidas) via Pexels*

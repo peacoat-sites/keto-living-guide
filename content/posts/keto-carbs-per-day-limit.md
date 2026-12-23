@@ -115,6 +115,11 @@ For weight loss or metabolic health (not medical treatment), standard keto is wh
 
 The label number matters, but context matters more. Twenty grams of carbs from broccoli and spinach is not the same as 20 grams from a keto cookie, even on paper. Find a carb level that keeps you in ketosis consistently, that you can actually stick to, and that makes you feel better than before. That's going to be a different number for you than for your coworker or someone in an online forum. Give it a few weeks, track honestly, and let your body show you where it lands. If you're managing a specific health condition, bring your numbers to a registered dietitian or your doctor.
 
+## Further reading
+
+- [Taboulet et al. (2007), Diabetes & Metabolism: Correlation between urine ketones (acetoacetate) and capillary blood ketones (3-beta-hydroxybutyrate) in hyperglycaemic patients](https://doi.org/10.1016/j.diabet.2006.11.006)
+- [Musa-Veloso et al. (2002), American Journal of Clinical Nutrition: Breath acetone is a reliable indicator of ketosis in adults consuming ketogenic meals](https://doi.org/10.1093/ajcn/76.1.65)
+
 ---
 
 *This article is for general informational purposes only and does not constitute medical or dietary advice. Always consult a licensed healthcare provider or registered dietitian before making significant changes to your diet, especially if you have a medical condition.*

@@ -160,6 +160,12 @@ The transition into ketosis is one of the harder parts. People who quit during w
 - [LMNT](https://amzn.to/placeholder)
 - [Doctor's Best High Absorption Magnesium](https://amzn.to/placeholder)
 
+## Further reading
+
+- [Fluid and Electrolyte Balance (MedlinePlus)](https://medlineplus.gov/fluidandelectrolytebalance.html)
+- [Diet Review: Ketogenic Diet for Weight Loss (Harvard T.H. Chan School of Public Health)](https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/ketogenic-diet/)
+- [Sodium (MedlinePlus)](https://medlineplus.gov/sodium.html)
+
 ---
 
 *This article is for general informational purposes only and does not constitute medical or dietary advice. Always consult a licensed healthcare provider or registered dietitian before making significant changes to your diet, especially if you have a medical condition.*

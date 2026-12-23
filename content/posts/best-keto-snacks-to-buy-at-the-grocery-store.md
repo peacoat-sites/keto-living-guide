@@ -134,6 +134,12 @@ The research here is mixed on whether certain "keto" products belong in the cate
 
 The snack question sounds small, but it often makes or breaks long-term adherence. Hunger between meals is where adherence typically weakens. Having satisfying snacks on hand makes it easier to avoid impulsive choices. If the only thing in arm's reach is a mystery protein bar you're not sure about, the vending machine starts looking reasonable. Stock deliberately, read labels skeptically, and don't let the word "keto" on a package do your thinking for you. As always, if you have specific health conditions or are managing anything metabolically complex, working with a registered dietitian or your doctor before making significant dietary changes is worth it, not just a disclaimer.
 
+## Further reading
+
+- [How to Understand and Use the Nutrition Facts Label (FDA)](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label)
+- [How Allulose Is Declared on Nutrition Labels (FDA guidance)](https://www.fda.gov/media/123342/download)
+- [Aspartame and Other Sweeteners in Food (FDA)](https://www.fda.gov/food/food-additives-petitions/aspartame-and-other-sweeteners-food)
+
 ---
 
 *This article is for general informational purposes only and does not constitute medical or dietary advice. Always consult a licensed healthcare provider or registered dietitian before making significant changes to your diet, especially if you have a medical condition.*

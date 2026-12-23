@@ -79,6 +79,11 @@ One underrated fat source: macadamia nuts. They're the closest nut to olive oil 
 
 The honest answer to "what are the best fats on keto" is that you want a mix: mostly monounsaturated fats from olive oil and avocado, a reasonable amount of saturated fat from quality animal sources and coconut products, omega-3s from fatty fish or a supplement, and not much from refined seed oils if you can help it. That's not complicated. The complicated part is actually eating that way consistently in a world where most processed food is made with cheap seed oils and most restaurants cook with whatever's cheapest. Focus on what you control at home, and don't stress the rest too hard.
 
+## Further reading
+
+- [Sacks et al. (2017), Circulation: Dietary Fats and Cardiovascular Disease: A Presidential Advisory From the American Heart Association](https://www.ahajournals.org/doi/10.1161/cir.0000000000000510)
+- [Dietary Fats (MedlinePlus)](https://medlineplus.gov/dietaryfats.html)
+
 *(This site may earn a commission on purchases made through links in this article.)*
 
 ---

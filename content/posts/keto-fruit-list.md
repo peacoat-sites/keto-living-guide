@@ -126,6 +126,11 @@ For **texture and bulk in fruit salads**, cucumber (yes) and jicama both have mi
 
 The honest version of keto fruit guidance isn't "eat no fruit ever" or "fruit is natural so eat as much as you want." It's "know your numbers, pick your battles, and spend your carb budget where it earns you the most." For most people, a half-cup of raspberries over full-fat yogurt fits keto comfortably and doesn't require any sacrifice worth grieving. That's not deprivation. That's just eating with intention. As always, if you have specific health conditions or are working with a clinician on your diet, loop them in before making significant changes.
 
+## Further reading
+
+- [Jennings et al. (2014), The Journal of Nutrition: Intakes of Anthocyanins and Flavones Are Associated with Biomarkers of Insulin Resistance and Inflammation in Women](https://doi.org/10.3945/jn.113.184358)
+- [Basu et al. (2010), The Journal of Nutrition: Blueberries Decrease Cardiovascular Risk Factors in Obese Men and Women with Metabolic Syndrome](https://doi.org/10.3945/jn.110.124701)
+
 ---
 
 *Photo: [Ar kay](https://www.pexels.com/@ar-kay-768552413) via Pexels*

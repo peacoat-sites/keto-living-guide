@@ -94,6 +94,12 @@ If you're doing this thoughtfully, with real food, actual monitoring, and a doct
 
 Get the bloodwork. Eat the vegetables. And don't let anyone, including this article, make you feel certain about something the science is still working out.
 
+## Further reading
+
+- [Diet Review: Ketogenic Diet for Weight Loss (Harvard T.H. Chan School of Public Health)](https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/ketogenic-diet/)
+- [Sacks et al. (2017), Circulation: Dietary Fats and Cardiovascular Disease: A Presidential Advisory From the American Heart Association](https://www.ahajournals.org/doi/10.1161/cir.0000000000000510)
+- [Westman et al. (2007), American Journal of Clinical Nutrition: Low-carbohydrate nutrition and metabolism](https://doi.org/10.1093/ajcn/86.2.276)
+
 ---
 
 *Photo: [Jess Loiterton](https://www.pexels.com/@jess-vide) via Pexels*

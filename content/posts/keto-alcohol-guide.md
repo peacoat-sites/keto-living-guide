@@ -84,6 +84,10 @@ At a wedding or holiday event: Champagne or brut prosecco is fine for toasts. Cl
 
 Occasional, intentional drinking is very different from nightly habits. One or two low-carb drinks on a Friday doesn't undo the week. Three cocktails every night, with the usual late-night snacking and poor sleep that follows, absolutely does.
 
+## Further reading
+
+- [Alcohol's Effects on Health (NIAAA)](https://www.niaaa.nih.gov/alcohols-effects-health)
+
 ---
 
 *Photo: [Karolina Grabowska www.kaboompics.com](https://www.pexels.com/@karola-g2) via Pexels*

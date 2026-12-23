@@ -23,3 +23,8 @@ Answer honestly. You'll get a real sense of how well keto fits your life right n
 {{< quiz >}}
 
 This isn't a final judgment. People who land in the middle often succeed once they have a solid plan and a fridge that isn't full of pasta. Ready to try? The [keto food database](/keto-food-database/) and beginner meal plan are where you should start.
+
+## Further reading
+
+- [Diet Review: Ketogenic Diet for Weight Loss (Harvard T.H. Chan School of Public Health)](https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/ketogenic-diet/)
+- [Batch et al. (2020), Cureus: Advantages and Disadvantages of the Ketogenic Diet: A Review Article](https://doi.org/10.7759/cureus.9639)

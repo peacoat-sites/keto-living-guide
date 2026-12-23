@@ -109,6 +109,12 @@ For real confirmation:
 
 Your timeline into ketosis is yours. It won't look exactly like your friend's or some influencer's transformation post. What matters is that you're measuring, adjusting, and giving your body enough time to make a real metabolic shift before drawing conclusions. Two weeks of honest, consistent effort is a fair test. Most people who "tried keto and it didn't work" quit during the exact window when things were about to change.
 
+## Further reading
+
+- [Taboulet et al. (2007), Diabetes & Metabolism: Correlation between urine ketones (acetoacetate) and capillary blood ketones (3-beta-hydroxybutyrate) in hyperglycaemic patients](https://doi.org/10.1016/j.diabet.2006.11.006)
+- [Musa-Veloso et al. (2002), American Journal of Clinical Nutrition: Breath acetone is a reliable indicator of ketosis in adults consuming ketogenic meals](https://doi.org/10.1093/ajcn/76.1.65)
+- [Ketones in Urine Test (MedlinePlus)](https://medlineplus.gov/lab-tests/ketones-in-urine/)
+
 ---
 
 *Photo: [Nataliya Vaitkevich](https://www.pexels.com/@n-voitkevich) via Pexels*

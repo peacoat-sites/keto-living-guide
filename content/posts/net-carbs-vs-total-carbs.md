@@ -115,6 +115,11 @@ The most common mistake isn't picking the wrong method. It's picking net carbs a
 
 Carb counting on keto doesn't need to be complicated, and for most people eating mostly real food, it isn't. Meat, fish, eggs, cheese, leafy greens, cruciferous vegetables, nuts, seeds, avocado: none of these require a spreadsheet or fiber debates. The math only gets messy when packaged products show up, which is worth remembering the next time a shiny keto bar claims 2 grams of net carbs. The method that keeps you in ketosis consistently, total or net, is always the right one.
 
+## Further reading
+
+- [Witkowski et al. (2023), Nature Medicine: The artificial sweetener erythritol and cardiovascular event risk](https://doi.org/10.1038/s41591-023-02223-9)
+- [Dietary Fiber (MedlinePlus)](https://medlineplus.gov/dietaryfiber.html)
+
 ---
 
 *Photo: [Silviu Din](https://www.pexels.com/@silviu-din-1620549) via Pexels*

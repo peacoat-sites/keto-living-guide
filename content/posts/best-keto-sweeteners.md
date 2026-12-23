@@ -110,6 +110,12 @@ Swapping sweeteners isn't always a one-to-one trade. Here's how to approach it p
 
 The sweetener landscape is crowded with products designed to look good on a shelf rather than work well in your body. Allulose and monk fruit extract are the strongest options for most people right now, erythritol is a reasonable workaround with known trade-offs, and maltitol belongs back in 2003 where it came from. Start with the basics, test your own tolerance, and treat the fancy blends as something to earn after you know how your body handles the components separately. Your keto brownie will taste better for it.
 
+## Further reading
+
+- [Aspartame and Other Sweeteners in Food (FDA)](https://www.fda.gov/food/food-additives-petitions/aspartame-and-other-sweeteners-food)
+- [Witkowski et al. (2023), Nature Medicine: The artificial sweetener erythritol and cardiovascular event risk](https://doi.org/10.1038/s41591-023-02223-9)
+- [How Allulose Is Declared on Nutrition Labels (FDA guidance)](https://www.fda.gov/media/123342/download)
+
 ---
 
 *Photo: [Leeloo The First](https://www.pexels.com/@leeloothefirst) via Pexels*

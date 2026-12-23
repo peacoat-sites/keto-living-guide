@@ -78,6 +78,10 @@ Long-term keto maintenance is possible for some people, and some feel better on 
 
 The most durable transformations aren't built on perfection. They're built on understanding what you're eating and why, and on continuing to show up even when the scale stalls.
 
+## Further reading
+
+- [Diet Review: Ketogenic Diet for Weight Loss (Harvard T.H. Chan School of Public Health)](https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/ketogenic-diet/)
+
 ---
 
 *This article is for general informational purposes only and does not constitute medical or dietary advice. Always consult a licensed healthcare provider or registered dietitian before making significant changes to your diet, especially if you have a medical condition.*

@@ -131,6 +131,12 @@ The supplement market around keto is bloated with products you don't need. Here'
 
 Thirty days on keto won't transform your health if you approach it like a temporary challenge with a finish line. The people who get the most out of it treat the first month as a learning period: figuring out what they like, what their body responds to, and what a sustainable version of low-carb eating looks like for their actual life. The plan matters a lot less than the framework you build around it.
 
+## Further reading
+
+- [Diet Review: Ketogenic Diet for Weight Loss (Harvard T.H. Chan School of Public Health)](https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/ketogenic-diet/)
+- [Fluid and Electrolyte Balance (MedlinePlus)](https://medlineplus.gov/fluidandelectrolytebalance.html)
+- [How to Understand and Use the Nutrition Facts Label (FDA)](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label)
+
 *Photo: [Daniel Torobekov](https://www.pexels.com/@alohaphotostudio) via Pexels*
 
 ---
