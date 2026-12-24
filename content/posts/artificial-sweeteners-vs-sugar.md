@@ -21,7 +21,7 @@ faqs:
   - q: "Do sweeteners cause sugar cravings?"
     a: "The evidence is inconsistent. Some people report that sweet tastes keep cravings active, while others find sweeteners help them avoid sugar. Pay attention to your own pattern and cut back if sweetness triggers overeating."
   - q: "Is erythritol safe to eat every day?"
-    a: "The question isn't resolved. A 2023 study linked higher blood erythritol with cardiovascular events,"
+    a: "The question isn't resolved. A 2023 study linked higher blood erythritol with cardiovascular events, but it couldn't show that erythritol caused them. If you have heart disease, a clotting problem, or several risk factors, ask your doctor before using it every day."
 ---
 
 Artificial sweeteners are not a free pass, and they're not poison either. For most people trying to cut sugar, swapping in a zero-calorie sweetener lowers calorie and carb intake without a meaningful blood sugar spike, and the best long-term evidence doesn't show it backfiring for weight. The real question is which sweetener, how much, and whether it keeps you wanting sweet things.
@@ -111,7 +111,7 @@ None of this replaces individual medical advice. If you have diabetes, kidney di
 
 - [World Health Organization](https://www.who.int/publications/i/item/9789240073616): "Use of non-sugar sweeteners: WHO guideline" (2023).
 - [U.S. Food and Drug Administration](https://www.fda.gov/food/food-additives-petitions/high-intensity-sweeteners): High-intensity sweeteners and the list of approved sweeteners.
-- [Nature Medicine](https://www.nature.com/nm/): Witkowski et al., 2023, on erythritol and cardiovascular event risk.
+- [Nature Medicine](https://www.nature.com/articles/s41591-023-02223-9): Witkowski et al., 2023, on erythritol and cardiovascular event risk.
 - [American Diabetes Association](https://diabetes.org): Guidance on sugar substitutes and nutrition for people with diabetes.
 
 

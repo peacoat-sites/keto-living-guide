@@ -16,7 +16,7 @@ faqs:
   - q: "Do artificial sweeteners kick you out of ketosis?"
     a: "Most don't, because they contain no digestible carbohydrate. Maltitol is the main exception, and packet sweeteners with dextrose or maltodextrin add a little carbohydrate."
   - q: "Which sweetener causes the least bloating?"
-    a: "Pure stevia or monk fruit extract usually causes the least, since the amounts are tiny. Erythritol is generally better tolerated than ma"
+    a: "Pure stevia or monk fruit extract usually causes the least, since the amounts are tiny."
 ---
 
 Most people who use artificial sweeteners in normal amounts won't notice any harm. That's the honest starting point. The loudest claims (cancer, wrecked gut, insulin spikes from a diet soda) are either weak, dose-dependent far beyond real intake, or unproven in humans. But "mostly fine" isn't "free of side effects," and a few of the real ones, especially digestive trouble from sugar alcohols, hit keto dieters constantly.

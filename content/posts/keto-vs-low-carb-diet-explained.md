@@ -18,7 +18,7 @@ faqs:
  - q: "What foods are allowed on keto that aren't on low carb?"
    a: "That's actually the wrong direction. Keto is the more restrictive of the two. Low carb allows foods that keto generally excludes: moderate amounts of fruit, legumes like lentils or chickpeas, some root vegetables, small servings of whole grains, and more flexibility with dairy. Keto typically limits you to non-starchy vegetables, meat, fish, eggs, full-fat dairy, nuts, seeds, and healthy fats, with very limited exceptions."
  - q: "Will I lose muscle on keto?"
-   a: "Not necessarily, but it requires attention. Very low carb diets can be muscle-sparing when protein intake is adequate, typically 1.2 to 1.6 grams per kilogram of body weight daily, and when you're resistance training. The concern about muscle loss on keto often comes from early studies where protein was too low, or from individuals who weren't strength training. If you're eating enough protein and lifting weights, you can preserve lean mass on keto. Some studies actually show favorable outcomes for body composition, with fat loss exceeding muscle retention at a higher ratio than calorie restri"
+   a: "Not necessarily, but it requires attention. Very low carb diets can be muscle-sparing when protein intake is adequate, typically 1.2 to 1.6 grams per kilogram of body weight daily, and when you're resistance training. The concern about muscle loss on keto often comes from early studies where protein was too low, or from individuals who weren't strength training. If you're eating enough protein and lifting weights, you can preserve lean mass on keto."
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
