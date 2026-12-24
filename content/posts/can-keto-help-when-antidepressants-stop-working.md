@@ -2,7 +2,7 @@
 title: "Can Keto Help When Antidepressants Stop Working?"
 date: 2026-08-10T13:59:38.309672+00:00
 draft: false
-description: "Can Keto Help When Antidepressants Stop Working? Explore how ketogenic diets may support mental health and offer alternative approaches when medications plateau"
+description: "Explore how ketogenic diets may support mental health and offer alternative approaches when medications plateau."
 image: "/img/heroes/7890166.jpg"
 categories: ["trending"]
 tags: ["mental health", "health conditions"]

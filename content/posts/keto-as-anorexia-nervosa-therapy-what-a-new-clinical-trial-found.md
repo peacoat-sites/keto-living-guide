@@ -2,7 +2,7 @@
 title: "Keto as Anorexia Nervosa Therapy: What a New Clinical Trial Found"
 date: 2026-06-21T15:01:04.712496+00:00
 draft: false
-description: "Researchers tested the ketogenic diet as a therapy for anorexia nervosa. Discover what a new clinical trial found about its safety, feasibility, and potential b"
+description: "Researchers tested the ketogenic diet as a therapy for anorexia nervosa."
 image: "/img/heroes/16845479.jpg"
 categories: ["trending"]
 tags: ["mental health", "health conditions"]

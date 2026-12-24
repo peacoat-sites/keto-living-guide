@@ -1,8 +1,8 @@
 ---
-title: "Low-Protein Keto Weight Loss May Come From Liver Stress"
+title: "Low-Protein Keto Diet Study: Weight Loss in Mice Tied to Liver Stress"
 date: 2026-12-12T06:08:59.377384+00:00
 draft: false
-description: "Low-protein keto diets may cause liver stress during weight loss. Discover how insufficient protein affects your liver function and overall health on ketogenic"
+description: "Mice on a very low-protein keto diet lost weight, but the cause looked like liver stress. What the study found and why it may not apply to people."
 image: "/img/heroes/33815578.jpg"
 categories: ["trending"]
 tags: ["side effects", "protein", "health conditions"]

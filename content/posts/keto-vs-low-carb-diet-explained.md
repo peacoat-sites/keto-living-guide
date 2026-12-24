@@ -2,7 +2,7 @@
 title: "Why Keto and Low Carb Diets Aren't the Same Thing"
 date: 2026-06-01T15:37:24.178437+00:00
 draft: false
-description: "Discover the key differences between keto and low carb diets, how each affects your body, and which approach may work best for your health and weight loss goals"
+description: "Discover the key differences between keto and low carb diets and how each affects your body, plus which may suit your health and weight loss goals."
 image: "/img/heroes/15306424.jpg"
 categories: ["basics"]
 tags: ["ketosis", "weight loss", "fats"]
