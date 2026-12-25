@@ -2,7 +2,7 @@
 title: "Fluffy Keto Pancakes: The Easy Low-Carb Breakfast"
 date: 2026-07-03T14:54:32.627574+00:00
 draft: false
-description: "Keto pancakes need four eggs, almond flour, coconut oil and vanilla. Blend the eggs, cook on medium-low heat, and flip after about 90 seconds."
+description: "Fluffy low-carb keto pancakes from eggs and almond flour, about 1 gram of net carbs each. Blend well, cook on medium-low, flip after 90 seconds."
 image: "/img/heroes/600618.jpg"
 categories: ["recipes"]
 tags: ["recipes", "breakfast", "baking"]
@@ -20,14 +20,14 @@ faqs:
   - q: "Can I make these vegan or dairy-free?"
     a: "You need eggs for the structure to work. A flax egg or chia egg is the usual substitute, but it gels instead of setting and traps no air, so it does not bind or firm up the way whole eggs do. Expect a fragile, gummy pancake that is hard to flip. This recipe is built around eggs, so if you must avoid them, treat any substitute as a separate experiment and start with a small batch."
   - q: "How many carbs are actually in these?"
-    a: "Four eggs, two tablespoons of almond flour, one tablespoon of coconut oil (which has zero carbs), and a tiny bit of vanilla and sweetener comes to about 3.5 to 4 grams of net carbs per pancake, depending on which sweetener. The almond flour contributes most of them, and eggs are nearly zero. This assumes you're not loading them with a cup of syrup, which would blow that up."
+    a: "Four eggs, two tablespoons of almond flour, one tablespoon of coconut oil (which has zero carbs), and a tiny bit of vanilla and sweetener comes to about 3 grams of net carbs for the whole batch. Split into three or four pancakes, that is roughly 1 gram each, based on USDA values for eggs and almond flour. This assumes you're not loading them with a cup of syrup, which would blow that up."
   - q: "Do I need special keto pancake mix?"
     a: "No. Save your money. A box of keto pancake mix costs $8 to $12 and makes four to six batches. This recipe costs about two bucks in ingredients per batch and tastes better because you control it. The specialty stuff exists because marketing, not because you need it."
   - q: "How do you make fluffy low carb keto pancakes?"
     a: "Blend four large eggs for about 30 seconds to add air, then blend in two tablespoons of almond flour, melted coconut oil or butter, and vanilla. Cook about a quarter inch thick in a buttered nonstick skillet over medium-low heat. Give the first side about 90 seconds until golden, then 60 seconds on the second. They will be denser and richer than regular pancakes, but not rubbery."
   - q: "How long do keto pancakes last in the fridge?"
     a: "Cooked keto pancakes keep for about three days refrigerated in a sealed container. They can be reheated in a 300°F oven for about six minutes. Freezing works too, but the pancakes turn denser."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-24T16:00:00Z
 ---
 
 Keto pancakes can easily turn out dense and eggy if the technique isn't right, with a texture more like slightly sweet rubber.
