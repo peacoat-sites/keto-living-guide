@@ -13,6 +13,10 @@ author_bio: "Keto Living Guide Editorial Team is the single byline for every art
 slug: "blood-ketone-levels-chart"
 affiliate_disclosure: false
 faqs:
+  - q: "What are normal ketone levels?"
+    a: "Below 0.5 mmol/L on a blood meter is normal for someone who eats carbs. On a ketogenic diet, 0.5 to 3.0 mmol/L is the usual range for nutritional ketosis. A reading of 3.0 or more is high and needs medical advice if you have diabetes, take an SGLT2 drug, are pregnant or breastfeeding, or feel unwell."
+  - q: "What does a ketone reading of 0.2 mean?"
+    a: "A blood reading of 0.2 mmol/L is normal and means you are not in ketosis. If you are trying to get there, check for hidden carbs and give it more time. A low reading is not a health problem in itself."
   - q: "What is a good ketone level for weight loss?"
     a: "Honestly, anywhere above 0.5 mmol/L is working. Most research on weight loss doesn't show a meaningful difference between 0.5 and 3.0 mmol/L outcomes. Consistency with your diet and a calorie deficit matter far more than hitting a specific number."
   - q: "Why are my ketones higher in the afternoon than in the morning?"
@@ -23,9 +27,21 @@ faqs:
     a: "Probably not, unless you're doing keto for a specific therapeutic reason (epilepsy management, cancer metabolic therapy) or you're troubleshooting a stall. Plenty of people do keto effectively by tracking carbs and paying attention to how they feel. Testing is a tool, not a requirement."
   - q: "Why did my ketones drop after I started exercising more?"
     a: "High-intensity exercise burns through ketones quickly and can temporarily drop your BHB reading. Paradoxically, this is a sign things are working: your muscles are using the ketones you're producing. Lower readings post-exercise don't mean you're out of ketosis; they mean your body is actually consuming what it makes."
-lastmod: 2026-12-22T12:00:00Z
+lastmod: 2026-12-26T20:00:00Z
 ---
 Most people testing ketones for the first time have no idea what number they're looking at. They prick their finger, get a reading of 0.4 mmol/L, and either panic that it's too low or assume they've failed keto entirely. This confusion is fixable with just a little context.
+
+## Ketone levels chart
+
+| Blood ketones (mmol/L) | What it means | What to do |
+| --- | --- | --- |
+| Below 0.5 | Normal for someone eating carbs. Not in ketosis | Nothing, or keep going if you just started keto |
+| 0.5 to 1.5 | Light to moderate nutritional ketosis | Carry on. This range counts |
+| 1.5 to 3.0 | Deeper nutritional ketosis | Carry on. Higher is not better |
+| 3.0 and above | High. Doctors use this level when they diagnose ketoacidosis | Call a doctor now if you have diabetes, take an SGLT2 drug, are pregnant or breastfeeding, or feel unwell |
+| Above 6.0 | Counts as severe in someone with ketoacidosis | Get medical help the same day |
+
+Normal blood ketones are [below 0.5 mmol/L](https://www.frontiersin.org/articles/10.3389/fphys.2023.1195702/full), and nutritional ketosis is usually defined as [0.5 to 3 mmol/L](https://www.healthline.com/nutrition/ideal-ketosis-level-for-weight-loss). The two high rows come from the [diabetic ketoacidosis criteria](https://www.ccjm.org/content/92/3/152) doctors use. Vomiting, belly pain, fast breathing or confusion means the emergency room at any reading.
 
 So let's talk about what blood ketone numbers actually mean, where the ranges come from, and how to use them without driving yourself crazy.
 
@@ -59,12 +75,12 @@ Your BHB levels fluctuate throughout the day and across the week. You'll typical
 
 | Ketone Meter Type | Accuracy | Strip Cost | Best For | Limitations |
 | --- | --- | --- | --- | --- |
-| Blood (Keto-Mojo) | High, independently validated | ~$1 per strip (bulk) | Precise ketone tracking | Ongoing strip cost |
-| Blood (Precision Xtra) | High | $3-$5 per strip | Precise ketone tracking | Higher strip cost |
-| Urine (Ketostix) | Reliable early on | <$1 per strip | First few weeks only | Unreliable after fat adaptation |
+| Blood (Keto-Mojo) | High, independently validated | Lower, especially in bulk | Precise ketone tracking | Ongoing strip cost |
+| Blood (Precision Xtra) | High | Higher | Precise ketone tracking | Higher strip cost |
+| Urine (Ketostix) | Reliable early on | Lowest | First few weeks only | Unreliable after fat adaptation |
 | Breath (Biosense/Ketonix) | Correlates with BHB | No recurring strips | Trend tracking without cost | Indirect measurement, less precise |
 
-Blood ketone testing is accurate but not cheap. The Keto-Mojo meter is currently the most popular choice among people doing this seriously, and for good reason: it's been independently validated, and the strips cost around $1 each when you buy in bulk (the GK+ bundle with glucose strips runs about $50 upfront). That's significantly cheaper than older options like Precision Xtra, where strips have historically run $3 to $5 each.
+Blood ketone testing is accurate but not cheap. The Keto-Mojo meter is currently the most popular choice among people doing this seriously, and for good reason: it's been independently validated and its strips usually cost less than those for older meters like Precision Xtra. Compare the price per strip before you buy, because strips cost far more over time than the meter.
 
 Urine strips like Ketostix are cheap, but they stop working reliably once you're fat-adapted. Your body stops excreting as many ketones in urine as it learns to use them efficiently. Many people think they've "fallen out of ketosis" when their urine strips go from dark purple to light pink, when actually they've just become more metabolically efficient. Don't rely on urine strips past the first few weeks.
 
@@ -86,6 +102,8 @@ The chart is a starting point, not a scorecard. Some people obsess over hitting 
 
 ## Sources
 
+- [An open-label, acute clinical trial in adults to assess ketone levels](https://www.frontiersin.org/articles/10.3389/fphys.2023.1195702/full), Frontiers in Physiology
+- [What's the Ideal Ketosis Level for Weight Loss?](https://www.healthline.com/nutrition/ideal-ketosis-level-for-weight-loss), Healthline
 - [Hyperglycemic crises in adults: A look at the 2024 consensus report](https://www.ccjm.org/content/92/3/152), Cleveland Clinic Journal of Medicine
 
 *Photo: [Polina Tankilevitch](https://www.pexels.com/@polina-tankilevitch) via Pexels*
