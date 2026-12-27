@@ -64,7 +64,7 @@ Here's the comparison that actually helps people make decisions:
 | LDL particle size | Shifts toward larger (less atherogenic) | Less studied long-term | Promising but not definitive |
 | ApoB | Mixed | Under-studied in keto context | Better predictor of CV risk than LDL-C alone |
 
-My stance: if you've been on keto for more than a year, get an ApoB test, not just a standard lipid panel. It runs about $30 to $50 out of pocket and gives you a much cleaner read on actual cardiovascular risk. A lot of keto influencers wave off elevated LDL because HDL went up and trigs went down, and that's not always wrong, but it's also not always right.
+If you've been on keto for more than a year, get an ApoB test, not just a standard lipid panel. It runs about $30 to $50 out of pocket and gives you a much cleaner read on actual cardiovascular risk. A lot of keto influencers wave off elevated LDL because HDL went up and trigs went down, and that's not always wrong, but it's also not always right.
 
 ## Bone Density, Kidneys, and the Stuff That Takes Years to Show Up
 

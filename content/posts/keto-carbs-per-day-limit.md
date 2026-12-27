@@ -51,7 +51,7 @@ This is where people accidentally sabotage themselves.
 
 **Total carbs** is simpler and more conservative. Count everything. Don't subtract anything. If you can't figure out why you're not in ketosis or you know you're blood sugar sensitive, total carbs is the safer path.
 
-My advice for beginners: track total carbs and stay under 20 to 25 grams. After a few weeks of confirmed ketosis, you can experiment with net carbs. Don't jump straight to net carbs and an aggressive food list simultaneously.
+If you're a beginner, track total carbs and stay under 20 to 25 grams. After a few weeks of confirmed ketosis, you can experiment with net carbs. Don't jump straight to net carbs and an aggressive food list simultaneously.
 
 If you're serious about tracking, get a kitchen scale. Eyeballing portions is often where carb creep happens. (We may earn a small commission on products linked on this site.)
 

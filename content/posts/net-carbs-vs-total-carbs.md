@@ -68,7 +68,7 @@ Erythritol is different. It's absorbed in the small intestine and excreted uncha
 
 Maltitol is the opposite. It's cheap and everywhere in mass-market "sugar-free" chocolates and candies. Gets absorbed, gets metabolized. Eating 30 grams of maltitol is nothing like eating 30 grams of erythritol, but both might show up as "sugar alcohols" on the label and both might get subtracted in a simple net carbs calculation. That's the problem.
 
-My rule: if a product lists sugar alcohols without specifying which kind, count half of them as regular carbs unless proven otherwise. If it specifies erythritol as the primary sweetener, subtract fully.
+A practical rule: if a product lists sugar alcohols without specifying which kind, count half of them as regular carbs unless proven otherwise. If it specifies erythritol as the primary sweetener, subtract fully.
 
 ## Fiber: Real Food Fiber vs. Added Fiber
 
