@@ -1,0 +1,15 @@
+{
+ "steps": {
+  "title": "Test a new snack",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "3": "Check at two hours, and occasionally later."
+  }
+ }
+}
