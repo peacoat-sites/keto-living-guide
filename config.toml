@@ -51,9 +51,9 @@ logo_text_1 = "Keto"
   impact_verification = ""
   impact_tracking_id  = "" 
 
-  persona_name       = "Natalie Rowe"
-  persona_title      = "Nutrition & Keto Research Editor"
-  persona_bio        = "Natalie has followed and researched the ketogenic diet for over six years. She writes evidence-based guides on low-carb living,  covering macros, nieal planning, keto adaptation, and long-term maintenance,  without the hype."
+  persona_name       = "Keto Living Guide Editorial Team"
+  persona_title      = "Editorial team"
+  persona_bio        = "Articles are drafted with AI writing tools from public sources and maintained by the site owner. See our editorial standards."
   disclaimer         = "This site is for general informational purposes only. Dietary changes can affect health conditions and medications. Consult your doctor or a registered dietitian before making significant changes to your diet."
 
 [taxonomies]

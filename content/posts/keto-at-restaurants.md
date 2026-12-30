@@ -30,7 +30,7 @@ Most keto advice about eating out is written by someone who cooked every meal at
 
 Much of the difficulty with restaurant eating happens before anyone looks at the menu.
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Ask for sauces and dressings on the side; hidden sugars in sauces are the #1 keto-restaurant pitfall.</li><li>Swapping a starchy side for double vegetables or a side salad works at roughly 90% of casual dining restaurants.</li><li>Carbs in restaurant food run 30-60% higher than menu estimates due to portion creep and batch sauces.</li><li>Ethnic cuisines (Mexican, Thai, Chinese) have good keto options but require specific, confident ordering.</li><li>Calling ahead or checking the online menu takes 4 minutes and eliminates most of the guesswork.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Ask for sauces and dressings on the side; hidden sugars in sauces are the #1 keto-restaurant pitfall.</li><li>Swapping a starchy side for double vegetables or a side salad works at most casual dining restaurants.</li><li>Restaurant dishes can hold more carbs than the menu says, because portions vary and sauces are made in batches.</li><li>Ethnic cuisines (Mexican, Thai, Chinese) have good keto options but require specific, confident ordering.</li><li>Calling ahead or checking the online menu takes 4 minutes and eliminates most of the guesswork.</li></ul></div>
 
 ## The Thing That Gets People Before They Sit Down
 
