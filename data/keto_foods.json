@@ -2,7 +2,7 @@
   "source": "USDA FoodData Central (fdc.nal.usda.gov)",
   "basis": "per 100g, raw",
   "note": "Net carbs = total carbohydrate minus dietary fiber.",
-  "checked": "2026-12-02",
+  "checked": "2027-01-01",
   "foods": [
     {
       "name": "Chicken breast",
