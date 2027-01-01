@@ -1,7 +1,7 @@
 ---
 title: "Building Muscle on Keto: The Complete Nutrition Guide"
 date: 2026-07-23T14:55:08.686637+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:53:16Z
 draft: false
 description: "Learn how to build lean muscle while following a ketogenic diet. Strategies for protein, training, and recovery on keto."
 image: "/img/heroes/5327539.jpg"
@@ -57,6 +57,8 @@ A modest surplus works. Something in the 200–400 kcal/day range above your mai
 Targeted keto (small carb doses around workouts) and cyclical keto (carb refeeds on training days or weekends) are both options for muscle building, and either may support hypertrophy training better than strict keto.
 
 If you're dogmatically committed to staying in ketosis 24/7 for therapeutic or metabolic reasons, that's a valid personal choice. If you're just doing keto because you feel good on it and you want to maximize muscle gains, targeted or cyclical keto is worth considering.
+
+*Take insulin, a sulfonylurea or an SGLT2 drug? [Check with your prescriber before cutting carbs](/how-long-to-enter-ketosis/#check-your-medication-first).*
 
 The practical version of targeted keto: 25–50g of fast carbs (white rice, dextrose, fruit) 30–60 minutes pre-workout. You'll likely drop out of ketosis temporarily and return within 4–8 hours for most people. Training performance tends to improve noticeably. To test it fairly, keep your program the same, use targeted carbs for 3–4 weeks, and compare your top sets and total reps on the main lifts against the weeks before. If your numbers stay flat, go back to strict keto.
 

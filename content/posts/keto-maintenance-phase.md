@@ -1,6 +1,7 @@
 ---
 title: "Keto Maintenance: Staying at 100 Grams of Carbs Daily"
 date: 2026-11-16T15:59:44.832872+00:00
+lastmod: 2027-01-01T23:45:49Z
 draft: false
 description: "Learn how to maintain ketosis with 100g carbs daily. Expert strategies for sustainable low-carb eating without weight regain."
 image: "/img/heroes/793759.jpg"
@@ -40,6 +41,8 @@ During weight loss, you're running a caloric deficit while keeping carbs low eno
 Your caloric needs are now lower than they were before you lost weight, because a smaller body burns fewer calories. This is well-documented and not controversial. What catches people off guard is that the amount you need to eat to *maintain* is often noticeably less than what they were eating at their previous weight. So "going back to how I ate before" doesn't work, even on a keto framework.
 
 The carbohydrate piece is more individual. Some people stay comfortably in nutritional ketosis at 50g [net carbs](/net-carbs-vs-total-carbs/) per day; others find they can go to 80-100g without weight regain, especially with consistent exercise. The only way to find a personal ceiling is to test it systematically, as outlined below.
+
+**If you take regular medicine:** If you take insulin or a sulfonylurea (such as glipizide or glyburide), talk to your prescriber first, because [doses usually need to be cut when carbs drop](https://pmc.ncbi.nlm.nih.gov/articles/PMC6592353/). SGLT2 drugs such as Jardiance and Farxiga have been linked to [ketoacidosis in people eating keto](https://pmc.ncbi.nlm.nih.gov/articles/PMC7443033/), and it can happen with [near-normal blood sugar](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis). Blood pressure medicine may need adjusting too.
 
 ## Finding Your Carb Threshold
 

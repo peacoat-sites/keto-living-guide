@@ -1,6 +1,7 @@
 ---
 title: "Milk on Keto: Which Types Fit Your Carb Limits"
 date: 2026-11-24T22:46:28.018115+00:00
+lastmod: 2027-01-01T23:45:49Z
 draft: false
 description: "Learn which milk options work on keto, their carb counts, and how to include dairy in your low-carb diet without breaking ketosis."
 image: "/img/heroes/672974.jpg"
@@ -84,6 +85,8 @@ Cashew milk (unsweetened) is another decent option at around 1-2 grams per cup. 
 What plant milks won't give you is the nutritional density of dairy. They're mostly water with a small amount of nuts or legumes blended in. If you're relying on milk as a calcium source, you'll need to account for that through other foods or supplementation.
 
 ## Decision Rule: When Can You Actually Use Milk?
+
+*Take insulin, a sulfonylurea or an SGLT2 drug? [Check with your prescriber before cutting carbs](/how-long-to-enter-ketosis/#check-your-medication-first).*
 
 If you're on strict keto (under 20g net carbs), regular milk doesn't fit as a regular ingredient. Full stop. But there are specific scenarios where a small amount won't derail you:
 

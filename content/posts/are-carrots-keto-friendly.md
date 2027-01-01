@@ -1,7 +1,7 @@
 ---
 title: "Are Carrots Keto Friendly? What Portions Actually Fit"
 date: 2026-08-08T13:29:28.530312+00:00
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2027-01-01T23:45:49Z
 draft: false
 description: "Carrots can be keto friendly in small portions, but a full cup can use over half a strict 20g net carb day. See portions, cooking effects and comparisons."
 image: "/img/heroes/33293165.jpg"
@@ -60,6 +60,8 @@ A common mistake is treating glycemic index as the main test for whether a food 
 Glycemic load corrects for this. It accounts for both the GI and the realistic portion size. Raw carrots have a glycemic load of only 3 for a typical 80-gram serving, which the Harvard T.H. Chan School of Public Health classifies as "low." The carrot's reputation as a blood-sugar spiker is, for practical portions, mostly undeserved. This won't make carrots a "free food" on keto. But it does mean a few baby carrots with hummus (if you're doing low-carb rather than strict keto) isn't going to torpedo your metabolism.
 
 ## Three Portion Scenarios
+
+*Take insulin, a sulfonylurea or an SGLT2 drug? [Check with your prescriber before cutting carbs](/how-long-to-enter-ketosis/#check-your-medication-first).*
 
 For example, someone doing strict keto at 20g net carbs per day could eat a small side salad with shredded carrots most nights (roughly 30g worth) for only 2 grams of net carbs and stay in ketosis consistently. A modest serving size is often the whole answer.
 

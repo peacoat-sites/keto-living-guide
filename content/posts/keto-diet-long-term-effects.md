@@ -1,7 +1,7 @@
 ---
 title: "Long-Term Effects of the Keto Diet: What the Research Shows"
 date: 2026-08-02T14:11:35.044039+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:49Z
 draft: false
 description: "Discover what happens to your body after months on keto. Real data on metabolic changes, muscle loss, and sustainable results."
 image: "/img/heroes/7991942.jpg"
@@ -45,6 +45,8 @@ Blood sugar and insulin control are a different story, and this is where keto ea
 <div class="stat-chart"><div class="sc-title">Avg HbA1c Change on Keto by Year (T2D patients)</div><div class="sc-row"><span class="sc-label">Baseline</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">7.6%</span></div><div class="sc-row"><span class="sc-label">Year 1</span><span class="sc-track"><span class="sc-bar" style="width:83%"></span></span><span class="sc-val">6.3%</span></div><div class="sc-row"><span class="sc-label">Year 2</span><span class="sc-track"><span class="sc-bar" style="width:84%"></span></span><span class="sc-val">6.4%</span></div><div class="sc-src">Source: Diabetes Therapy (2019), Hallberg et al.</div></div>
 
 Beyond year two, the data gets sparse. Good long-term RCT data on metabolic outcomes past the three-year mark for general keto users is not available, and it would be misleading to suggest otherwise.
+
+**If you take regular medicine:** If you take insulin or a sulfonylurea (such as glipizide or glyburide), talk to your prescriber first, because [doses usually need to be cut when carbs drop](https://pmc.ncbi.nlm.nih.gov/articles/PMC6592353/). SGLT2 drugs such as Jardiance and Farxiga have been linked to [ketoacidosis in people eating keto](https://pmc.ncbi.nlm.nih.gov/articles/PMC7443033/), and it can happen with [near-normal blood sugar](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis). Blood pressure medicine may need adjusting too.
 
 ## The Cholesterol Problem Nobody Wants to Talk About
 

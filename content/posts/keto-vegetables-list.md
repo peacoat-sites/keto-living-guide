@@ -25,7 +25,7 @@ author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2027-01-01T23:53:16Z
 ---
 You've just committed to keto, you're standing in the produce section of the grocery store, and suddenly every vegetable you've ever eaten feels like a potential trap. Is that zucchini fine? What about carrots? And corn counts as a vegetable, right? This produce-aisle paralysis is extremely common among people starting a ketogenic diet. Most vegetables are not the enemy. The tricky part is knowing which ones are working with your goals and which ones are quietly blowing your carb budget before dinner even hits the table.
 
@@ -39,9 +39,13 @@ The best keto vegetables are above-ground, fiber-rich ones such as leafy greens,
 
 Net carbs are total carbohydrates minus fiber, which is why fiber-heavy vegetables fit so easily into a keto day. The sections below list serving sizes and carb counts for each vegetable.
 
+<p><a class="dw-btn" style="color:var(--dw-paper);text-decoration:none" href="/keto-macro-tracker/">Add up today's carbs</a></p>
+
 ## Why Vegetables Matter More on Keto Than You Might Think
 
 A lot of people come to keto thinking vegetables are just filler. They load up on bacon and cheese, treat vegetables as an afterthought, and then wonder why they feel foggy, constipated, or crampy by week two. Vegetables are where you get potassium, magnesium, folate, and fiber on a ketogenic diet. Without them, you're running a micronutrient deficit that shows up fast.
+
+*Take insulin, a sulfonylurea or an SGLT2 drug? [Check with your prescriber before cutting carbs](/how-long-to-enter-ketosis/#check-your-medication-first).*
 
 The goal of a well-formulated ketogenic diet is to keep net carbs low enough to maintain ketosis, typically between 20 and 50 grams of net carbs per day depending on the individual. Net carbs are calculated by subtracting fiber from total carbohydrates, because fiber doesn't spike blood sugar or trigger an insulin response the way digestible carbs do. This is why fiber-rich vegetables can actually be your best friend on keto. A cup of raw spinach has about 1 gram of net carbs. You could eat a serious amount of spinach and barely register it in your daily count.
 
@@ -150,7 +154,7 @@ This table breaks down vegetables by carb content to make keto meal planning sim
 | Corn (ear) | 1 medium | 25g | Avoid |
 | Potato | 1 medium | 33g | Avoid |
 
-A kitchen scale and a reliable carb-tracking app make this kind of monitoring much easier. A simple [digital kitchen scale](https://www.amazon.com) takes the guesswork out of portion sizes entirely. *(Disclosure: this site may earn a commission on purchases made through links.)*
+A kitchen scale and a reliable carb-tracking app make this kind of monitoring much easier. A simple digital kitchen scale takes the guesswork out of portion sizes entirely.
 
 ## How to Build a Keto Plate Around Vegetables
 

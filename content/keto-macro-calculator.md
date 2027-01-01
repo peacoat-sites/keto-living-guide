@@ -3,6 +3,7 @@ title: "Keto Macro Calculator 2026: Find Your Perfect Keto Macros"
 hide_title: true
 description: "Calculate your personal keto macros based on your body, goals, and activity level. Get your daily fat, protein, and carb targets instantly."
 date: 2026-05-21
+lastmod: 2027-01-01T23:45:49Z
 layout: "page"
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
@@ -13,6 +14,8 @@ author_title: "Editorial team"
 Enter your details to calculate your personalized keto macros, the exact grams of fat, protein, and carbs you need daily.
 
 {{< keto-calculator >}}
+
+**Before you use a 25 gram carb target:** If you take insulin or a sulfonylurea (such as glipizide or glyburide), talk to your prescriber first, because [doses usually need to be cut when carbs drop](https://pmc.ncbi.nlm.nih.gov/articles/PMC6592353/). SGLT2 drugs such as Jardiance and Farxiga have been linked to [ketoacidosis in people eating keto](https://pmc.ncbi.nlm.nih.gov/articles/PMC7443033/), and it can happen with [near-normal blood sugar](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis). Blood pressure medicine may need adjusting too.
 
 *Adjust macros after 2 weeks based on your results. Consult a healthcare provider before starting any diet.*
 

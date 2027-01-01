@@ -1,7 +1,7 @@
 ---
 title: "Keto OMAD: Eating One Meal a Day on Keto"
 date: 2026-08-14T13:57:35.187629+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:49Z
 draft: false
 description: "Discover how one meal a day on keto works, real results from people following OMAD, and whether this approach fits your goals."
 image: "/img/heroes/1065030.jpg"
@@ -33,6 +33,8 @@ Keto OMAD is easy to dismiss as a macho endurance badge, just keto turned up to 
 Here's what the research says about who it suits, what it costs, and how to set it up.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Keto OMAD means eating all daily calories in one sitting, typically a 1-2 hour window, after 22-23 hours of fasting.</li><li>Combining keto with OMAD accelerates ketosis entry, often within 2-3 days versus 1-2 weeks on keto alone.</li><li>The biggest risk isn't hunger, it's electrolyte depletion and inadequate protein, both of which compound fast.</li><li>Research on extended daily fasting shows real benefits for insulin sensitivity, but most studies run 8-12 weeks max.</li><li>Not everyone should do this: women, people with thyroid conditions, and hard-training athletes face disproportionate downsides.</li></ul></div>
+
+**Before you try this:** If you take insulin or a sulfonylurea (such as glipizide or glyburide), talk to your prescriber first, because [doses usually need to be cut when carbs drop](https://pmc.ncbi.nlm.nih.gov/articles/PMC6592353/) and [fasting raises the same risk of low blood sugar](https://pmc.ncbi.nlm.nih.gov/articles/PMC6521152/). SGLT2 drugs such as Jardiance and Farxiga have been linked to [ketoacidosis in people eating keto](https://pmc.ncbi.nlm.nih.gov/articles/PMC7443033/), and it can happen with [near-normal blood sugar](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis). Blood pressure medicine may need adjusting too.
 
 ## What actually happens when you stack keto and OMAD
 

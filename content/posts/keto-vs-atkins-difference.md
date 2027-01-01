@@ -23,11 +23,13 @@ faqs:
    a: "Neither program officially requires calorie counting, and there's real evidence that carb restriction naturally reduces appetite in many people. That said, plenty of people stall on both approaches until they pay attention to total food intake. If the scale stops moving, track portions for a week or two, especially calorie-dense foods like nuts, cheese, and added fats. Not counting calories is a starting point, not a guarantee."
  - q: "Can you switch between keto and Atkins?"
    a: "Functionally, yes. If you're doing strict keto and want to experiment with a higher carb threshold, you're essentially moving toward an Atkins-style approach. Going the other direction means tightening carb and protein limits to maintain deeper ketosis. There's no metabolic harm in transitioning between the two, though expect some adjustment time (and possible water weight fluctuation) as your glycogen stores shift."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:49Z
 ---
 Most people treat "keto" and "Atkins" as synonyms. They aren't. The original Dr. Robert Atkins books, the Atkins 20 and Atkins 40 guidelines, and the clinical literature on ketogenic diets describe related approaches, but not the same thing, and conflating them leads to real confusion about why something "isn't working."
 
 Here's the short version: Atkins is a commercial weight-loss program that happens to use carbohydrate restriction. Keto is a metabolic state you're either in or you're not. One is a diet plan. The other is a physiological condition. That distinction sounds academic until you're two weeks in and wondering why your Atkins bars aren't keeping you in ketosis.
+
+**Before you start either diet:** If you take insulin or a sulfonylurea (such as glipizide or glyburide), talk to your prescriber first, because [doses usually need to be cut when carbs drop](https://pmc.ncbi.nlm.nih.gov/articles/PMC6592353/). SGLT2 drugs such as Jardiance and Farxiga have been linked to [ketoacidosis in people eating keto](https://pmc.ncbi.nlm.nih.gov/articles/PMC7443033/), and it can happen with [near-normal blood sugar](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis). Blood pressure medicine may need adjusting too.
 
 ## Where They Came From (And Why That History Matters)
 
@@ -57,6 +59,8 @@ A standard ketogenic diet breaks down to roughly 70-75% of calories from fat, 20
 Atkins 20 in the induction phase gets close to this. You're at 20g net carbs with fat emphasized. But protein is different: Atkins has always been more relaxed about protein intake, especially animal protein, without the same obsession over maintaining ketosis. And once you move through the phases, carbs climb in incremental 5g weekly bumps, with the assumption that you'll find your personal "carb tolerance" somewhere above strict keto range.
 
 Someone following Atkins 40 with 40g net carbs and a generous steak at dinner probably isn't in ketosis most of the time. They might drift in and out. Whether that matters depends on what they're actually trying to achieve.
+
+<p><a class="dw-btn" style="color:var(--dw-paper);text-decoration:none" href="/keto-carbs-per-day-limit/">Find your daily carb limit</a></p>
 
 ## The Biggest Difference Most People Miss
 

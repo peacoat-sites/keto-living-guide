@@ -1,7 +1,7 @@
 ---
 title: "Keto Breath Causes: Why It Happens and How to Fix It"
 date: 2026-08-15T13:10:17.447250+00:00
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2027-01-01T23:53:16Z
 draft: false
 description: "Keto breath is exhaled acetone, a ketone made when your body burns fat. It usually peaks in weeks 1-3 and fades. Here is why it happens and what helps."
 image: "/img/heroes/7622552.jpg"
@@ -57,6 +57,8 @@ Keto breath is a fruity, chemical or metallic smell on the breath caused by acet
 Because acetone is metabolic, brushing and mouthwash will not remove it. Time, steady hydration and sensible protein intake are what make the difference. If the smell is still strong after 6-8 weeks, check whether protein is running very high.
 
 ## What's Actually Happening in Your Body
+
+*Take insulin, a sulfonylurea or an SGLT2 drug? [Check with your prescriber before cutting carbs](/how-long-to-enter-ketosis/#check-your-medication-first).*
 
 When you cut carbohydrates low enough (typically under 20-50g [net carbs](/net-carbs-vs-total-carbs/) daily), your liver shifts to breaking down fat for fuel. This produces three ketone bodies: beta-hydroxybutyrate, acetoacetate, and acetone. The first two are the ones that get measured in blood and urine tests. Acetone is the third, and it's volatile, meaning your body clears it partly through exhalation rather than through urine.
 

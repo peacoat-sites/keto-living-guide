@@ -23,13 +23,15 @@ author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2027-01-01T23:45:49Z
 ---
 **The carb limit for ketosis depends on the person, but 20 grams of total carbs per day is the conservative level at which nearly everyone reaches ketosis.** Most people doing keto for weight loss land between 20 and 50 grams of net carbs daily, while very active people can sometimes stay in light ketosis at 50 to 100 grams of total carbs. Insulin sensitivity, muscle mass, exercise and time spent eating low-carb all shift the personal cutoff, and medications or health conditions can matter too, so a doctor or registered dietitian should guide anyone managing one.
 
 The rest of the article explains total carbs versus net carbs, how to find a personal threshold by raising carbs gradually and testing ketones, what else can knock the body out of ketosis, and how common keto approaches compare by carb range.
 
 ---
+
+**Before you cut carbs to these levels:** If you take insulin or a sulfonylurea (such as glipizide or glyburide), talk to your prescriber first, because [doses usually need to be cut when carbs drop](https://pmc.ncbi.nlm.nih.gov/articles/PMC6592353/). SGLT2 drugs such as Jardiance and Farxiga have been linked to [ketoacidosis in people eating keto](https://pmc.ncbi.nlm.nih.gov/articles/PMC7443033/), and it can happen with [near-normal blood sugar](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis). Blood pressure medicine may need adjusting too.
 
 ## Why There's No Single Magic Number
 

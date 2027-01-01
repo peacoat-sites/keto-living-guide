@@ -1,7 +1,7 @@
 ---
 title: "Keto Breakfast Ideas Without Eggs"
 date: 2026-07-10T15:16:04.736076+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:49Z
 draft: false
 description: "Skip the eggs without breaking ketosis. Meat, dairy, seed and hot porridge options, with net carbs and protein for each."
 image: "/img/heroes/3957527.jpg"
@@ -69,6 +69,8 @@ Full-fat dairy opens up a surprising amount of variety. The carb counts here nee
 | Mascarpone | 2 tbsp | 1g | 10g | 1g | High fat, low protein, more of an add-on |
 
 (Nutrition data sourced from USDA FoodData Central, accessed 2026.)
+
+*Take insulin, a sulfonylurea or an SGLT2 drug? [Check with your prescriber before cutting carbs](/how-long-to-enter-ketosis/#check-your-medication-first).*
 
 Greek yogurt is a judgment call. Six grams of net carbs per serving isn't disqualifying for most people doing a moderate low-carb approach (say, under 50g net carbs daily). For strict ketogenic diets where you're holding under 20-25g, it eats up a big chunk of your morning budget. Treat it as a flex food: fine a few times a week if you're tracking carefully, not a daily anchor if you're running tight macros.
 

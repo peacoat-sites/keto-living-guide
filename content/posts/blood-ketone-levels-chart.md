@@ -43,6 +43,8 @@ Most people testing ketones for the first time have no idea what number they're 
 
 Normal blood ketones are [below 0.5 mmol/L](https://www.frontiersin.org/articles/10.3389/fphys.2023.1195702/full), and nutritional ketosis is usually defined as [0.5 to 3 mmol/L](https://www.healthline.com/nutrition/ideal-ketosis-level-for-weight-loss). The two high rows come from the [diabetic ketoacidosis criteria](https://www.ccjm.org/content/92/3/152) doctors use. Vomiting, belly pain, fast breathing or confusion means the emergency room at any reading.
 
+<p><a class="dw-btn" style="color:var(--dw-paper);text-decoration:none" href="/how-long-to-enter-ketosis/">See how long ketosis takes</a></p>
+
 So let's talk about what blood ketone numbers actually mean, where the ranges come from, and how to use them without driving yourself crazy.
 
 ## What the Numbers Actually Represent

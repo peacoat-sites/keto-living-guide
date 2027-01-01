@@ -23,7 +23,7 @@ author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-07-08
+lastmod: 2027-01-01T23:45:49Z
 ---
 You pick up a peach at the farmers market, and for a second you think: *it's fruit, it's natural, it can't be that bad.* Then you get home, look it up, and find out one medium peach has 13 grams of net carbs. On a strict keto diet, that's most of your daily carb budget in a single piece of fruit. Natural doesn't mean low-carb, and this is where a lot of people quietly blow their macros without realizing it.
 
@@ -93,6 +93,8 @@ Not all "keto fruit lists" are created equal. Most just dump a spreadsheet on yo
 Knowing the numbers is step one. Using them intelligently is step two.
 
 **Step 1: Pick your daily carb target and protect it.** If you're doing strict keto (under 20g net carbs), fruit is a conditional treat. If you're doing liberal low-carb (under 50g net carbs), you have more room.
+
+*Take insulin, a sulfonylurea or an SGLT2 drug? [Check with your prescriber before cutting carbs](/how-long-to-enter-ketosis/#check-your-medication-first).*
 
 **Step 2: Weigh your fruit, at least until you have reliable intuition.** A "small" strawberry and a "large" strawberry can differ by 40%. A kitchen scale removes the guesswork. Eyeballed portions tend to run low. Say you estimate a serving of berries at 5g of carbs, then weigh it and find 15g. That one gap would eat a big share of a 20g daily budget. Weigh a few of your usual portions and log them, and you will soon know what they look like. [A reliable kitchen scale](https://www.amazon.com/s?k=kitchen+scale+food+digital&tag=) makes this effortless and pays for itself fast.
 

@@ -2,6 +2,7 @@
 title: "Intermittent Fasting Calculator: Find Your Ideal Eating Window"
 hide_title: true
 date: 2026-06-10
+lastmod: 2027-01-01T23:45:49Z
 slug: "intermittent-fasting-calculator"
 description: "Calculate your exact intermittent fasting eating window and fasting hours for 16:8, 18:6, 20:4, OMAD, or 5:2, with a live countdown timer."
 author: "Keto Living Guide Editorial Team"
@@ -9,16 +10,16 @@ author_slug: "editorial-team"
 categories: ["Keto Lifestyle"]
 tags: ["fasting", "weight loss"]
 faqs:
-  - question: "Does intermittent fasting break ketosis?"
-    answer: "No, intermittent fasting supports ketosis. When you extend the fasting window, your body depletes glycogen stores and accelerates the shift to fat-burning and ketone production. Many keto practitioners find that combining IF with low-carb eating deepens ketosis."
-  - question: "What can I drink during the fasting window?"
-    answer: "Water, black coffee, and plain unsweetened tea are widely regarded as fast-safe. These contain negligible calories and do not significantly trigger an insulin response. Avoid anything with cream, sweeteners, or calories."
-  - question: "Is 16:8 or 18:6 better for weight loss?"
-    answer: "Research suggests both are effective. The 16:8 protocol is the most studied and is easiest to sustain long-term. The 18:6 extends the fasting benefit slightly and may enhance autophagy (cellular cleanup), but the difference in weight loss outcomes between the two is modest."
-  - question: "Can I do OMAD on keto?"
-    answer: "Yes, and many people find OMAD + keto very effective for fat loss. However, OMAD requires careful attention to hitting adequate protein and micronutrient targets in a single meal. It is not recommended for beginners, build up through 16:8 and 18:6 first."
-  - question: "Does the 5:2 diet work well with keto?"
-    answer: "The 5:2 protocol can complement keto, though the two approaches differ in design. On 5:2 fast days, the 500-600 calorie limit already keeps you in a carb-minimal state if you choose keto-friendly foods, deepening ketosis on those days."
+  - q: "Does intermittent fasting break ketosis?"
+    a: "No. Going without food uses up stored carbohydrate and tends to raise ketones. What you eat in your eating window still matters: a high-carb meal will lower ketones again."
+  - q: "What can I drink during the fasting window?"
+    a: "Water, black coffee, and plain unsweetened tea are widely regarded as fast-safe. They have almost no calories. Cream and sugar add calories, which ends a strict fast."
+  - q: "Is 16:8 or 18:6 better for weight loss?"
+    a: "There is no good evidence that two extra hours of fasting makes a large difference. Start with the schedule you can keep up. For most people that is 16:8, which usually means skipping breakfast."
+  - q: "Can I do OMAD on keto?"
+    a: "Some people do, but it is hard to fit enough protein, fiber and minerals into one meal, and it is not a good starting point. If you take insulin, a sulfonylurea or an SGLT2 drug, don't try it unless your prescriber agrees and has a plan for your doses."
+  - q: "Does the 5:2 diet work well with keto?"
+    a: "The 5:2 protocol can complement keto, though the two approaches differ in design. On 5:2 fast days, the 500 to 600 calorie limit leaves little room for carbs if you choose keto foods. People who take diabetes medicine need medical advice before low-calorie days."
 image: "/img/heroes/z-intermittent-fasting-calculator.jpg"
 image_alt: "An empty white plate with a fork and knife next to a simple round clock"
 ---
@@ -30,6 +31,8 @@ The most important decision when starting intermittent fasting is choosing the r
 More advanced protocols like 18:6 or 20:4 extend the fasting period and may accelerate fat loss, improve insulin sensitivity, and enhance autophagy (the body's cellular recycling process). OMAD (One Meal A Day) is the most extreme daily schedule, eating all your nutrition in a single one-hour window, and works well for some people on keto who have adapted to fat-burning and no longer feel hunger outside their window.
 
 The 5:2 approach differs fundamentally: rather than daily time restriction, you eat normally five days per week and restrict to 500–600 calories on two non-consecutive days. This is a useful entry point for people who prefer not to skip meals daily.
+
+**Before you choose a fasting window:** If you take insulin or a sulfonylurea (such as glipizide or glyburide), talk to your prescriber first, because [doses usually need to be cut when carbs drop](https://pmc.ncbi.nlm.nih.gov/articles/PMC6592353/) and [fasting raises the same risk of low blood sugar](https://pmc.ncbi.nlm.nih.gov/articles/PMC6521152/). SGLT2 drugs such as Jardiance and Farxiga have been linked to [ketoacidosis in people eating keto](https://pmc.ncbi.nlm.nih.gov/articles/PMC7443033/), and it can happen with [near-normal blood sugar](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis). Blood pressure medicine may need adjusting too. Don't fast without medical advice if you are pregnant or breastfeeding, or have had an eating disorder.
 
 Use the calculator below to set your eating window, visualize your fasting schedule, and see a live countdown to your next window.
 

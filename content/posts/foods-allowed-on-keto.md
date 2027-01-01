@@ -25,7 +25,7 @@ author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2027-01-01T23:45:49Z
 ---
 Most people think cutting carbs means chicken breast and iceberg lettuce until they're miserable. Then they find out avocado exists, bacon is allowed, and heavy cream goes in coffee. Suddenly the whole thing looks edible. A well-stocked keto kitchen is actually surprisingly abundant. The problem is nobody tells you where the lines are drawn, so you either stall out or quit after eating one banana and deciding the diet's impossible. Let's fix that with a real breakdown of what you can eat, why it works, and how to actually cook it.
 
@@ -53,6 +53,8 @@ The keto diet food list is built around fats, moderate protein, eggs, full-fat d
 - Margarine, soybean, corn, canola, and sunflower oils, and anything labeled "fat-free"
 
 The sections below explain each group in more detail.
+
+**Before you start:** If you take insulin or a sulfonylurea (such as glipizide or glyburide), talk to your prescriber first, because [doses usually need to be cut when carbs drop](https://pmc.ncbi.nlm.nih.gov/articles/PMC6592353/). SGLT2 drugs such as Jardiance and Farxiga have been linked to [ketoacidosis in people eating keto](https://pmc.ncbi.nlm.nih.gov/articles/PMC7443033/), and it can happen with [near-normal blood sugar](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis). Blood pressure medicine may need adjusting too.
 
 ## The Core Logic: Fat Burns When Carbs Are Gone
 

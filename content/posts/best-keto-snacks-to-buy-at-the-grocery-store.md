@@ -23,7 +23,7 @@ author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:53:16Z
 ---
 A common trap on a low-carb diet is grabbing packaged snacks that seem convenient but fail in two ways: they get boring fast, or they contain hidden carbs that knock you out of ketosis by lunch. The snack aisle is confusing on a low-carb diet because food marketing exploits the language. "Low carb," "sugar free," "keto friendly", all can show up on packaging with 18 grams of net carbs per serving.
 
@@ -32,6 +32,8 @@ A common trap on a low-carb diet is grabbing packaged snacks that seem convenien
 The packaged keto snack market is full of products where the math often doesn't work.
 
 A lot of products subtract fiber AND sugar alcohols to hit a net carb number, but not all sugar alcohols affect blood sugar equally. Maltitol, which shows up constantly in "keto" chocolate bars and gummies, has a glycemic index of about 35. That's roughly half the glycemic impact of table sugar. Not nothing.
+
+*Take insulin, a sulfonylurea or an SGLT2 drug? [Check with your prescriber before cutting carbs](/how-long-to-enter-ketosis/#check-your-medication-first).*
 
 Then there's the serving size game. A package of keto crackers lists 2g net carbs per serving, with a serving being seven crackers. Nobody eats seven crackers.
 
@@ -81,7 +83,7 @@ The honest answer is that the most reliable keto snacks at any grocery store are
 
 Some packaged keto snacks are legitimately good, and finding those is more useful than pretending convenience doesn't matter.
 
-**Chomps or Epic brand meat sticks.** Better than the gas station beef jerky most people default to. Lower in sugar, cleaner ingredient lists, and the macros hold up. Around 0-1g carbs per stick with decent protein. [You can sometimes find them cheaper in bulk on Amazon](https://www.amazon.com/) if your store charges a lot per unit. *(Disclosure: this site may earn a commission on qualifying purchases.)*
+**Chomps or Epic brand meat sticks.** Better than the gas station beef jerky most people default to. Lower in sugar, cleaner ingredient lists, and the macros hold up. Around 0-1g carbs per stick with decent protein. You can sometimes find them cheaper in bulk online if your store charges a lot per unit.
 
 **Whisps or Parmesan crisps.** These are literally baked cheese, which is about as keto as food gets. About 0g net carbs, high protein, crunchy in a way that scratches the chip craving. Whisps is widely available at most major grocery chains. The only downside is cost per ounce, but the ingredient list is one item: cheese.
 

@@ -1,7 +1,7 @@
 ---
 title: "Are Berries on a Keto Diet Okay? Best Picks and Portions"
 date: 2026-07-31T15:02:26.145354+00:00
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2027-01-01T23:53:16Z
 draft: false
 description: "Yes, berries fit on a keto diet. Raspberries and blackberries are lowest in net carbs, blueberries need portion control, and frozen works as well as fresh."
 image: "/img/heroes/38078923.jpg"
@@ -58,6 +58,8 @@ Raspberries and blackberries win because their fiber content is remarkably high 
 ## How Much Actually Fits in Your Day
 
 ![A bowl of mixed raspberries, blackberries and strawberries](/img/heroes/z2-keto-berries-allowed.jpg)
+
+*Take insulin, a sulfonylurea or an SGLT2 drug? [Check with your prescriber before cutting carbs](/how-long-to-enter-ketosis/#check-your-medication-first).*
 
 This is where things get practical. Most people doing strict keto target 20-25g of net carbs per day. If you're eating more liberally, you might have 30-50g to work with. Here's how the math plays out in real life:
 

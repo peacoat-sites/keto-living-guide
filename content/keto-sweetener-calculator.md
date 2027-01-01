@@ -2,6 +2,7 @@
 title: "Keto Sweetener Conversion Calculator for Baking"
 hide_title: true
 date: 2026-06-10
+lastmod: 2027-01-01T23:45:49Z
 slug: "keto-sweetener-conversion"
 description: "Use our free keto sweetener conversion calculator to instantly find how much erythritol, monk fruit, allulose, stevia, or xylitol replaces sugar in any recipe."
 author: "Keto Living Guide Editorial Team"
@@ -9,16 +10,16 @@ author_slug: "editorial-team"
 categories: ["basics"]
 tags: ["baking", "sweeteners"]
 faqs:
-  - question: "Can I use erythritol as a 1:1 sugar substitute?"
-    answer: "Not quite. Erythritol is about 70% as sweet as sugar, so you need roughly 1.4 cups of erythritol to match 1 cup of sugar's sweetness. The calculator above gives you exact conversions for any amount."
-  - question: "Does allulose count as net carbs on keto?"
-    answer: "Allulose is a rare sugar that is absorbed but not metabolized, so it contributes 0 net carbs on keto. The FDA even allows it to be excluded from total sugar counts on labels."
-  - question: "Why does monk fruit taste different from sugar?"
-    answer: "Monk fruit sweetness comes from mogrosides, not sugar molecules. Some people detect a slight fruity or cooling aftertaste, especially at high concentrations. Blends like Lakanto mix monk fruit with erythritol to reduce this effect."
-  - question: "Is xylitol keto-friendly?"
-    answer: "Xylitol has a glycemic index of around 7 (versus 65 for sugar) and contains roughly 2.4 calories per gram. It is lower-carb than sugar but is NOT zero-carb, it can raise blood sugar slightly and will count toward net carbs. It is also highly toxic to dogs."
-  - question: "What is Swerve sweetener made of?"
-    answer: "Swerve is a blend of erythritol, oligosaccharides (from non-GMO starchy root vegetables), and natural flavors. It behaves like a 1:1 sugar replacement by volume and contains 0 net carbs."
+  - q: "Can I use erythritol as a 1:1 sugar substitute?"
+    a: "Not quite. Erythritol is about 70% as sweet as sugar, so you need roughly 1.4 cups of erythritol to match 1 cup of sugar's sweetness. The calculator above gives you exact conversions for any amount."
+  - q: "Does allulose count as net carbs on keto?"
+    a: "Most people count it as 0 net carbs, because the body absorbs it but barely uses it for energy. US labels still list it under total carbohydrate, but the FDA lets companies leave it out of total and added sugars."
+  - q: "Why does monk fruit taste different from sugar?"
+    a: "Monk fruit sweetness comes from mogrosides, not sugar molecules. Some people detect a slight fruity or cooling aftertaste, especially at high concentrations. Blends like Lakanto mix monk fruit with erythritol to reduce this effect."
+  - q: "Is xylitol keto-friendly?"
+    a: "In small amounts, for some people. It has fewer calories than sugar but is not carb-free, and it can raise blood sugar a little. It is also dangerous to dogs, even in small amounts."
+  - q: "What is Swerve sweetener made of?"
+    a: "Swerve is a blend of erythritol, oligosaccharides (from non-GMO starchy root vegetables), and natural flavors. It behaves like a 1:1 sugar replacement by volume and contains 0 net carbs."
 image: "/img/heroes/z-keto-sweetener-calculator.jpg"
 image_alt: "Small bowls of white granulated sweetener beside a whisk, almond flour and a kitchen scale"
 ---
@@ -32,6 +33,8 @@ Beyond sweetness, each sweetener has unique baking properties. Erythritol can cr
 Use the calculator below to find exact conversion amounts for any sweetener you have on hand.
 
 {{< sweetener-calc >}}
+
+US labels still count allulose as carbohydrate, but the FDA [lets companies leave it out of total and added sugars](https://www.fda.gov/food/hfp-constituent-updates/fda-seeks-input-nutrition-labeling-certain-sugars-and-issues-final-guidance-allulose). If you have a dog, keep xylitol out of reach, because [even a small amount can be dangerous](https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs).
 
 ## Which Keto Sweetener Is Best for Baking?
 

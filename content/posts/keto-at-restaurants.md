@@ -1,7 +1,7 @@
 ---
 title: "Eating Keto at Restaurants: Your Survival Guide"
 date: 2026-07-21T14:37:45.288493+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:53:16Z
 draft: false
 description: "Learn how to order keto-friendly meals at any restaurant, from fast food to fine dining, without breaking your diet."
 image: "/img/heroes/17299745.jpg"
@@ -37,6 +37,8 @@ Much of the difficulty with restaurant eating happens before anyone looks at the
 Decision fatigue is real. If you arrive at a restaurant hungry, with no plan, and you're staring at a laminated menu with seventeen pasta dishes, you're going to make a worse call than if you'd spent ninety seconds on their website beforehand. This isn't a willpower failure. It's just how the brain works under time pressure and low blood sugar.
 
 Look up the menu before you go. Almost every chain and most independents post their menus online, and many now have nutritional info. Identify your two or three fallback options. Then when you sit down, you're not deliberating, you're confirming.
+
+*Take insulin, a sulfonylurea or an SGLT2 drug? [Check with your prescriber before cutting carbs](/how-long-to-enter-ketosis/#check-your-medication-first).*
 
 Decide in advance how strict you're being tonight. A 20g net carb day, or more like 30-35g with some flexibility? That changes which calls you make on sauces, alcohol, and whether you eat the one breadstick someone put in front of you. Having a number in your head is more useful than a vague intention to "be good."
 

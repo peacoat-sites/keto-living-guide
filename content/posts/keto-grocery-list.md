@@ -27,7 +27,7 @@ author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2027-01-01T23:45:49Z
 ---
 **A keto grocery list is a shopping list built around naturally low-carb whole foods: proteins, fats and oils, low-carb vegetables, and full-fat dairy.** Keto typically means staying under 20 to 50 grams of net carbs per day, so the list favors fatty meats, eggs, avocados, leafy greens, and cheese while skipping potatoes, corn, and beets. Packaged keto products are optional, not the foundation.
 
@@ -48,6 +48,8 @@ A keto grocery list comes down to four categories: proteins, fats and oils, low-
 Check labels on yogurt, mayonnaise, and processed meats, since carbs hide there. Onions, tomatoes, and carrots are not off limits, but they need portion control.
 
 ## The Logic Behind a Keto Grocery List (Before You Buy Anything)
+
+**Before you start:** If you take insulin or a sulfonylurea (such as glipizide or glyburide), talk to your prescriber first, because [doses usually need to be cut when carbs drop](https://pmc.ncbi.nlm.nih.gov/articles/PMC6592353/). SGLT2 drugs such as Jardiance and Farxiga have been linked to [ketoacidosis in people eating keto](https://pmc.ncbi.nlm.nih.gov/articles/PMC7443033/), and it can happen with [near-normal blood sugar](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis). Blood pressure medicine may need adjusting too.
 
 Before we get into specific foods, here's the key thing: keto isn't just "low carb." It's low enough in carbs, typically under 20-50 grams of net carbs per day, to push your body into ketosis, where fat becomes the primary fuel source. That threshold matters because it determines which foods you can buy in bulk and which ones need careful portioning. To see what a list like this costs right now, our [keto grocery prices](/keto-grocery-prices/) tracker updates average U.S. prices for the staples every month.
 
@@ -77,7 +79,7 @@ This is where new keto dieters go wrong. They buy protein. They buy vegetables. 
 
 **Avocados:** Give these their own line. They're a fat source, a fiber source, and one of the most nutrient-dense foods you can eat on keto. Buy five to seven per week and let them ripen on the counter.
 
-**MCT oil:** If you want to support ketone production, especially early on, MCT oil is one of the few supplements with actual research behind it. It's flavorless, mixes into coffee, and can help blunt hunger. Start with a teaspoon, not a tablespoon, until your gut adjusts. [A quality MCT oil](https://www.amazon.com) is worth keeping in your pantry.
+**MCT oil:** If you want to support ketone production, especially early on, MCT oil is one of the few supplements with actual research behind it. It's flavorless, mixes into coffee, and can help blunt hunger. Start with a teaspoon, not a tablespoon, until your gut adjusts. A quality MCT oil is worth keeping in your pantry.
 
 **Nuts and nut butters:** Macadamia nuts and pecans are the lowest-carb options. Almonds and walnuts are fine in moderation. Cashews have about 9g net carbs per ounce, so they're worth limiting. Natural almond butter or macadamia butter, no added sugar, works well for quick snacks.
 
@@ -132,7 +134,7 @@ Frozen vegetables are just as nutritious as fresh and dramatically faster on bus
 
 **Condiments:** Mustard, hot sauce, soy sauce or coconut aminos, mayonnaise (watch for added sugar), and salsa (about 2g net carbs per 2 tablespoons for most brands). Ranch dressing made with full-fat ingredients is typically fine. Most store-bought barbecue sauces, teriyaki, and ketchup are sugar disasters.
 
-**Electrolytes:** This isn't optional, especially in the first four to six weeks. Keto causes your kidneys to excrete more sodium, and with it, magnesium and potassium. Muscle cramps, headaches, and fatigue that people blame on "keto flu" are often just electrolyte depletion. Salt your food aggressively. Consider a dedicated electrolyte supplement without added sugar. [A well-formulated product](https://www.amazon.com) can make the transition significantly easier.
+**Electrolytes:** This isn't optional, especially in the first four to six weeks. Keto causes your kidneys to excrete more sodium, and with it, magnesium and potassium. Muscle cramps, headaches, and fatigue that people blame on "keto flu" are often just electrolyte depletion. Salt your food aggressively. Consider a dedicated electrolyte supplement without added sugar. A well-formulated product can make the transition significantly easier.
 
 **Specialty items worth buying:** Almond flour and coconut flour if you want to bake occasionally, monk fruit sweetener or erythritol for sweetening without spiking blood sugar, and sugar-free dark chocolate (85% cacao or higher) for when the sweet craving gets real.
 

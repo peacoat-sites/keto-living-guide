@@ -12,7 +12,7 @@
 /categories/keto-troubleshooting/ /categories/basics/ 301
 /categories/ketosis/ /categories/basics/ 301
 /categories/macros/ /categories/basics/ 301
-/categories/meal-plans/ /categories/meal-planning/ 301
+/categories/meal-plans/ /categories/recipes/ 301
 /categories/inspiration/ /categories/trending/ 301
 /categories/snacks/ /categories/recipes/ 301
 /keto-diet-food-list/ /foods-allowed-on-keto/ 301
@@ -67,8 +67,8 @@
 /keto-meal-plan-for-beginners /keto-macro-calculator/ 301
 /keto-vs-carnivore-diet/ /keto-diet-long-term-effects/ 301
 /keto-vs-carnivore-diet /keto-diet-long-term-effects/ 301
-/what-is-keto-diet/ / 301
-/what-is-keto-diet / 301
+/what-is-keto-diet/ /categories/basics/ 301
+/what-is-keto-diet /categories/basics/ 301
 # 2026-12-10: trailing-slash variants (Cloudflare matches the slash exactly)
 /author /about/ 301
 /dr.-sarah-mitchell /editorial-team/ 301
@@ -78,7 +78,7 @@
 /categories/keto-troubleshooting /categories/basics/ 301
 /categories/ketosis /categories/basics/ 301
 /categories/macros /categories/basics/ 301
-/categories/meal-plans /categories/meal-planning/ 301
+/categories/meal-plans /categories/recipes/ 301
 /categories/inspiration /categories/trending/ 301
 /categories/snacks /categories/recipes/ 301
 /keto-diet-food-list /foods-allowed-on-keto/ 301
@@ -147,10 +147,10 @@
 /magnesium-on-keto / 301
 /tags/1200/ / 301
 /tags/1200 / 301
-/tags/chick-fil-a/ / 301
-/tags/chick-fil-a / 301
-/tags/food/ / 301
-/tags/food / 301
+/tags/chick-fil-a/ /keto-at-restaurants/ 301
+/tags/chick-fil-a /keto-at-restaurants/ 301
+/tags/food/ /keto-food-database/ 301
+/tags/food /keto-food-database/ 301
 /targeted-keto-diet/ /keto-diet-long-term-effects/ 301
 /targeted-keto-diet /keto-diet-long-term-effects/ 301
 /what-usdas-2026-guidelines-mean-for-keto-the-quality-question/ /not-all-keto-fats-are-equal-what-new-research-reveals/ 301
@@ -161,8 +161,8 @@
 # 2026-12-12: old URLs still requested (GA4 404 report)
 /keto-and-hormones/ / 301
 /keto-and-hormones / 301
-/tags/chipotle/ / 301
-/tags/chipotle / 301
+/tags/chipotle/ /keto-at-restaurants/ 301
+/tags/chipotle /keto-at-restaurants/ 301
 /keto-diet-for-weight-loss-after-50/ / 301
 /keto-diet-for-weight-loss-after-50 / 301
 # 2026-12-14: old URLs still requested (GA4 404 report)
@@ -170,8 +170,8 @@
 /keto-diet-vegetarian / 301
 /tags/keto/page/4/ / 301
 /tags/keto/page/4 / 301
-/tags/plan/ / 301
-/tags/plan / 301
+/tags/plan/ /keto-30-day-meal-plan/ 301
+/tags/plan /keto-30-day-meal-plan/ 301
 # 2026-12-15: old URLs still requested (GA4 404 report)
 /tags/keto/page/3/ / 301
 /tags/keto/page/3 / 301
@@ -179,8 +179,8 @@
 /keto-cauliflower-recipes/ / 301
 /keto-cauliflower-recipes / 301
 # auto 2026-12-18: old URLs still requested (GA4 404 report)
-/keto-at-chipotle/ / 301
-/keto-at-chipotle / 301
+/keto-at-chipotle/ /keto-at-restaurants/ 301
+/keto-at-chipotle /keto-at-restaurants/ 301
 /keto-ground-beef-recipes/ / 301
 /keto-ground-beef-recipes / 301
 # byline consolidation 2026-12-18
@@ -212,3 +212,33 @@
 # 2026-12-25: old addresses still requested
 /categories/basics/page/2/ /categories/basics/ 301
 /categories/basics/page/2 /categories/basics/ 301
+
+# 2027-01-01 closest live page for removed addresses
+/tags/food-database /keto-food-database/ 301
+/tags/food-database/ /keto-food-database/ 301
+/tags/antidepressants /can-keto-help-when-antidepressants-stop-working/ 301
+/tags/antidepressants/ /can-keto-help-when-antidepressants-stop-working/ 301
+/tags/carrots /are-carrots-keto-friendly/ 301
+/tags/carrots/ /are-carrots-keto-friendly/ 301
+/best-electrolyte-supplements-for-keto-beginners /keto-electrolyte-drinks/ 301
+/best-electrolyte-supplements-for-keto-beginners/ /keto-electrolyte-drinks/ 301
+/electrolytes-on-keto /keto-electrolyte-drinks/ 301
+/electrolytes-on-keto/ /keto-electrolyte-drinks/ 301
+/erythritol-vs-stevia-keto /best-keto-sweeteners/ 301
+/erythritol-vs-stevia-keto/ /best-keto-sweeteners/ 301
+/foods-to-avoid-on-keto /foods-allowed-on-keto/ 301
+/foods-to-avoid-on-keto/ /foods-allowed-on-keto/ 301
+/keto-brain-fog /what-is-the-keto-flu-and-how-long-does-it-last/ 301
+/keto-brain-fog/ /what-is-the-keto-flu-and-how-long-does-it-last/ 301
+/keto-diet-side-effects /what-is-the-keto-flu-and-how-long-does-it-last/ 301
+/keto-diet-side-effects/ /what-is-the-keto-flu-and-how-long-does-it-last/ 301
+/keto-fast-food-options /keto-at-restaurants/ 301
+/keto-fast-food-options/ /keto-at-restaurants/ 301
+/keto-for-treatment-resistant-depression-what-the-new-science-says /can-keto-help-when-antidepressants-stop-working/ 301
+/keto-for-treatment-resistant-depression-what-the-new-science-says/ /can-keto-help-when-antidepressants-stop-working/ 301
+/keto-for-treatment-resistant-depression-what-the-jama-trial-actually-f /can-keto-help-when-antidepressants-stop-working/ 301
+/keto-for-treatment-resistant-depression-what-the-jama-trial-actually-f/ /can-keto-help-when-antidepressants-stop-working/ 301
+/keto-macros-calculator /keto-macro-calculator/ 301
+/keto-macros-calculator/ /keto-macro-calculator/ 301
+/keto-snacks-list /best-keto-snacks-to-buy-at-the-grocery-store/ 301
+/keto-snacks-list/ /best-keto-snacks-to-buy-at-the-grocery-store/ 301

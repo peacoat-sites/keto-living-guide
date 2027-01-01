@@ -1,7 +1,7 @@
 ---
 title: "Keto Electrolyte Drinks: Stay Hydrated on Low-Carb"
 date: 2026-07-22T14:37:27.702951+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:53:16Z
 draft: false
 description: "Learn which electrolyte drinks work best for keto diets, why they matter, and how to choose options without hidden sugars."
 image: "/img/heroes/4853241.jpg"
@@ -79,6 +79,8 @@ One thing to know that nobody mentions: don't use potassium chloride substitutes
 <div class="stat-chart"><div class="sc-title">Sodium per serving (mg) by product</div><div class="sc-row"><span class="sc-label">LMNT</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">1,000 mg</span></div><div class="sc-row"><span class="sc-label">Redmond Re-Lyte</span><span class="sc-track"><span class="sc-bar" style="width:81%"></span></span><span class="sc-val">810 mg</span></div><div class="sc-row"><span class="sc-label">Liquid I.V. Sugar-Free</span><span class="sc-track"><span class="sc-bar" style="width:50%"></span></span><span class="sc-val">500 mg</span></div><div class="sc-row"><span class="sc-label">Nuun Sport</span><span class="sc-track"><span class="sc-bar" style="width:30%"></span></span><span class="sc-val">300 mg</span></div><div class="sc-row"><span class="sc-label">Ultima Replenisher</span><span class="sc-track"><span class="sc-bar" style="width:6%"></span></span><span class="sc-val">55 mg</span></div><div class="sc-row"><span class="sc-label">DIY Mix</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">1,000 mg</span></div><div class="sc-src">Source: Current product labels, July 2026</div></div>
 
 ## Timing, Dosage, and the Part Everyone Gets Wrong
+
+*Take insulin, a sulfonylurea or an SGLT2 drug? [Check with your prescriber before cutting carbs](/how-long-to-enter-ketosis/#check-your-medication-first).*
 
 People just starting keto should front-load their electrolytes in the first two weeks. This is the window when sodium loss is most aggressive and when keto flu hits hardest. During this phase, most people doing strict keto (under 20g net carbs) need somewhere in the range of 3,000-5,000mg of sodium per day from all sources, which is meaningfully higher than standard public health guidelines. This always makes people nervous, and that is understandable. But this guidance comes from the low-carbohydrate clinical research community, not from the supplement industry, and the reasoning is solid.
 

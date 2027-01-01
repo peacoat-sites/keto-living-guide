@@ -23,7 +23,7 @@ faqs:
     a: "Urine strips are not recommended for therapeutic monitoring. Blood BHB testing is the standard because it gives you an actual concentration in mmol/L, which is what clinicians use to assess whether you're in the target therapeutic range. Talk to your care team about the right protocol."
   - q: "Do urine ketone strips expire, and does it matter?"
     a: "Yes, and yes. Expired strips or strips stored in humid conditions (like a bathroom medicine cabinet) give unreliable readings, often falsely low or negative. Check the expiration date and store them in a cool, dry place, ideally in their sealed container."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:53:16Z
 ---
 
 Urine ketone strips cost about $10 for 50 of them. That's not the problem. The problem is that millions of people are using them as their primary feedback tool on keto, and by the third or fourth week, those strips are quietly lying to them. Not maliciously. Just biochemically.
@@ -55,6 +55,8 @@ These things should not be written off entirely. Doing so would be lazy.
 For someone in the first two weeks of keto, urine strips are perfectly adequate feedback. Acetoacetate spillage is high in early ketosis because the body hasn't yet upregulated the machinery to use ketones efficiently. The strips will light up reliably. You know you're in ketosis. Good. That's useful information at a useful moment, for about $0.20 per test.
 
 They're also a cheap sanity check after a high-carb event. Had pizza at a work dinner? Testing the next morning tells you quickly whether you've knocked yourself out of ketosis. You don't need precision there. You need a rough signal. The strip delivers.
+
+*Take insulin, a sulfonylurea or an SGLT2 drug? [Check with your prescriber before cutting carbs](/how-long-to-enter-ketosis/#check-your-medication-first).*
 
 For example, if someone suspects a restaurant meal knocked them out of ketosis, a urine strip the next morning might show negative, prompting them to extend their fasting window by four hours; a retest showing moderate ketones would confirm a return to ketosis with no need for a full restart.
 

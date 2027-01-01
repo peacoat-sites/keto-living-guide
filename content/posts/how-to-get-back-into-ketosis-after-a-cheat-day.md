@@ -1,7 +1,7 @@
 ---
 title: "Getting Back Into Ketosis After a Cheat Day: 5 Fast Methods"
 date: 2026-08-06T14:57:50.738606+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:49Z
 draft: false
 description: "Knocked out of ketosis? Learn proven strategies to re-enter ketosis quickly after a cheat day and get back on track with your keto diet."
 image: "/img/heroes/5463885.jpg"
@@ -41,6 +41,8 @@ After a carb load, your liver and muscles refill their glycogen stores, insulin 
 The average person stores somewhere around 400-500 grams of glycogen total (about 100g in the liver, the rest in muscle). During a typical cheat day, most people eat somewhere between 150-400g of [net carbs](/net-carbs-vs-total-carbs/), so you're not necessarily filling the tank to the brim, especially if you ate a late lunch and an early dinner versus grazing all day. The timeline is not universal.
 
 The *type* of carbs matters less than most people think. Fructose gets processed differently (it's metabolized primarily in the liver and has a modest effect on muscle glycogen), but in practical terms, a big pasta dinner versus a big pizza dinner is not going to meaningfully change your re-entry timeline. Total carb load matters. Type, less so.
+
+**Before you fast or cut carbs again:** If you take insulin or a sulfonylurea (such as glipizide or glyburide), talk to your prescriber first, because [doses usually need to be cut when carbs drop](https://pmc.ncbi.nlm.nih.gov/articles/PMC6592353/) and [fasting raises the same risk of low blood sugar](https://pmc.ncbi.nlm.nih.gov/articles/PMC6521152/). SGLT2 drugs such as Jardiance and Farxiga have been linked to [ketoacidosis in people eating keto](https://pmc.ncbi.nlm.nih.gov/articles/PMC7443033/), and it can happen with [near-normal blood sugar](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis). Blood pressure medicine may need adjusting too.
 
 ## The Actual Strategy, Step by Step
 

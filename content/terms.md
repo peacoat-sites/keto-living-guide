@@ -2,6 +2,7 @@
 title: "Terms of Service"
 hide_title: true
 date: 2026-01-01
+lastmod: 2026-05-27
 draft: false
 description: "Terms of Service for Keto Living Guide"
 ---

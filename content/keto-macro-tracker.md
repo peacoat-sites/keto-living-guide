@@ -1,22 +1,23 @@
 ---
 title: "Keto Daily Macro Tracker: Log Your Net Carbs, Protein, Fat and Calories"
 date: 2026-06-10
+lastmod: 2027-01-01T23:45:49Z
 slug: "keto-macro-tracker"
 categories: ["Keto Lifestyle"]
 description: "A simple daily keto macro tracker that runs in your browser. Log food, track net carbs against your target, and see progress bars for protein, fat, and calories. Resets each day automatically."
 author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 faqs:
-  - question: "What macros should I track on keto?"
-    answer: "The four key numbers are net carbs, protein, fat, and total calories. Net carbs are the most important: most people need to stay under 20g per day to maintain ketosis. Protein supports muscle retention (100-130g for most adults). Fat fills remaining calories. Total calories still matter for weight loss even on keto."
-  - question: "What is net carbs and how do I calculate it?"
-    answer: "Net carbs = total carbohydrates minus dietary fiber (and minus sugar alcohols like erythritol, which have minimal blood sugar impact). For example, an avocado with 12g total carbs and 9g fiber has 3g net carbs. Food tracking apps and nutrition labels both list total carbs and fiber separately."
-  - question: "How many calories should I eat on keto?"
-    answer: "A rough starting point for most adults is 1,600-2,000 kcal/day for weight loss, or 2,000-2,500 for maintenance. Keto naturally suppresses appetite for many people, making it easier to eat in a deficit without feeling hungry. That said, total calories still determine whether you lose, maintain, or gain weight."
-  - question: "Why does keto require more sodium and electrolytes?"
-    answer: "Insulin lowers sodium retention by the kidneys. When insulin drops on keto, your kidneys excrete more sodium, pulling potassium and magnesium with it. This is why many people experience the 'keto flu' in the first week. Supplementing sodium (2-4g/day), potassium (1-3g), and magnesium (300-500mg) prevents most symptoms."
-  - question: "Should I track macros every day on keto?"
-    answer: "Tracking is most important in the first 4-6 weeks while you're learning which foods fit your targets. After that, many people can eyeball portions accurately. If your weight loss stalls or you suspect you've drifted out of ketosis, returning to strict tracking for a week usually identifies the issue."
+  - q: "What macros should I track on keto?"
+    a: "The four key numbers are net carbs, protein, fat, and total calories. Net carbs are the most important: many people aim for 20 to 50 grams a day, and the tracker starts at 20. Protein helps you keep muscle, and the right amount depends on your size. Fat fills remaining calories. Total calories still matter for weight loss even on keto."
+  - q: "What is net carbs and how do I calculate it?"
+    a: "Net carbs = total carbohydrates minus dietary fiber (and minus sugar alcohols like erythritol, which have minimal blood sugar impact). For example, an avocado with 12g total carbs and 9g fiber has 3g net carbs. Food tracking apps and nutrition labels both list total carbs and fiber separately."
+  - q: "How many calories should I eat on keto?"
+    a: "It depends on your size, age, sex and activity, so a single number would mislead you. The keto macro calculator gives an estimate to start from. Total calories still decide whether you lose, maintain or gain weight."
+  - q: "Why does keto affect sodium and electrolytes?"
+    a: "Insulin lowers sodium retention by the kidneys. When insulin drops on keto, your kidneys excrete more sodium, pulling potassium and magnesium with it. That can add to 'keto flu' symptoms in the first week. Food and broth are the simplest places to start. Ask your doctor before taking potassium, sodium or magnesium supplements if you have kidney disease, heart failure or high blood pressure, or take medicine for any of them."
+  - q: "Should I track macros every day on keto?"
+    a: "Tracking is most important in the first 4-6 weeks while you're learning which foods fit your targets. After that, many people can eyeball portions accurately. If your weight loss stalls or you suspect you've drifted out of ketosis, returning to strict tracking for a week usually identifies the issue."
 image: "/img/heroes/6995260.jpg"
 image_alt: "Food service workers plate individual meal containers with protein and sides during catering event"
 ---
@@ -32,6 +33,8 @@ Set your daily targets at the top. The defaults (20g net carbs, 100g protein, 15
 After each meal or snack, enter the food name and macro values from the nutrition label or a database lookup, then click **Add**. Progress bars update immediately and turn red if you exceed a target.
 
 {{< macro-tracker >}}
+
+**Before you hold carbs this low:** If you take insulin or a sulfonylurea (such as glipizide or glyburide), talk to your prescriber first, because [doses usually need to be cut when carbs drop](https://pmc.ncbi.nlm.nih.gov/articles/PMC6592353/). SGLT2 drugs such as Jardiance and Farxiga have been linked to [ketoacidosis in people eating keto](https://pmc.ncbi.nlm.nih.gov/articles/PMC7443033/), and it can happen with [near-normal blood sugar](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis). Blood pressure medicine may need adjusting too.
 
 ## Setting Your Keto Macro Targets
 

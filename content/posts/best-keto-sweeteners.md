@@ -23,7 +23,7 @@ author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:49Z
 ---
 You've been doing keto for three weeks, you're staying under 20 grams of carbs, and you decide to reward yourself with a "keto brownie" made with a popular sweetener blend you grabbed at the grocery store. Two hours later, you're stalled, bloated, and reading ingredient labels with a flashlight. The sweetener was the problem, and the bag never told you why.
 
@@ -34,6 +34,8 @@ Here's what actually matters.
 ## Why Sweetener Choice Actually Matters on Keto
 
 Not all zero-calorie sweeteners behave the same way in your body. Some raise blood glucose directly. Some trigger an insulin response without raising glucose. Some cause enough GI distress to ruin your afternoon. And some work beautifully for most people most of the time.
+
+*Take insulin, a sulfonylurea or an SGLT2 drug? [Check with your prescriber before cutting carbs](/how-long-to-enter-ketosis/#check-your-medication-first).*
 
 On keto specifically, you're working with a narrow carbohydrate window, usually 20 to 50 grams per day. A sweetener that causes even a modest insulin spike can [interrupt ketosis for hours](/how-long-to-enter-ketosis/). Add in the fact that "net carb" calculations on packaged keto products are often misleading, and you've got a real problem hiding in plain sight.
 

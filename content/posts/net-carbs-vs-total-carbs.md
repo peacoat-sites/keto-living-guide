@@ -23,7 +23,7 @@ author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:49Z
 ---
 You're three weeks into keto, you've been diligent about staying under 20 grams of carbs per day, and then a friend tells you that you've been counting wrong the whole time. Maybe you've been tracking total carbs when you should be tracking net carbs, or vice versa. Suddenly a food that seemed off-limits looks fair game, and a snack you've been eating freely might be the reason you haven't hit ketosis yet. This single distinction causes more confusion among beginners than almost any other keto concept. Let's untangle it.
 
@@ -40,6 +40,8 @@ Here's why the subtraction works. Dietary fiber, especially insoluble fiber, pas
 Sugar alcohols are messier. Some of them, erythritol especially, have almost zero metabolic impact. Others, like maltitol, behave closer to real sugar than their "sugar-free" label suggests.
 
 So when you see a keto bar advertised as "3g net carbs" but the label shows 25g total carbs, the math usually breaks down like this: 25g total carbs, minus 12g fiber, minus 10g erythritol, equals 3g net carbs. Whether that's accurate depends entirely on which fibers and sugar alcohols are actually in the product.
+
+**Before you cut to 20 grams:** If you take insulin or a sulfonylurea (such as glipizide or glyburide), talk to your prescriber first, because [doses usually need to be cut when carbs drop](https://pmc.ncbi.nlm.nih.gov/articles/PMC6592353/). SGLT2 drugs such as Jardiance and Farxiga have been linked to [ketoacidosis in people eating keto](https://pmc.ncbi.nlm.nih.gov/articles/PMC7443033/), and it can happen with [near-normal blood sugar](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis). Blood pressure medicine may need adjusting too.
 
 ## Why the Difference Actually Matters for Ketosis
 
@@ -94,7 +96,7 @@ Start counting net carbs from whole foods: vegetables, nuts, seeds, dairy. Subtr
 Want keto bars, tortillas, or sweet treats? Check the ingredient list. Fiber from inulin, chicory root, or cellulose can likely be subtracted. IMO, tapioca fiber, or soluble corn fiber should count as half-carbs minimum. Unspecified sugar alcohols count as half. Maltitol counts fully.
 
 **Step 4: Measure, don't guess**
-A good kitchen scale ([like this one on Amazon](https://www.amazon.com)) eliminates a major source of error. Nutrition databases use standard serving sizes that often don't match what's on your plate. Weighing food takes 10 seconds and solves a lot of "I should be in ketosis" confusion.
+A good kitchen scale eliminates a major source of error. Nutrition databases use standard serving sizes that often don't match what's on your plate. Weighing food takes 10 seconds and solves a lot of "I should be in ketosis" confusion.
 
 **Step 5: Use ketone testing to verify your approach is working**
 Blood ketone meters are the gold standard. Above 0.5 mmol/L means your carb counting is working. Below that, something's off, and tightening up to total carbs counting is the fastest fix.

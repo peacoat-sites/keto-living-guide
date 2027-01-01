@@ -23,7 +23,7 @@ author: "Keto Living Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Keto Living Guide Editorial Team is the single byline for every article on Keto Living Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:49Z
 ---
 You've probably typed some version of "keto vs low carb" into a search bar at least once already, maybe while standing in a grocery store aisle trying to decide if the almond flour tortillas are going to fit your plan. Or maybe you've been doing "low carb" for a few weeks and someone told you it doesn't count unless you're actually in ketosis. Either way, you're here because the line between these two approaches feels blurry, and the internet tends to make it blurrier with confident-sounding contradictions that don't actually help you make a decision.
 
@@ -49,7 +49,7 @@ For most people, that threshold sits somewhere around 20 to 50 grams of net carb
 
 You might be wondering: how do I know if I'm actually in ketosis? Reliable methods include blood ketone meters (the gold standard, which measure beta-hydroxybutyrate directly), urine strips (less accurate but affordable and useful early on), and breath ketone analyzers (somewhere in between). "Feeling good" is not reliable. Neither is the presence of the "[keto flu](/what-is-the-keto-flu-and-how-long-does-it-last/)," which just means your body is adjusting to lower carb intake, not necessarily that you've crossed the ketosis threshold.
 
-A common assumption is that feeling energized and losing weight means you're in ketosis. Testing often reveals a different picture: ketone levels of 0.2 mmol/L may fall within some definitions of nutritional ketosis but sit well below the 0.5 to 3.0 mmol/L range most researchers use as standard. Whether that matters for your goals is a different question. But it's worth knowing what's actually happening in your body.
+A common assumption is that feeling energized and losing weight means you're in ketosis. Testing often reveals a different picture: a blood reading of 0.2 mmol/L is not nutritional ketosis. The usual minimum is [0.5 mmol/L of beta-hydroxybutyrate](https://pmc.ncbi.nlm.nih.gov/articles/PMC8488448/), while people eating a balanced diet typically sit around 0.1. See the [blood ketone chart](/blood-ketone-levels-chart/) for what each range means.
 
 ---
 
@@ -105,9 +105,11 @@ Once you've thought through your goals, here's how to actually move forward with
 
 **Step 1: Define your goal, specifically.** "Losing weight" is not specific enough. Are you targeting 20 pounds over six months? Managing A1C? Getting off a medication under a doctor's supervision? Specificity helps determine how aggressive your carb restriction needs to be.
 
-**Step 3: If you want to try keto, commit to 30 days properly.** The first two weeks of keto are often the hardest and aren't representative of how you'll feel after adaptation. Judge the approach after a full month, not after day four when your head hurts and you're tired.
+**Check your medicines before you start.** If you take insulin or a sulfonylurea (such as glipizide or glyburide), talk to your prescriber first, because [doses usually need to be cut when carbs drop](https://pmc.ncbi.nlm.nih.gov/articles/PMC6592353/) and [fasting raises the same risk of low blood sugar](https://pmc.ncbi.nlm.nih.gov/articles/PMC6521152/). SGLT2 drugs such as Jardiance and Farxiga have been linked to [ketoacidosis in people eating keto](https://pmc.ncbi.nlm.nih.gov/articles/PMC7443033/), and it can happen with [near-normal blood sugar](https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis). Blood pressure medicine may need adjusting too.
 
-**Step 5: Evaluate at 30 and 90 days.** Are you feeling better? Are relevant markers improving? Is this workable in your actual life, with your actual social calendar and food preferences? These are the questions that determine whether to continue, adjust, or try something different.
+**Step 2: If you want to try keto, commit to 30 days properly.** The first two weeks of keto are often the hardest and aren't representative of how you'll feel after adaptation. Judge the approach after a full month, not after day four when your head hurts and you're tired.
+
+**Step 3: Evaluate at 30 and 90 days.** Are you feeling better? Are relevant markers improving? Is this workable in your actual life, with your actual social calendar and food preferences? These are the questions that determine whether to continue, adjust, or try something different.
 
 ---
 

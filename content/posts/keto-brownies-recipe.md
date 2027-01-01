@@ -49,7 +49,7 @@ Fat source matters more than people admit. Butter beats coconut oil for flavor, 
 
 One more thing that rarely gets mentioned: a tablespoon of brewed espresso or strong coffee added to the batter amplifies chocolate flavor dramatically without tasting like coffee. It's a pastry kitchen trick that transfers perfectly here.
 
-Try [these silicone baking mats](https://www.amazon.com) for even heat distribution that prevents the dreaded dry edge/underdone center problem most home bakers fight with brownies.
+Try these silicone baking mats for even heat distribution that prevents the dreaded dry edge/underdone center problem most home bakers fight with brownies.
 
 ## The Recipe, With Actual Reasoning
 
@@ -85,7 +85,7 @@ Swapping the butter for coconut oil is possible, but expect a greasier texture, 
 
 Erythritol on its own can leave a noticeable cooling aftertaste. A blend such as Lakanto may taste closer to a conventional brownie.
 
-Get a [kitchen scale](https://www.amazon.com) if you're measuring almond flour by cup, since volume measurements for nut flours vary by as much as 20% depending on how packed the bag is, which throws off your texture.
+Get a kitchen scale if you're measuring almond flour by cup, since volume measurements for nut flours vary by as much as 20% depending on how packed the bag is, which throws off your texture.
 
 ## Where Things Go Wrong
 
@@ -109,7 +109,7 @@ Espresso brownies: increase the coffee to 2 tablespoons and add 1/2 teaspoon ins
 
 Nut butter swirl: drop tablespoons of almond butter or peanut butter on top before baking, swirl with a knife. Adds richness and visual appeal without a significant carb increase.
 
-Check out [Lily's sugar-free chocolate chips](https://www.amazon.com) as a steady pantry staple since they're widely available and the most consistent in keto baking.
+Check out Lily's sugar-free chocolate chips as a steady pantry staple since they're widely available and the most consistent in keto baking.
 
 One last thing: don't refrigerate them in a sealed container with other foods. Almond flour baked goods absorb odors faster than you'd expect. Airtight container, kept separate, and they hold well for five days or freeze for up to two months.
 
