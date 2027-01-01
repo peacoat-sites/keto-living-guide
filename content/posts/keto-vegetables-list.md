@@ -39,7 +39,7 @@ The best keto vegetables are above-ground, fiber-rich ones such as leafy greens,
 
 Net carbs are total carbohydrates minus fiber, which is why fiber-heavy vegetables fit so easily into a keto day. The sections below list serving sizes and carb counts for each vegetable.
 
-<p><a class="dw-btn" style="color:var(--dw-paper);text-decoration:none" href="/keto-macro-tracker/">Add up today's carbs</a></p>
+<p><a class="dw-btn" href="/keto-macro-tracker/">Add up today's carbs</a></p>
 
 ## Why Vegetables Matter More on Keto Than You Might Think
 

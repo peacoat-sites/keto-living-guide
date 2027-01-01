@@ -60,7 +60,7 @@ Atkins 20 in the induction phase gets close to this. You're at 20g net carbs wit
 
 Someone following Atkins 40 with 40g net carbs and a generous steak at dinner probably isn't in ketosis most of the time. They might drift in and out. Whether that matters depends on what they're actually trying to achieve.
 
-<p><a class="dw-btn" style="color:var(--dw-paper);text-decoration:none" href="/keto-carbs-per-day-limit/">Find your daily carb limit</a></p>
+<p><a class="dw-btn" href="/keto-carbs-per-day-limit/">Find your daily carb limit</a></p>
 
 ## The Biggest Difference Most People Miss
 
